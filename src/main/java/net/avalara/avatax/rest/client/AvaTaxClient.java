@@ -284,7 +284,7 @@ public class AvaTaxClient implements Closeable {
     public LicenseKeyModel accountResetLicenseKey(Integer id, ResetLicenseKeyModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/resetlicensekey");
         path.applyField("id", id);
-        return ((RestCall<LicenseKeyModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<LicenseKeyModel>(){},"26.10.1")).call();
+        return ((RestCall<LicenseKeyModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<LicenseKeyModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -317,7 +317,7 @@ public class AvaTaxClient implements Closeable {
     public Future<LicenseKeyModel> accountResetLicenseKeyAsync(Integer id, ResetLicenseKeyModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/resetlicensekey");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<LicenseKeyModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<LicenseKeyModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<LicenseKeyModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<LicenseKeyModel>(){},"26.11.1"));
     }
 
     /**
@@ -346,7 +346,7 @@ public class AvaTaxClient implements Closeable {
     public AccountModel activateAccount(Integer id, ActivateAccountModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/activate");
         path.applyField("id", id);
-        return ((RestCall<AccountModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<AccountModel>(){},"26.10.1")).call();
+        return ((RestCall<AccountModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<AccountModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -375,7 +375,7 @@ public class AvaTaxClient implements Closeable {
     public Future<AccountModel> activateAccountAsync(Integer id, ActivateAccountModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/activate");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<AccountModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<AccountModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<AccountModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<AccountModel>(){},"26.11.1"));
     }
 
     /**
@@ -415,7 +415,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("end", end);
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return ((RestCall<FetchResult<AuditModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AuditModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<AuditModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AuditModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -455,7 +455,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("end", end);
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return this.threadPool.submit((RestCall<FetchResult<AuditModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AuditModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<AuditModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AuditModel>>(){},"26.11.1"));
     }
 
     /**
@@ -484,7 +484,7 @@ public class AvaTaxClient implements Closeable {
     public LicenseKeyModel createLicenseKey(Integer id, AccountLicenseKeyModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/licensekey");
         path.applyField("id", id);
-        return ((RestCall<LicenseKeyModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<LicenseKeyModel>(){},"26.10.1")).call();
+        return ((RestCall<LicenseKeyModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<LicenseKeyModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -513,7 +513,7 @@ public class AvaTaxClient implements Closeable {
     public Future<LicenseKeyModel> createLicenseKeyAsync(Integer id, AccountLicenseKeyModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/licensekey");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<LicenseKeyModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<LicenseKeyModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<LicenseKeyModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<LicenseKeyModel>(){},"26.11.1"));
     }
 
     /**
@@ -538,7 +538,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/licensekey/{licensekeyname}");
         path.applyField("id", id);
         path.applyField("licensekeyname", licensekeyname);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -563,7 +563,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/licensekey/{licensekeyname}");
         path.applyField("id", id);
         path.applyField("licensekeyname", licensekeyname);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -588,7 +588,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}");
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return ((RestCall<AccountModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AccountModel>(){},"26.10.1")).call();
+        return ((RestCall<AccountModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AccountModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -613,7 +613,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}");
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<AccountModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AccountModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<AccountModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AccountModel>(){},"26.11.1"));
     }
 
     /**
@@ -643,7 +643,7 @@ public class AvaTaxClient implements Closeable {
     public ArrayList<AccountConfigurationModel> getAccountConfiguration(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/configuration");
         path.applyField("id", id);
-        return ((RestCall<ArrayList<AccountConfigurationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<AccountConfigurationModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<AccountConfigurationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<AccountConfigurationModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -673,7 +673,7 @@ public class AvaTaxClient implements Closeable {
     public Future<ArrayList<AccountConfigurationModel>> getAccountConfigurationAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/configuration");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<AccountConfigurationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<AccountConfigurationModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<AccountConfigurationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<AccountConfigurationModel>>(){},"26.11.1"));
     }
 
     /**
@@ -694,7 +694,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/licensekey/{licensekeyname}");
         path.applyField("id", id);
         path.applyField("licensekeyname", licensekeyname);
-        return ((RestCall<AccountLicenseKeyModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AccountLicenseKeyModel>(){},"26.10.1")).call();
+        return ((RestCall<AccountLicenseKeyModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AccountLicenseKeyModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -715,7 +715,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/licensekey/{licensekeyname}");
         path.applyField("id", id);
         path.applyField("licensekeyname", licensekeyname);
-        return this.threadPool.submit((RestCall<AccountLicenseKeyModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AccountLicenseKeyModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<AccountLicenseKeyModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AccountLicenseKeyModel>(){},"26.11.1"));
     }
 
     /**
@@ -734,7 +734,7 @@ public class AvaTaxClient implements Closeable {
     public ArrayList<AccountLicenseKeyModel> getLicenseKeys(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/licensekeys");
         path.applyField("id", id);
-        return ((RestCall<ArrayList<AccountLicenseKeyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<AccountLicenseKeyModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<AccountLicenseKeyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<AccountLicenseKeyModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -753,7 +753,7 @@ public class AvaTaxClient implements Closeable {
     public Future<ArrayList<AccountLicenseKeyModel>> getLicenseKeysAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/licensekeys");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<AccountLicenseKeyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<AccountLicenseKeyModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<AccountLicenseKeyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<AccountLicenseKeyModel>>(){},"26.11.1"));
     }
 
     /**
@@ -772,7 +772,7 @@ public class AvaTaxClient implements Closeable {
      */
     public FetchResult<MrsCompanyModel> listMrsAccounts() throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/mrs");
-        return ((RestCall<FetchResult<MrsCompanyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MrsCompanyModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<MrsCompanyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MrsCompanyModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -791,7 +791,7 @@ public class AvaTaxClient implements Closeable {
      */
     public Future<FetchResult<MrsCompanyModel>> listMrsAccountsAsync() {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/mrs");
-        return this.threadPool.submit((RestCall<FetchResult<MrsCompanyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MrsCompanyModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<MrsCompanyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MrsCompanyModel>>(){},"26.11.1"));
     }
 
     /**
@@ -829,7 +829,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<AccountModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AccountModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<AccountModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AccountModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -867,7 +867,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<AccountModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AccountModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<AccountModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AccountModel>>(){},"26.11.1"));
     }
 
     /**
@@ -898,7 +898,7 @@ public class AvaTaxClient implements Closeable {
     public ArrayList<AccountConfigurationModel> setAccountConfiguration(Integer id, ArrayList<AccountConfigurationModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/configuration");
         path.applyField("id", id);
-        return ((RestCall<ArrayList<AccountConfigurationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AccountConfigurationModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<AccountConfigurationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AccountConfigurationModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -929,7 +929,7 @@ public class AvaTaxClient implements Closeable {
     public Future<ArrayList<AccountConfigurationModel>> setAccountConfigurationAsync(Integer id, ArrayList<AccountConfigurationModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/configuration");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<AccountConfigurationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AccountConfigurationModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<AccountConfigurationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AccountConfigurationModel>>(){},"26.11.1"));
     }
 
     /**
@@ -975,7 +975,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("postalCode", postalCode);
         path.addQuery("country", country);
         path.addQuery("textCase", textCase);
-        return ((RestCall<AddressResolutionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AddressResolutionModel>(){},"26.10.1")).call();
+        return ((RestCall<AddressResolutionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AddressResolutionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -1021,7 +1021,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("postalCode", postalCode);
         path.addQuery("country", country);
         path.addQuery("textCase", textCase);
-        return this.threadPool.submit((RestCall<AddressResolutionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AddressResolutionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<AddressResolutionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AddressResolutionModel>(){},"26.11.1"));
     }
 
     /**
@@ -1047,7 +1047,7 @@ public class AvaTaxClient implements Closeable {
      */
     public AddressResolutionModel resolveAddressPost(AddressValidationInfo model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/addresses/resolve");
-        return ((RestCall<AddressResolutionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<AddressResolutionModel>(){},"26.10.1")).call();
+        return ((RestCall<AddressResolutionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<AddressResolutionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -1073,7 +1073,7 @@ public class AvaTaxClient implements Closeable {
      */
     public Future<AddressResolutionModel> resolveAddressPostAsync(AddressValidationInfo model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/addresses/resolve");
-        return this.threadPool.submit((RestCall<AddressResolutionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<AddressResolutionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<AddressResolutionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<AddressResolutionModel>(){},"26.11.1"));
     }
 
     /**
@@ -1087,7 +1087,7 @@ public class AvaTaxClient implements Closeable {
     public APConfigSettingSuccessResponseModel createAPConfigSetting(Integer companyid, APConfigSettingRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/apconfigsetting");
         path.applyField("companyid", companyid);
-        return ((RestCall<APConfigSettingSuccessResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<APConfigSettingSuccessResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<APConfigSettingSuccessResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<APConfigSettingSuccessResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -1101,7 +1101,7 @@ public class AvaTaxClient implements Closeable {
     public Future<APConfigSettingSuccessResponseModel> createAPConfigSettingAsync(Integer companyid, APConfigSettingRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/apconfigsetting");
         path.applyField("companyid", companyid);
-        return this.threadPool.submit((RestCall<APConfigSettingSuccessResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<APConfigSettingSuccessResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<APConfigSettingSuccessResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<APConfigSettingSuccessResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -1124,7 +1124,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<APConfigSettingSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<APConfigSettingSuccessResponseModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<APConfigSettingSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<APConfigSettingSuccessResponseModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -1147,7 +1147,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<APConfigSettingSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<APConfigSettingSuccessResponseModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<APConfigSettingSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<APConfigSettingSuccessResponseModel>>(){},"26.11.1"));
     }
 
     /**
@@ -1168,7 +1168,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<APConfigSettingSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<APConfigSettingSuccessResponseModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<APConfigSettingSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<APConfigSettingSuccessResponseModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -1189,7 +1189,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<APConfigSettingSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<APConfigSettingSuccessResponseModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<APConfigSettingSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<APConfigSettingSuccessResponseModel>>(){},"26.11.1"));
     }
 
     /**
@@ -1203,7 +1203,7 @@ public class AvaTaxClient implements Closeable {
     public APConfigSettingSuccessResponseModel updateAPConfigSetting(Integer companyid, APConfigSettingRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/apconfigsetting");
         path.applyField("companyid", companyid);
-        return ((RestCall<APConfigSettingSuccessResponseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<APConfigSettingSuccessResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<APConfigSettingSuccessResponseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<APConfigSettingSuccessResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -1217,7 +1217,7 @@ public class AvaTaxClient implements Closeable {
     public Future<APConfigSettingSuccessResponseModel> updateAPConfigSettingAsync(Integer companyid, APConfigSettingRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/apconfigsetting");
         path.applyField("companyid", companyid);
-        return this.threadPool.submit((RestCall<APConfigSettingSuccessResponseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<APConfigSettingSuccessResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<APConfigSettingSuccessResponseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<APConfigSettingSuccessResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -1237,7 +1237,7 @@ public class AvaTaxClient implements Closeable {
      */
     public ArrayList<AvaFileFormModel> createAvaFileForms(ArrayList<AvaFileFormModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/avafileforms");
-        return ((RestCall<ArrayList<AvaFileFormModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AvaFileFormModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<AvaFileFormModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AvaFileFormModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -1257,7 +1257,7 @@ public class AvaTaxClient implements Closeable {
      */
     public Future<ArrayList<AvaFileFormModel>> createAvaFileFormsAsync(ArrayList<AvaFileFormModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/avafileforms");
-        return this.threadPool.submit((RestCall<ArrayList<AvaFileFormModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AvaFileFormModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<AvaFileFormModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AvaFileFormModel>>(){},"26.11.1"));
     }
 
     /**
@@ -1277,7 +1277,7 @@ public class AvaTaxClient implements Closeable {
     public ArrayList<ErrorDetail> deleteAvaFileForm(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/avafileforms/{id}");
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -1297,7 +1297,7 @@ public class AvaTaxClient implements Closeable {
     public Future<ArrayList<ErrorDetail>> deleteAvaFileFormAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/avafileforms/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -1317,7 +1317,7 @@ public class AvaTaxClient implements Closeable {
     public AvaFileFormModel getAvaFileForm(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/avafileforms/{id}");
         path.applyField("id", id);
-        return ((RestCall<AvaFileFormModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AvaFileFormModel>(){},"26.10.1")).call();
+        return ((RestCall<AvaFileFormModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AvaFileFormModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -1337,7 +1337,7 @@ public class AvaTaxClient implements Closeable {
     public Future<AvaFileFormModel> getAvaFileFormAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/avafileforms/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<AvaFileFormModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AvaFileFormModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<AvaFileFormModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AvaFileFormModel>(){},"26.11.1"));
     }
 
     /**
@@ -1364,7 +1364,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<AvaFileFormModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AvaFileFormModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<AvaFileFormModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AvaFileFormModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -1391,7 +1391,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<AvaFileFormModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AvaFileFormModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<AvaFileFormModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AvaFileFormModel>>(){},"26.11.1"));
     }
 
     /**
@@ -1413,7 +1413,7 @@ public class AvaTaxClient implements Closeable {
     public AvaFileFormModel updateAvaFileForm(Integer id, AvaFileFormModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/avafileforms/{id}");
         path.applyField("id", id);
-        return ((RestCall<AvaFileFormModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<AvaFileFormModel>(){},"26.10.1")).call();
+        return ((RestCall<AvaFileFormModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<AvaFileFormModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -1435,7 +1435,7 @@ public class AvaTaxClient implements Closeable {
     public Future<AvaFileFormModel> updateAvaFileFormAsync(Integer id, AvaFileFormModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/avafileforms/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<AvaFileFormModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<AvaFileFormModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<AvaFileFormModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<AvaFileFormModel>(){},"26.11.1"));
     }
 
     /**
@@ -1467,7 +1467,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/{id}/cancel");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<BatchModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<BatchModel>(){},"26.10.1")).call();
+        return ((RestCall<BatchModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<BatchModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -1499,7 +1499,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/{id}/cancel");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<BatchModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<BatchModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<BatchModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<BatchModel>(){},"26.11.1"));
     }
 
     /**
@@ -1529,7 +1529,7 @@ public class AvaTaxClient implements Closeable {
     public CreateAdvancedRulesBatchResponseModel createAdvancedRulesBatch(Integer companyId, CreateAdvancedRulesBatchRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/advancedrules");
         path.applyField("companyId", companyId);
-        return ((RestCall<CreateAdvancedRulesBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateAdvancedRulesBatchResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<CreateAdvancedRulesBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateAdvancedRulesBatchResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -1559,7 +1559,7 @@ public class AvaTaxClient implements Closeable {
     public Future<CreateAdvancedRulesBatchResponseModel> createAdvancedRulesBatchAsync(Integer companyId, CreateAdvancedRulesBatchRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/advancedrules");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<CreateAdvancedRulesBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateAdvancedRulesBatchResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CreateAdvancedRulesBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateAdvancedRulesBatchResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -1597,7 +1597,7 @@ public class AvaTaxClient implements Closeable {
     public ArrayList<BatchModel> createBatches(Integer companyId, ArrayList<BatchModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<BatchModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<BatchModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<BatchModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<BatchModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -1635,7 +1635,7 @@ public class AvaTaxClient implements Closeable {
     public Future<ArrayList<BatchModel>> createBatchesAsync(Integer companyId, ArrayList<BatchModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<BatchModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<BatchModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<BatchModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<BatchModel>>(){},"26.11.1"));
     }
 
     /**
@@ -1668,7 +1668,7 @@ public class AvaTaxClient implements Closeable {
     public CreateCustomRulesBatchResponseModel createCustomRulesBatch(Integer companyId, CreateCustomRulesBatchRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/customrules");
         path.applyField("companyId", companyId);
-        return ((RestCall<CreateCustomRulesBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateCustomRulesBatchResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<CreateCustomRulesBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateCustomRulesBatchResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -1701,7 +1701,7 @@ public class AvaTaxClient implements Closeable {
     public Future<CreateCustomRulesBatchResponseModel> createCustomRulesBatchAsync(Integer companyId, CreateCustomRulesBatchRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/customrules");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<CreateCustomRulesBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateCustomRulesBatchResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CreateCustomRulesBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateCustomRulesBatchResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -1731,7 +1731,7 @@ public class AvaTaxClient implements Closeable {
     public CreateItemImportBatchResponseModel createItemImportBatch(Integer companyId, CreateItemImportBatchRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/items");
         path.applyField("companyId", companyId);
-        return ((RestCall<CreateItemImportBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateItemImportBatchResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<CreateItemImportBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateItemImportBatchResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -1761,7 +1761,7 @@ public class AvaTaxClient implements Closeable {
     public Future<CreateItemImportBatchResponseModel> createItemImportBatchAsync(Integer companyId, CreateItemImportBatchRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/items");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<CreateItemImportBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateItemImportBatchResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CreateItemImportBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateItemImportBatchResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -1794,7 +1794,7 @@ public class AvaTaxClient implements Closeable {
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AvaTaxOnlyAccountAdmin, AvaTaxOnlyCompanyAdmin, BatchServiceAdmin, CompanyAdmin, CSPTester, FirmAdmin, SSTAdmin, SystemAdmin, SystemOperator, TechnicalSupportAdmin.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, SystemAdmin, SystemOperator, TechnicalSupportAdmin, TechnicalSupportUser.
      * 
      * Swagger Name: AvaTaxClient
      * @param companyId The ID of the company that owns this batch.
@@ -1804,7 +1804,7 @@ public class AvaTaxClient implements Closeable {
     public CreateTransactionBatchResponseModel createTransactionBatch(Integer companyId, CreateTransactionBatchRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/transactions");
         path.applyField("companyId", companyId);
-        return ((RestCall<CreateTransactionBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateTransactionBatchResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<CreateTransactionBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateTransactionBatchResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -1837,7 +1837,7 @@ public class AvaTaxClient implements Closeable {
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AvaTaxOnlyAccountAdmin, AvaTaxOnlyCompanyAdmin, BatchServiceAdmin, CompanyAdmin, CSPTester, FirmAdmin, SSTAdmin, SystemAdmin, SystemOperator, TechnicalSupportAdmin.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, SystemAdmin, SystemOperator, TechnicalSupportAdmin, TechnicalSupportUser.
      * 
      * Swagger Name: AvaTaxClient
      * @param companyId The ID of the company that owns this batch.
@@ -1847,7 +1847,7 @@ public class AvaTaxClient implements Closeable {
     public Future<CreateTransactionBatchResponseModel> createTransactionBatchAsync(Integer companyId, CreateTransactionBatchRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/transactions");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<CreateTransactionBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateTransactionBatchResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CreateTransactionBatchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CreateTransactionBatchResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -1877,7 +1877,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -1907,7 +1907,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -1930,7 +1930,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("companyId", companyId);
         path.applyField("batchId", batchId);
         path.applyField("id", id);
-        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1")).call();
+        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1")).call();
     }
 
     /**
@@ -1953,7 +1953,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("companyId", companyId);
         path.applyField("batchId", batchId);
         path.applyField("id", id);
-        return ((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.10.1")).call();
+        return ((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.11.1")).call();
     }
 
     /**
@@ -1976,7 +1976,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("companyId", companyId);
         path.applyField("batchId", batchId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1"));
     }
 
     /**
@@ -1999,7 +1999,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("companyId", companyId);
         path.applyField("batchId", batchId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.11.1"));
     }
 
     /**
@@ -2034,7 +2034,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<BatchModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<BatchModel>(){},"26.10.1")).call();
+        return ((RestCall<BatchModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<BatchModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -2069,7 +2069,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/batches/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<BatchModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<BatchModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<BatchModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<BatchModel>(){},"26.11.1"));
     }
 
     /**
@@ -2118,7 +2118,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<BatchModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<BatchModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<BatchModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<BatchModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -2167,7 +2167,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<BatchModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<BatchModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<BatchModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<BatchModel>>(){},"26.11.1"));
     }
 
     /**
@@ -2211,7 +2211,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<BatchModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<BatchModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<BatchModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<BatchModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -2255,7 +2255,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<BatchModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<BatchModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<BatchModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<BatchModel>>(){},"26.11.1"));
     }
 
     /**
@@ -2292,7 +2292,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/certexpressinvites");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<ArrayList<CertExpressInvitationStatusModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CertExpressInvitationStatusModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<CertExpressInvitationStatusModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CertExpressInvitationStatusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -2329,7 +2329,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/certexpressinvites");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<ArrayList<CertExpressInvitationStatusModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CertExpressInvitationStatusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<CertExpressInvitationStatusModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CertExpressInvitationStatusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -2369,7 +2369,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("customerCode", customerCode);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return ((RestCall<CertExpressInvitationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CertExpressInvitationModel>(){},"26.10.1")).call();
+        return ((RestCall<CertExpressInvitationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CertExpressInvitationModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -2409,7 +2409,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("customerCode", customerCode);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<CertExpressInvitationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CertExpressInvitationModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CertExpressInvitationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CertExpressInvitationModel>(){},"26.11.1"));
     }
 
     /**
@@ -2453,7 +2453,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CertExpressInvitationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertExpressInvitationModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CertExpressInvitationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertExpressInvitationModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -2497,7 +2497,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CertExpressInvitationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertExpressInvitationModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CertExpressInvitationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertExpressInvitationModel>>(){},"26.11.1"));
     }
 
     /**
@@ -2540,7 +2540,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates");
         path.applyField("companyId", companyId);
         path.addQuery("$preValidatedExemptionReason", preValidatedExemptionReason);
-        return ((RestCall<ArrayList<CertificateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CertificateModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<CertificateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CertificateModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -2583,7 +2583,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates");
         path.applyField("companyId", companyId);
         path.addQuery("$preValidatedExemptionReason", preValidatedExemptionReason);
-        return this.threadPool.submit((RestCall<ArrayList<CertificateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CertificateModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<CertificateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CertificateModel>>(){},"26.11.1"));
     }
 
     /**
@@ -2617,7 +2617,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -2651,7 +2651,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -2679,7 +2679,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/custom-fields");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<Void>)restCallFactory.createRestCall("delete", path, model, new TypeToken<Void>(){},"26.10.1")).call();
+        return ((RestCall<Void>)restCallFactory.createRestCall("delete", path, model, new TypeToken<Void>(){},"26.11.1")).call();
     }
 
     /**
@@ -2707,7 +2707,69 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/custom-fields");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("delete", path, model, new TypeToken<Void>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("delete", path, model, new TypeToken<Void>(){},"26.11.1"));
+    }
+
+    /**
+     * Delete purchase order numbers from a certificate
+     * 
+     * Delete one or more purchase order numbers from this certificate.
+     *             
+     * Send the PO number id returned by `$include=po_numbers`, or the PO number itself when that value appears only once on the certificate.
+     * When the same PO number is stored more than once, delete by id.
+     *             
+     * Before you can use any exemption certificates endpoints, you must set up your company for exemption certificate data storage.
+     * Companies that do not have this storage system set up will see `CertCaptureNotConfiguredError` when they call exemption
+     * certificate related APIs. To check if this is set up for a company, call `GetCertificateSetup`.  To request setup of exemption
+     * certificate storage for this company, call `RequestCertificateSetup`.
+     * 
+     * ### Security Policies
+     * 
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, SSTAdmin, TechnicalSupportAdmin.
+     * * This API depends on the following active services:*Required* (all):  AvaTaxPro, ECMEssentials, ECMPro, ECMPremium, VEMPro, VEMPremium, ECMProComms, ECMPremiumComms.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyId The unique ID number of the company that recorded this certificate
+     * @param id The unique ID number of this certificate
+     * @param model The purchase order numbers to delete. Each item supplies an id or a poNumber. When id is present, it is used.
+     * @return Void
+     */
+    public Void deleteCertificatePoNumbers(Integer companyId, Integer id, ArrayList<DeletePoNumberModel> model) throws Exception {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/po-numbers");
+        path.applyField("companyId", companyId);
+        path.applyField("id", id);
+        return ((RestCall<Void>)restCallFactory.createRestCall("delete", path, model, new TypeToken<Void>(){},"26.11.1")).call();
+    }
+
+    /**
+     * Delete purchase order numbers from a certificate
+     * 
+     * Delete one or more purchase order numbers from this certificate.
+     *             
+     * Send the PO number id returned by `$include=po_numbers`, or the PO number itself when that value appears only once on the certificate.
+     * When the same PO number is stored more than once, delete by id.
+     *             
+     * Before you can use any exemption certificates endpoints, you must set up your company for exemption certificate data storage.
+     * Companies that do not have this storage system set up will see `CertCaptureNotConfiguredError` when they call exemption
+     * certificate related APIs. To check if this is set up for a company, call `GetCertificateSetup`.  To request setup of exemption
+     * certificate storage for this company, call `RequestCertificateSetup`.
+     * 
+     * ### Security Policies
+     * 
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, SSTAdmin, TechnicalSupportAdmin.
+     * * This API depends on the following active services:*Required* (all):  AvaTaxPro, ECMEssentials, ECMPro, ECMPremium, VEMPro, VEMPremium, ECMProComms, ECMPremiumComms.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyId The unique ID number of the company that recorded this certificate
+     * @param id The unique ID number of this certificate
+     * @param model The purchase order numbers to delete. Each item supplies an id or a poNumber. When id is present, it is used.
+     * @return Void
+     */
+    public Future<Void> deleteCertificatePoNumbersAsync(Integer companyId, Integer id, ArrayList<DeletePoNumberModel> model) {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/po-numbers");
+        path.applyField("companyId", companyId);
+        path.applyField("id", id);
+        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("delete", path, model, new TypeToken<Void>(){},"26.11.1"));
     }
 
     /**
@@ -2746,7 +2808,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("id", id);
         path.addQuery("$page", page);
         path.addQuery("$type", type);
-        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1")).call();
+        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1")).call();
     }
 
     /**
@@ -2785,7 +2847,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("id", id);
         path.addQuery("$page", page);
         path.addQuery("$type", type);
-        return ((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.10.1")).call();
+        return ((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.11.1")).call();
     }
 
     /**
@@ -2824,7 +2886,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("id", id);
         path.addQuery("$page", page);
         path.addQuery("$type", type);
-        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1"));
     }
 
     /**
@@ -2863,7 +2925,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("id", id);
         path.addQuery("$page", page);
         path.addQuery("$type", type);
-        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.11.1"));
     }
 
     /**
@@ -2889,6 +2951,7 @@ public class AvaTaxClient implements Closeable {
      * * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid
      * * custom_fields - Retrieves custom fields set for this certificate
      * * jurisdictions - Retrieves the list of jurisdictions associated with the certificate
+     * * product_exemptions - Retrieves the product exemption categories the certificate is limited to
      *             
      * Before you can use any exemption certificates endpoints, you must set up your company for exemption certificate data storage.
      * Companies that do not have this storage system set up will see `CertCaptureNotConfiguredError` when they call exemption
@@ -2903,7 +2966,7 @@ public class AvaTaxClient implements Closeable {
      * Swagger Name: AvaTaxClient
      * @param companyId The ID number of the company that recorded this certificate
      * @param id The unique ID number of this certificate
-     * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of customers linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * jobs.phases - Retrieves the jobs along with their phases   * jobs.tasks - Retrieves the jobs along with their phases and the tasks within each phase   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate   * jurisdictions - Retrieves the list of jurisdictions associated with the certificate
+     * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of customers linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * jobs.phases - Retrieves the jobs along with their phases   * jobs.tasks - Retrieves the jobs along with their phases and the tasks within each phase   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate   * jurisdictions - Retrieves the list of jurisdictions associated with the certificate   * product_exemptions - Retrieves the product exemption categories the certificate is limited to
      * @return CertificateModel
      */
     public CertificateModel getCertificate(Integer companyId, Integer id, String include) throws Exception {
@@ -2911,7 +2974,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return ((RestCall<CertificateModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CertificateModel>(){},"26.10.1")).call();
+        return ((RestCall<CertificateModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CertificateModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -2937,6 +3000,7 @@ public class AvaTaxClient implements Closeable {
      * * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid
      * * custom_fields - Retrieves custom fields set for this certificate
      * * jurisdictions - Retrieves the list of jurisdictions associated with the certificate
+     * * product_exemptions - Retrieves the product exemption categories the certificate is limited to
      *             
      * Before you can use any exemption certificates endpoints, you must set up your company for exemption certificate data storage.
      * Companies that do not have this storage system set up will see `CertCaptureNotConfiguredError` when they call exemption
@@ -2951,7 +3015,7 @@ public class AvaTaxClient implements Closeable {
      * Swagger Name: AvaTaxClient
      * @param companyId The ID number of the company that recorded this certificate
      * @param id The unique ID number of this certificate
-     * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of customers linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * jobs.phases - Retrieves the jobs along with their phases   * jobs.tasks - Retrieves the jobs along with their phases and the tasks within each phase   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate   * jurisdictions - Retrieves the list of jurisdictions associated with the certificate
+     * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of customers linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * jobs.phases - Retrieves the jobs along with their phases   * jobs.tasks - Retrieves the jobs along with their phases and the tasks within each phase   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate   * jurisdictions - Retrieves the list of jurisdictions associated with the certificate   * product_exemptions - Retrieves the product exemption categories the certificate is limited to
      * @return CertificateModel
      */
     public Future<CertificateModel> getCertificateAsync(Integer companyId, Integer id, String include) {
@@ -2959,7 +3023,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<CertificateModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CertificateModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CertificateModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CertificateModel>(){},"26.11.1"));
     }
 
     /**
@@ -2985,7 +3049,7 @@ public class AvaTaxClient implements Closeable {
     public ProvisionStatusModel getCertificateSetup(Integer companyId) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/setup");
         path.applyField("companyId", companyId);
-        return ((RestCall<ProvisionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ProvisionStatusModel>(){},"26.10.1")).call();
+        return ((RestCall<ProvisionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ProvisionStatusModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -3011,7 +3075,7 @@ public class AvaTaxClient implements Closeable {
     public Future<ProvisionStatusModel> getCertificateSetupAsync(Integer companyId) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/setup");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ProvisionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ProvisionStatusModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ProvisionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ProvisionStatusModel>(){},"26.11.1"));
     }
 
     /**
@@ -3047,7 +3111,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/attributes/link");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -3083,7 +3147,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/attributes/link");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -3120,7 +3184,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/customers/link");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CustomerModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CustomerModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -3157,7 +3221,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/customers/link");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CustomerModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CustomerModel>>(){},"26.11.1"));
     }
 
     /**
@@ -3192,7 +3256,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/attributes");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -3227,7 +3291,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/attributes");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -3269,7 +3333,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CertificateTaxTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateTaxTypeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CertificateTaxTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateTaxTypeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -3311,7 +3375,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CertificateTaxTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateTaxTypeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CertificateTaxTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateTaxTypeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -3348,7 +3412,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return ((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -3385,7 +3449,7 @@ public class AvaTaxClient implements Closeable {
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerModel>>(){},"26.11.1"));
     }
 
     /**
@@ -3411,7 +3475,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/custom-fields");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.10.1")).call();
+        return ((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -3437,7 +3501,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/custom-fields");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.11.1"));
     }
 
     /**
@@ -3488,7 +3552,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("exemptReasonId", exemptReasonId);
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return ((RestCall<FetchResult<ExemptionMatrixModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExemptionMatrixModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ExemptionMatrixModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExemptionMatrixModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -3539,7 +3603,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("exemptReasonId", exemptReasonId);
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return this.threadPool.submit((RestCall<FetchResult<ExemptionMatrixModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExemptionMatrixModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ExemptionMatrixModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExemptionMatrixModel>>(){},"26.11.1"));
     }
 
     /**
@@ -3580,7 +3644,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CertificateJurisdictionListModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateJurisdictionListModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CertificateJurisdictionListModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateJurisdictionListModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -3621,7 +3685,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CertificateJurisdictionListModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateJurisdictionListModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CertificateJurisdictionListModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateJurisdictionListModel>>(){},"26.11.1"));
     }
 
     /**
@@ -3647,6 +3711,7 @@ public class AvaTaxClient implements Closeable {
      * * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid
      * * custom_fields - Retrieves custom fields set for this certificate
      * * jurisdictions - Retrieves the list of jurisdictions associated with the certificate
+     * * product_exemptions - Retrieves the product exemption categories the certificate is limited to
      *             
      * Before you can use any exemption certificates endpoints, you must set up your company for exemption certificate data storage.
      * Companies that do not have this storage system set up will see `CertCaptureNotConfiguredError` when they call exemption
@@ -3660,8 +3725,8 @@ public class AvaTaxClient implements Closeable {
      * 
      * Swagger Name: AvaTaxClient
      * @param companyId The ID number of the company to search
-     * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of customers linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * jobs.phases - Retrieves the jobs along with their phases   * jobs.tasks - Retrieves the jobs along with their phases and the tasks within each phase   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate   * jurisdictions - Retrieves the list of jurisdictions associated with the certificate
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* originalFilename, exemptionNumber, jurisdictions, ecmsId, ecmsStatus, pdf, pages
+     * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of customers linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * jobs.phases - Retrieves the jobs along with their phases   * jobs.tasks - Retrieves the jobs along with their phases and the tasks within each phase   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate   * jurisdictions - Retrieves the list of jurisdictions associated with the certificate   * product_exemptions - Retrieves the product exemption categories the certificate is limited to
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* originalFilename, exemptionNumber, jurisdictions, productExemptionCategories, ecmsId, ecmsStatus, pdf, pages
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -3675,7 +3740,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -3701,6 +3766,7 @@ public class AvaTaxClient implements Closeable {
      * * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid
      * * custom_fields - Retrieves custom fields set for this certificate
      * * jurisdictions - Retrieves the list of jurisdictions associated with the certificate
+     * * product_exemptions - Retrieves the product exemption categories the certificate is limited to
      *             
      * Before you can use any exemption certificates endpoints, you must set up your company for exemption certificate data storage.
      * Companies that do not have this storage system set up will see `CertCaptureNotConfiguredError` when they call exemption
@@ -3714,8 +3780,8 @@ public class AvaTaxClient implements Closeable {
      * 
      * Swagger Name: AvaTaxClient
      * @param companyId The ID number of the company to search
-     * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of customers linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * jobs.phases - Retrieves the jobs along with their phases   * jobs.tasks - Retrieves the jobs along with their phases and the tasks within each phase   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate   * jurisdictions - Retrieves the list of jurisdictions associated with the certificate
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* originalFilename, exemptionNumber, jurisdictions, ecmsId, ecmsStatus, pdf, pages
+     * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of customers linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * jobs.phases - Retrieves the jobs along with their phases   * jobs.tasks - Retrieves the jobs along with their phases and the tasks within each phase   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate   * jurisdictions - Retrieves the list of jurisdictions associated with the certificate   * product_exemptions - Retrieves the product exemption categories the certificate is limited to
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* originalFilename, exemptionNumber, jurisdictions, productExemptionCategories, ecmsId, ecmsStatus, pdf, pages
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -3729,7 +3795,7 @@ public class AvaTaxClient implements Closeable {
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateModel>>(){},"26.11.1"));
     }
 
     /**
@@ -3757,7 +3823,7 @@ public class AvaTaxClient implements Closeable {
     public ProvisionStatusModel requestCertificateSetup(Integer companyId) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/setup");
         path.applyField("companyId", companyId);
-        return ((RestCall<ProvisionStatusModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<ProvisionStatusModel>(){},"26.10.1")).call();
+        return ((RestCall<ProvisionStatusModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<ProvisionStatusModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -3785,7 +3851,7 @@ public class AvaTaxClient implements Closeable {
     public Future<ProvisionStatusModel> requestCertificateSetupAsync(Integer companyId) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/setup");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ProvisionStatusModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<ProvisionStatusModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ProvisionStatusModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<ProvisionStatusModel>(){},"26.11.1"));
     }
 
     /**
@@ -3821,7 +3887,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/attributes/unlink");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -3857,7 +3923,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/attributes/unlink");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -3895,7 +3961,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/customers/unlink");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CustomerModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CustomerModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -3933,7 +3999,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/customers/unlink");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CustomerModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CustomerModel>>(){},"26.11.1"));
     }
 
     /**
@@ -3966,7 +4032,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<CertificateModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CertificateModel>(){},"26.10.1")).call();
+        return ((RestCall<CertificateModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CertificateModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -3999,7 +4065,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<CertificateModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CertificateModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CertificateModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CertificateModel>(){},"26.11.1"));
     }
 
     /**
@@ -4027,7 +4093,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/custom-fields");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<Void>)restCallFactory.createRestCall("put", path, model, new TypeToken<Void>(){},"26.10.1")).call();
+        return ((RestCall<Void>)restCallFactory.createRestCall("put", path, model, new TypeToken<Void>(){},"26.11.1")).call();
     }
 
     /**
@@ -4055,7 +4121,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/custom-fields");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("put", path, model, new TypeToken<Void>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("put", path, model, new TypeToken<Void>(){},"26.11.1"));
     }
 
     /**
@@ -4091,7 +4157,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/attachment");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<String>)restCallFactory.createRestCall("post", path, null, new TypeToken<String>(){},"26.10.1")).call();
+        return ((RestCall<String>)restCallFactory.createRestCall("post", path, null, new TypeToken<String>(){},"26.11.1")).call();
     }
 
     /**
@@ -4127,7 +4193,7 @@ public class AvaTaxClient implements Closeable {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/certificates/{id}/attachment");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("post", path, null, new TypeToken<String>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("post", path, null, new TypeToken<String>(){},"26.11.1"));
     }
 
     /**
@@ -4158,7 +4224,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ClerkLocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ClerkLocationModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ClerkLocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ClerkLocationModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -4189,7 +4255,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ClerkLocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ClerkLocationModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ClerkLocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ClerkLocationModel>>(){},"26.11.1"));
     }
 
     /**
@@ -4210,7 +4276,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/companies/{companyId}/communication-certificates/{certificateId}");
         path.applyField("companyId", companyId);
         path.applyField("certificateId", certificateId);
-        return ((RestCall<CommunicationCertificateResponse>)restCallFactory.createRestCall("get", path, null, new TypeToken<CommunicationCertificateResponse>(){},"26.10.1")).call();
+        return ((RestCall<CommunicationCertificateResponse>)restCallFactory.createRestCall("get", path, null, new TypeToken<CommunicationCertificateResponse>(){},"26.11.1")).call();
     }
 
     /**
@@ -4231,7 +4297,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/companies/{companyId}/communication-certificates/{certificateId}");
         path.applyField("companyId", companyId);
         path.applyField("certificateId", certificateId);
-        return this.threadPool.submit((RestCall<CommunicationCertificateResponse>)restCallFactory.createRestCall("get", path, null, new TypeToken<CommunicationCertificateResponse>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CommunicationCertificateResponse>)restCallFactory.createRestCall("get", path, null, new TypeToken<CommunicationCertificateResponse>(){},"26.11.1"));
     }
 
     /**
@@ -4264,7 +4330,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.applyField("companyId", companyId);
-        return ((RestCall<CommunicationCertificateResponsePage>)restCallFactory.createRestCall("get", path, null, new TypeToken<CommunicationCertificateResponsePage>(){},"26.10.1")).call();
+        return ((RestCall<CommunicationCertificateResponsePage>)restCallFactory.createRestCall("get", path, null, new TypeToken<CommunicationCertificateResponsePage>(){},"26.11.1")).call();
     }
 
     /**
@@ -4297,7 +4363,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<CommunicationCertificateResponsePage>)restCallFactory.createRestCall("get", path, null, new TypeToken<CommunicationCertificateResponsePage>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CommunicationCertificateResponsePage>)restCallFactory.createRestCall("get", path, null, new TypeToken<CommunicationCertificateResponsePage>(){},"26.11.1"));
     }
 
     /**
@@ -4338,7 +4404,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public String certifyIntegration(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}/certify");
         path.applyField("id", id);
-        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1")).call();
+        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1")).call();
     }
 
     /**
@@ -4379,7 +4445,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<String> certifyIntegrationAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}/certify");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1"));
     }
 
     /**
@@ -4411,7 +4477,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public CompanyFilingStatus changeFilingStatus(Integer id, FilingStatusChangeModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}/filingstatus");
         path.applyField("id", id);
-        return ((RestCall<CompanyFilingStatus>)restCallFactory.createRestCall("post", path, model, new TypeToken<CompanyFilingStatus>(){},"26.10.1")).call();
+        return ((RestCall<CompanyFilingStatus>)restCallFactory.createRestCall("post", path, model, new TypeToken<CompanyFilingStatus>(){},"26.11.1")).call();
     }
 
     /**
@@ -4443,7 +4509,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<CompanyFilingStatus> changeFilingStatusAsync(Integer id, FilingStatusChangeModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}/filingstatus");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<CompanyFilingStatus>)restCallFactory.createRestCall("post", path, model, new TypeToken<CompanyFilingStatus>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CompanyFilingStatus>)restCallFactory.createRestCall("post", path, model, new TypeToken<CompanyFilingStatus>(){},"26.11.1"));
     }
 
     /**
@@ -4472,7 +4538,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public CompanyModel companyInitialize(CompanyInitializationModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/initialize");
-        return ((RestCall<CompanyModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CompanyModel>(){},"26.10.1")).call();
+        return ((RestCall<CompanyModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CompanyModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -4501,7 +4567,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<CompanyModel> companyInitializeAsync(CompanyInitializationModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/initialize");
-        return this.threadPool.submit((RestCall<CompanyModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CompanyModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CompanyModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CompanyModel>(){},"26.11.1"));
     }
 
     /**
@@ -4523,7 +4589,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public ArrayList<CompanyModel> createCompanies(ArrayList<CompanyModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies");
-        return ((RestCall<ArrayList<CompanyModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<CompanyModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -4545,7 +4611,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<ArrayList<CompanyModel>> createCompaniesAsync(ArrayList<CompanyModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies");
-        return this.threadPool.submit((RestCall<ArrayList<CompanyModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<CompanyModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyModel>>(){},"26.11.1"));
     }
 
     /**
@@ -4575,7 +4641,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<CompanyParameterDetailModel> createCompanyParameters(Integer companyId, ArrayList<CompanyParameterDetailModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/parameters");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<CompanyParameterDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyParameterDetailModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<CompanyParameterDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyParameterDetailModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -4605,7 +4671,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<CompanyParameterDetailModel>> createCompanyParametersAsync(Integer companyId, ArrayList<CompanyParameterDetailModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/parameters");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<CompanyParameterDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyParameterDetailModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<CompanyParameterDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyParameterDetailModel>>(){},"26.11.1"));
     }
 
     /**
@@ -4639,7 +4705,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("id", id);
         path.addQuery("businessUnit", businessUnit);
         path.addQuery("subscriptionType", subscriptionType);
-        return ((RestCall<FundingStatusModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FundingStatusModel>(){},"26.10.1")).call();
+        return ((RestCall<FundingStatusModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FundingStatusModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -4673,15 +4739,16 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("id", id);
         path.addQuery("businessUnit", businessUnit);
         path.addQuery("subscriptionType", subscriptionType);
-        return this.threadPool.submit((RestCall<FundingStatusModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FundingStatusModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FundingStatusModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FundingStatusModel>(){},"26.11.1"));
     }
 
     /**
      * Create VAT Numbers for a company
      * 
      * Create one or more VAT number records for a company.
-     * Each record is validated synchronously against the ELR / Directory Search service
-     * (which proxies VIES). The response includes validation results:
+     * Each record is validated synchronously through ELR against the relevant tax authority
+     * (VIES for EU/NI, ABR for Australia, GSTN for India, Israel Tax Authority for Israel).
+     * The response includes validation results:
      * `vatNumberStatus`, `registeredBusinessName`, `businessNameStatus`, `validationDate`,
      * and `validationSource`.
      * 
@@ -4697,15 +4764,16 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<CustomerVatNumberModel> createVatNumbers(Integer companyId, ArrayList<CustomerVatNumberModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vatnumbers");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<CustomerVatNumberModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CustomerVatNumberModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<CustomerVatNumberModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CustomerVatNumberModel>>(){},"26.11.1")).call();
     }
 
     /**
      * Create VAT Numbers for a company
      * 
      * Create one or more VAT number records for a company.
-     * Each record is validated synchronously against the ELR / Directory Search service
-     * (which proxies VIES). The response includes validation results:
+     * Each record is validated synchronously through ELR against the relevant tax authority
+     * (VIES for EU/NI, ABR for Australia, GSTN for India, Israel Tax Authority for Israel).
+     * The response includes validation results:
      * `vatNumberStatus`, `registeredBusinessName`, `businessNameStatus`, `validationDate`,
      * and `validationSource`.
      * 
@@ -4721,7 +4789,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<CustomerVatNumberModel>> createVatNumbersAsync(Integer companyId, ArrayList<CustomerVatNumberModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vatnumbers");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<CustomerVatNumberModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CustomerVatNumberModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<CustomerVatNumberModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CustomerVatNumberModel>>(){},"26.11.1"));
     }
 
     /**
@@ -4740,7 +4808,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<ErrorDetail> deleteCompany(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}");
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -4759,7 +4827,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<ErrorDetail>> deleteCompanyAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -4785,7 +4853,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/parameters/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -4811,7 +4879,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/parameters/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -4832,7 +4900,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vatnumbers/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -4853,7 +4921,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vatnumbers/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -4876,7 +4944,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FundingConfigurationModel fundingConfigurationByCompany(Integer companyId) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/funding/configuration");
         path.applyField("companyId", companyId);
-        return ((RestCall<FundingConfigurationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FundingConfigurationModel>(){},"26.10.1")).call();
+        return ((RestCall<FundingConfigurationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FundingConfigurationModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -4899,7 +4967,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FundingConfigurationModel> fundingConfigurationByCompanyAsync(Integer companyId) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/funding/configuration");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<FundingConfigurationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FundingConfigurationModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FundingConfigurationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FundingConfigurationModel>(){},"26.11.1"));
     }
 
     /**
@@ -4924,7 +4992,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/funding/configurations");
         path.applyField("companyId", companyId);
         path.addQuery("currency", currency);
-        return ((RestCall<ArrayList<FundingConfigurationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<FundingConfigurationModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<FundingConfigurationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<FundingConfigurationModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -4949,7 +5017,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/funding/configurations");
         path.applyField("companyId", companyId);
         path.addQuery("currency", currency);
-        return this.threadPool.submit((RestCall<ArrayList<FundingConfigurationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<FundingConfigurationModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<FundingConfigurationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<FundingConfigurationModel>>(){},"26.11.1"));
     }
 
     /**
@@ -4977,7 +5045,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CustomerSupplierWithCountryParamModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerSupplierWithCountryParamModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CustomerSupplierWithCountryParamModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerSupplierWithCountryParamModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -5005,7 +5073,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CustomerSupplierWithCountryParamModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerSupplierWithCountryParamModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CustomerSupplierWithCountryParamModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerSupplierWithCountryParamModel>>(){},"26.11.1"));
     }
 
     /**
@@ -5038,7 +5106,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}");
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return ((RestCall<CompanyModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyModel>(){},"26.10.1")).call();
+        return ((RestCall<CompanyModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -5071,7 +5139,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}");
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<CompanyModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CompanyModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyModel>(){},"26.11.1"));
     }
 
     /**
@@ -5101,7 +5169,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<CompanyConfigurationModel> getCompanyConfiguration(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}/configuration");
         path.applyField("id", id);
-        return ((RestCall<ArrayList<CompanyConfigurationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<CompanyConfigurationModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<CompanyConfigurationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<CompanyConfigurationModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -5131,7 +5199,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<CompanyConfigurationModel>> getCompanyConfigurationAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}/configuration");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<CompanyConfigurationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<CompanyConfigurationModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<CompanyConfigurationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<CompanyConfigurationModel>>(){},"26.11.1"));
     }
 
     /**
@@ -5158,7 +5226,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/parameters/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<CompanyParameterDetailModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyParameterDetailModel>(){},"26.10.1")).call();
+        return ((RestCall<CompanyParameterDetailModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyParameterDetailModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -5185,7 +5253,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/parameters/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<CompanyParameterDetailModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyParameterDetailModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CompanyParameterDetailModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyParameterDetailModel>(){},"26.11.1"));
     }
 
     /**
@@ -5217,7 +5285,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public CompanyFilingStatus getFilingStatus(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}/filingstatus");
         path.applyField("id", id);
-        return ((RestCall<CompanyFilingStatus>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyFilingStatus>(){},"26.10.1")).call();
+        return ((RestCall<CompanyFilingStatus>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyFilingStatus>(){},"26.11.1")).call();
     }
 
     /**
@@ -5249,7 +5317,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<CompanyFilingStatus> getFilingStatusAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}/filingstatus");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<CompanyFilingStatus>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyFilingStatus>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CompanyFilingStatus>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyFilingStatus>(){},"26.11.1"));
     }
 
     /**
@@ -5270,7 +5338,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vatnumbers/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<CustomerVatNumberModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomerVatNumberModel>(){},"26.10.1")).call();
+        return ((RestCall<CustomerVatNumberModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomerVatNumberModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -5291,7 +5359,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vatnumbers/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<CustomerVatNumberModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomerVatNumberModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CustomerVatNumberModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomerVatNumberModel>(){},"26.11.1"));
     }
 
     /**
@@ -5318,7 +5386,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("id", id);
         path.applyField("periodyear", periodyear);
         path.applyField("periodmonth", periodmonth);
-        return ((RestCall<ArrayList<ACHEntryDetailModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ACHEntryDetailModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ACHEntryDetailModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ACHEntryDetailModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -5345,7 +5413,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("id", id);
         path.applyField("periodyear", periodyear);
         path.applyField("periodmonth", periodmonth);
-        return this.threadPool.submit((RestCall<ArrayList<ACHEntryDetailModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ACHEntryDetailModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ACHEntryDetailModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ACHEntryDetailModel>>(){},"26.11.1"));
     }
 
     /**
@@ -5381,7 +5449,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CompanyParameterDetailModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyParameterDetailModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CompanyParameterDetailModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyParameterDetailModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -5417,7 +5485,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CompanyParameterDetailModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyParameterDetailModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CompanyParameterDetailModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyParameterDetailModel>>(){},"26.11.1"));
     }
 
     /**
@@ -5440,7 +5508,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<FundingStatusModel> listFundingRequestsByCompany(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}/funding");
         path.applyField("id", id);
-        return ((RestCall<ArrayList<FundingStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<FundingStatusModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<FundingStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<FundingStatusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -5463,7 +5531,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<FundingStatusModel>> listFundingRequestsByCompanyAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}/funding");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<FundingStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<FundingStatusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<FundingStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<FundingStatusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -5482,7 +5550,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public FetchResult<MrsCompanyModel> listMrsCompanies() throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/mrs");
-        return ((RestCall<FetchResult<MrsCompanyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MrsCompanyModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<MrsCompanyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MrsCompanyModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -5501,7 +5569,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<FetchResult<MrsCompanyModel>> listMrsCompaniesAsync() {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/mrs");
-        return this.threadPool.submit((RestCall<FetchResult<MrsCompanyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MrsCompanyModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<MrsCompanyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MrsCompanyModel>>(){},"26.11.1"));
     }
 
     /**
@@ -5510,7 +5578,8 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Retrieve all VAT Numbers associated with this company.
      *             
      * A VAT Number represents a customer's VAT identification number that has been validated
-     * against VIES (VAT Information Exchange System).
+     * through ELR against the relevant tax authority (VIES for EU/NI, ABR for Australia,
+     * GSTN for India, Israel Tax Authority for Israel).
      *             
      * Search for specific records using the `$filter` parameter. Supported filters include:
      * * `vatNumber` - Filter by VAT number
@@ -5518,7 +5587,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * * `vatNumberStatus` - Filter by VAT number validation status (0=NotValidated, 1=Valid, 2=Invalid, 3=Error)
      * * `businessNameStatus` - Filter by business name comparison status (0=NotValidated, 1=Valid, 2=Invalid, 3=Error)
      * * `businessName` - Filter by business name
-     * * `validationSource` - Filter by validation source ('VIES' or 'ELR')
+     * * `validationSource` - Filter by validation source ('VIES', 'ABN', 'GSTIN', or 'ITA')
      * * `validationDate` - Filter by last validation timestamp (e.g., `validationDate gt 2026-01-01`)
      * * `createdDate` - Filter by record creation timestamp (e.g., `createdDate ge 2026-01-01`)
      * * `modifiedDate` - Filter by record modification timestamp (e.g., `modifiedDate gt 2026-05-01T00:00:00Z`)
@@ -5547,7 +5616,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CustomerVatNumberModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerVatNumberModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CustomerVatNumberModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerVatNumberModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -5556,7 +5625,8 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Retrieve all VAT Numbers associated with this company.
      *             
      * A VAT Number represents a customer's VAT identification number that has been validated
-     * against VIES (VAT Information Exchange System).
+     * through ELR against the relevant tax authority (VIES for EU/NI, ABR for Australia,
+     * GSTN for India, Israel Tax Authority for Israel).
      *             
      * Search for specific records using the `$filter` parameter. Supported filters include:
      * * `vatNumber` - Filter by VAT number
@@ -5564,7 +5634,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * * `vatNumberStatus` - Filter by VAT number validation status (0=NotValidated, 1=Valid, 2=Invalid, 3=Error)
      * * `businessNameStatus` - Filter by business name comparison status (0=NotValidated, 1=Valid, 2=Invalid, 3=Error)
      * * `businessName` - Filter by business name
-     * * `validationSource` - Filter by validation source ('VIES' or 'ELR')
+     * * `validationSource` - Filter by validation source ('VIES', 'ABN', 'GSTIN', or 'ITA')
      * * `validationDate` - Filter by last validation timestamp (e.g., `validationDate gt 2026-01-01`)
      * * `createdDate` - Filter by record creation timestamp (e.g., `createdDate ge 2026-01-01`)
      * * `modifiedDate` - Filter by record modification timestamp (e.g., `modifiedDate gt 2026-05-01T00:00:00Z`)
@@ -5593,7 +5663,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CustomerVatNumberModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerVatNumberModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CustomerVatNumberModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerVatNumberModel>>(){},"26.11.1"));
     }
 
     /**
@@ -5636,7 +5706,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CompanyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CompanyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -5679,7 +5749,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CompanyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CompanyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyModel>>(){},"26.11.1"));
     }
 
     /**
@@ -5710,7 +5780,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<CompanyConfigurationModel> setCompanyConfiguration(Integer id, ArrayList<CompanyConfigurationModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}/configuration");
         path.applyField("id", id);
-        return ((RestCall<ArrayList<CompanyConfigurationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyConfigurationModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<CompanyConfigurationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyConfigurationModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -5741,7 +5811,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<CompanyConfigurationModel>> setCompanyConfigurationAsync(Integer id, ArrayList<CompanyConfigurationModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}/configuration");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<CompanyConfigurationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyConfigurationModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<CompanyConfigurationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyConfigurationModel>>(){},"26.11.1"));
     }
 
     /**
@@ -5771,7 +5841,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public CompanyModel updateCompany(Integer id, CompanyModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}");
         path.applyField("id", id);
-        return ((RestCall<CompanyModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CompanyModel>(){},"26.10.1")).call();
+        return ((RestCall<CompanyModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CompanyModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -5801,7 +5871,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<CompanyModel> updateCompanyAsync(Integer id, CompanyModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<CompanyModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CompanyModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CompanyModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CompanyModel>(){},"26.11.1"));
     }
 
     /**
@@ -5829,7 +5899,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/parameters/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<CompanyParameterDetailModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CompanyParameterDetailModel>(){},"26.10.1")).call();
+        return ((RestCall<CompanyParameterDetailModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CompanyParameterDetailModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -5857,7 +5927,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/parameters/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<CompanyParameterDetailModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CompanyParameterDetailModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CompanyParameterDetailModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CompanyParameterDetailModel>(){},"26.11.1"));
     }
 
     /**
@@ -5869,8 +5939,8 @@ This endpoint is secured and requires appropriate subscription and permission le
      * validation-related fields (`vatNumberStatus`, `registeredBusinessName`,
      * `businessNameStatus`, `validationDate`, `validationSource`) are managed by the
      * system and are refreshed automatically: every successful PUT re-triggers a
-     * synchronous VAT validation against the ELR / Directory Search service (which
-     * proxies VIES). This makes "Fix" flows work as expected — correcting an
+     * synchronous VAT validation through ELR against the relevant tax authority (VIES for EU/NI,
+     * ABR for Australia, GSTN for India, Israel Tax Authority for Israel). This makes "Fix" flows work as expected — correcting an
      * invalid VAT number immediately updates its status.
      * 
      * ### Security Policies
@@ -5887,7 +5957,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vatnumbers/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<CustomerVatNumberModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CustomerVatNumberModel>(){},"26.10.1")).call();
+        return ((RestCall<CustomerVatNumberModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CustomerVatNumberModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -5899,8 +5969,8 @@ This endpoint is secured and requires appropriate subscription and permission le
      * validation-related fields (`vatNumberStatus`, `registeredBusinessName`,
      * `businessNameStatus`, `validationDate`, `validationSource`) are managed by the
      * system and are refreshed automatically: every successful PUT re-triggers a
-     * synchronous VAT validation against the ELR / Directory Search service (which
-     * proxies VIES). This makes "Fix" flows work as expected — correcting an
+     * synchronous VAT validation through ELR against the relevant tax authority (VIES for EU/NI,
+     * ABR for Australia, GSTN for India, Israel Tax Authority for Israel). This makes "Fix" flows work as expected — correcting an
      * invalid VAT number immediately updates its status.
      * 
      * ### Security Policies
@@ -5917,14 +5987,15 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vatnumbers/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<CustomerVatNumberModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CustomerVatNumberModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CustomerVatNumberModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CustomerVatNumberModel>(){},"26.11.1"));
     }
 
     /**
      * Validate a VAT Number without storing it
      * 
-     * Performs a synchronous VAT number validation against the ELR / Directory Search service
-     * (which proxies VIES) without persisting any record in the `CustomerVatNumber` table.
+     * Performs a synchronous VAT number validation through ELR against the relevant tax authority
+     * (VIES for EU/NI, ABR for Australia, GSTN for India, Israel Tax Authority for Israel)
+     * without persisting any record in the `CustomerVatNumber` table.
      *             
      * This is useful for UI flows that allow the user to "test" a VAT number before
      * deciding whether to add it. The response payload mirrors the shape returned by
@@ -5944,14 +6015,15 @@ This endpoint is secured and requires appropriate subscription and permission le
     public CustomerVatNumberModel validateVatNumber(Integer companyId, CustomerVatNumberModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vatnumbers/validate");
         path.applyField("companyId", companyId);
-        return ((RestCall<CustomerVatNumberModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomerVatNumberModel>(){},"26.10.1")).call();
+        return ((RestCall<CustomerVatNumberModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomerVatNumberModel>(){},"26.11.1")).call();
     }
 
     /**
      * Validate a VAT Number without storing it
      * 
-     * Performs a synchronous VAT number validation against the ELR / Directory Search service
-     * (which proxies VIES) without persisting any record in the `CustomerVatNumber` table.
+     * Performs a synchronous VAT number validation through ELR against the relevant tax authority
+     * (VIES for EU/NI, ABR for Australia, GSTN for India, Israel Tax Authority for Israel)
+     * without persisting any record in the `CustomerVatNumber` table.
      *             
      * This is useful for UI flows that allow the user to "test" a VAT number before
      * deciding whether to add it. The response payload mirrors the shape returned by
@@ -5971,7 +6043,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<CustomerVatNumberModel> validateVatNumberAsync(Integer companyId, CustomerVatNumberModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vatnumbers/validate");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<CustomerVatNumberModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomerVatNumberModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CustomerVatNumberModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomerVatNumberModel>(){},"26.11.1"));
     }
 
     /**
@@ -6004,7 +6076,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<JurisNameModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisNameModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<JurisNameModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisNameModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -6037,7 +6109,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<JurisNameModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisNameModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<JurisNameModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisNameModel>>(){},"26.11.1"));
     }
 
     /**
@@ -6072,7 +6144,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$filter", filter);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ComplianceRateOptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ComplianceRateOptionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ComplianceRateOptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ComplianceRateOptionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -6107,7 +6179,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$filter", filter);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ComplianceRateOptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ComplianceRateOptionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ComplianceRateOptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ComplianceRateOptionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -6132,7 +6204,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ComplianceStateConfigModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ComplianceStateConfigModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ComplianceStateConfigModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ComplianceStateConfigModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -6157,7 +6229,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ComplianceStateConfigModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ComplianceStateConfigModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ComplianceStateConfigModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ComplianceStateConfigModel>>(){},"26.11.1"));
     }
 
     /**
@@ -6190,7 +6262,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ReportCodeOptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ReportCodeOptionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ReportCodeOptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ReportCodeOptionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -6223,7 +6295,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ReportCodeOptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ReportCodeOptionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ReportCodeOptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ReportCodeOptionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -6248,7 +6320,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TaxTypeMappingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxTypeMappingModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxTypeMappingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxTypeMappingModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -6273,7 +6345,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TaxTypeMappingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxTypeMappingModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxTypeMappingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxTypeMappingModel>>(){},"26.11.1"));
     }
 
     /**
@@ -6295,7 +6367,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<ContactModel> createContacts(Integer companyId, ArrayList<ContactModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/contacts");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<ContactModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ContactModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ContactModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ContactModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -6317,7 +6389,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<ContactModel>> createContactsAsync(Integer companyId, ArrayList<ContactModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/contacts");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<ContactModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ContactModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ContactModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ContactModel>>(){},"26.11.1"));
     }
 
     /**
@@ -6338,7 +6410,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/contacts/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -6359,7 +6431,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/contacts/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -6382,7 +6454,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/contacts/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ContactModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ContactModel>(){},"26.10.1")).call();
+        return ((RestCall<ContactModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ContactModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -6405,7 +6477,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/contacts/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ContactModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ContactModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ContactModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ContactModel>(){},"26.11.1"));
     }
 
     /**
@@ -6435,7 +6507,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ContactModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ContactModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ContactModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ContactModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -6465,7 +6537,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ContactModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ContactModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ContactModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ContactModel>>(){},"26.11.1"));
     }
 
     /**
@@ -6495,7 +6567,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ContactModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ContactModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ContactModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ContactModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -6525,7 +6597,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ContactModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ContactModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ContactModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ContactModel>>(){},"26.11.1"));
     }
 
     /**
@@ -6551,7 +6623,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/contacts/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ContactModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ContactModel>(){},"26.10.1")).call();
+        return ((RestCall<ContactModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ContactModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -6577,7 +6649,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/contacts/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ContactModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ContactModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ContactModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ContactModel>(){},"26.11.1"));
     }
 
     /**
@@ -6591,7 +6663,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public CostCenterBulkUploadOutputModel bulkUploadCostCenters(Integer companyid, CostCenterBulkUploadInputModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/costcenters/$upload");
         path.applyField("companyid", companyid);
-        return ((RestCall<CostCenterBulkUploadOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CostCenterBulkUploadOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<CostCenterBulkUploadOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CostCenterBulkUploadOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -6605,7 +6677,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<CostCenterBulkUploadOutputModel> bulkUploadCostCentersAsync(Integer companyid, CostCenterBulkUploadInputModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/costcenters/$upload");
         path.applyField("companyid", companyid);
-        return this.threadPool.submit((RestCall<CostCenterBulkUploadOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CostCenterBulkUploadOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CostCenterBulkUploadOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CostCenterBulkUploadOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -6622,7 +6694,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public CostCenterSuccessResponseModel createCostCenter(Integer companyid, CostCenterRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/costcenters");
         path.applyField("companyid", companyid);
-        return ((RestCall<CostCenterSuccessResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CostCenterSuccessResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<CostCenterSuccessResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CostCenterSuccessResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -6639,7 +6711,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<CostCenterSuccessResponseModel> createCostCenterAsync(Integer companyid, CostCenterRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/costcenters");
         path.applyField("companyid", companyid);
-        return this.threadPool.submit((RestCall<CostCenterSuccessResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CostCenterSuccessResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CostCenterSuccessResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CostCenterSuccessResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -6654,7 +6726,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/costcenters/{costcenterid}");
         path.applyField("companyid", companyid);
         path.applyField("costcenterid", costcenterid);
-        return ((RestCall<TaxProfileErrorResponseModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<TaxProfileErrorResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<TaxProfileErrorResponseModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<TaxProfileErrorResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -6669,7 +6741,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/costcenters/{costcenterid}");
         path.applyField("companyid", companyid);
         path.applyField("costcenterid", costcenterid);
-        return this.threadPool.submit((RestCall<TaxProfileErrorResponseModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<TaxProfileErrorResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TaxProfileErrorResponseModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<TaxProfileErrorResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -6684,7 +6756,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/costcenters/{costcenterid}");
         path.applyField("companyid", companyid);
         path.applyField("costcenterid", costcenterid);
-        return ((RestCall<CostCenterSuccessResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CostCenterSuccessResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<CostCenterSuccessResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CostCenterSuccessResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -6699,7 +6771,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/costcenters/{costcenterid}");
         path.applyField("companyid", companyid);
         path.applyField("costcenterid", costcenterid);
-        return this.threadPool.submit((RestCall<CostCenterSuccessResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CostCenterSuccessResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CostCenterSuccessResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CostCenterSuccessResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -6722,7 +6794,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CostCenterSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CostCenterSuccessResponseModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CostCenterSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CostCenterSuccessResponseModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -6745,7 +6817,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CostCenterSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CostCenterSuccessResponseModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CostCenterSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CostCenterSuccessResponseModel>>(){},"26.11.1"));
     }
 
     /**
@@ -6766,7 +6838,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CostCenterSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CostCenterSuccessResponseModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CostCenterSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CostCenterSuccessResponseModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -6787,7 +6859,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CostCenterSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CostCenterSuccessResponseModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CostCenterSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CostCenterSuccessResponseModel>>(){},"26.11.1"));
     }
 
     /**
@@ -6803,7 +6875,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/costcenters/{costcenterid}");
         path.applyField("companyid", companyid);
         path.applyField("costcenterid", costcenterid);
-        return ((RestCall<CostCenterSuccessResponseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CostCenterSuccessResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<CostCenterSuccessResponseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CostCenterSuccessResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -6819,7 +6891,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/costcenters/{costcenterid}");
         path.applyField("companyid", companyid);
         path.applyField("costcenterid", costcenterid);
-        return this.threadPool.submit((RestCall<CostCenterSuccessResponseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CostCenterSuccessResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CostCenterSuccessResponseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CostCenterSuccessResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -6848,7 +6920,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<AccountCurrencyRoundingRuleModel> createCurrencyRoundingRules(Integer accountId, ArrayList<AccountCurrencyRoundingRuleModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/currencyroundingrules");
         path.applyField("accountId", accountId);
-        return ((RestCall<ArrayList<AccountCurrencyRoundingRuleModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AccountCurrencyRoundingRuleModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<AccountCurrencyRoundingRuleModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AccountCurrencyRoundingRuleModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -6877,7 +6949,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<AccountCurrencyRoundingRuleModel>> createCurrencyRoundingRulesAsync(Integer accountId, ArrayList<AccountCurrencyRoundingRuleModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/currencyroundingrules");
         path.applyField("accountId", accountId);
-        return this.threadPool.submit((RestCall<ArrayList<AccountCurrencyRoundingRuleModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AccountCurrencyRoundingRuleModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<AccountCurrencyRoundingRuleModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AccountCurrencyRoundingRuleModel>>(){},"26.11.1"));
     }
 
     /**
@@ -6899,7 +6971,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/currencyroundingrules/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -6921,7 +6993,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/currencyroundingrules/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -6942,7 +7014,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/currencyroundingrules/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return ((RestCall<AccountCurrencyRoundingRuleModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AccountCurrencyRoundingRuleModel>(){},"26.10.1")).call();
+        return ((RestCall<AccountCurrencyRoundingRuleModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AccountCurrencyRoundingRuleModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -6963,7 +7035,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/currencyroundingrules/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<AccountCurrencyRoundingRuleModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AccountCurrencyRoundingRuleModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<AccountCurrencyRoundingRuleModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AccountCurrencyRoundingRuleModel>(){},"26.11.1"));
     }
 
     /**
@@ -7001,7 +7073,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<AccountCurrencyRoundingRuleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AccountCurrencyRoundingRuleModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<AccountCurrencyRoundingRuleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AccountCurrencyRoundingRuleModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -7039,7 +7111,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<AccountCurrencyRoundingRuleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AccountCurrencyRoundingRuleModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<AccountCurrencyRoundingRuleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AccountCurrencyRoundingRuleModel>>(){},"26.11.1"));
     }
 
     /**
@@ -7063,7 +7135,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/currencyroundingrules/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return ((RestCall<AccountCurrencyRoundingRuleModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<AccountCurrencyRoundingRuleModel>(){},"26.10.1")).call();
+        return ((RestCall<AccountCurrencyRoundingRuleModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<AccountCurrencyRoundingRuleModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -7087,7 +7159,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/currencyroundingrules/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<AccountCurrencyRoundingRuleModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<AccountCurrencyRoundingRuleModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<AccountCurrencyRoundingRuleModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<AccountCurrencyRoundingRuleModel>(){},"26.11.1"));
     }
 
     /**
@@ -7115,7 +7187,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/shiptostate");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<FetchResult<StateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<StateModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<StateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<StateModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -7143,7 +7215,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/shiptostate");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<FetchResult<StateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<StateModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<StateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<StateModel>>(){},"26.11.1"));
     }
 
     /**
@@ -7178,7 +7250,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<CustomerModel> createCustomers(Integer companyId, ArrayList<CustomerModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<CustomerModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CustomerModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<CustomerModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CustomerModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -7213,7 +7285,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<CustomerModel>> createCustomersAsync(Integer companyId, ArrayList<CustomerModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<CustomerModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CustomerModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<CustomerModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CustomerModel>>(){},"26.11.1"));
     }
 
     /**
@@ -7246,7 +7318,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<Void>)restCallFactory.createRestCall("delete", path, null, new TypeToken<Void>(){},"26.10.1")).call();
+        return ((RestCall<Void>)restCallFactory.createRestCall("delete", path, null, new TypeToken<Void>(){},"26.11.1")).call();
     }
 
     /**
@@ -7279,7 +7351,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("delete", path, null, new TypeToken<Void>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("delete", path, null, new TypeToken<Void>(){},"26.11.1"));
     }
 
     /**
@@ -7307,7 +7379,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/custom-fields");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<Void>)restCallFactory.createRestCall("delete", path, model, new TypeToken<Void>(){},"26.10.1")).call();
+        return ((RestCall<Void>)restCallFactory.createRestCall("delete", path, model, new TypeToken<Void>(){},"26.11.1")).call();
     }
 
     /**
@@ -7335,7 +7407,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/custom-fields");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("delete", path, model, new TypeToken<Void>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("delete", path, model, new TypeToken<Void>(){},"26.11.1"));
     }
 
     /**
@@ -7383,7 +7455,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
         path.addQuery("$include", include);
-        return ((RestCall<CustomerModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomerModel>(){},"26.10.1")).call();
+        return ((RestCall<CustomerModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomerModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -7431,7 +7503,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<CustomerModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomerModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CustomerModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomerModel>(){},"26.11.1"));
     }
 
     /**
@@ -7468,7 +7540,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/attributes/link");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<FetchResult<CustomerAttributeModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<FetchResult<CustomerAttributeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CustomerAttributeModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<FetchResult<CustomerAttributeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -7505,7 +7577,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/attributes/link");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<FetchResult<CustomerAttributeModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<FetchResult<CustomerAttributeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CustomerAttributeModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<FetchResult<CustomerAttributeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -7539,7 +7611,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/certificates/link");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -7573,7 +7645,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/certificates/link");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateModel>>(){},"26.11.1"));
     }
 
     /**
@@ -7608,7 +7680,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/billto/{code}/shipto/link");
         path.applyField("companyId", companyId);
         path.applyField("code", code);
-        return ((RestCall<CustomerModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomerModel>(){},"26.10.1")).call();
+        return ((RestCall<CustomerModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomerModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -7643,7 +7715,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/billto/{code}/shipto/link");
         path.applyField("companyId", companyId);
         path.applyField("code", code);
-        return this.threadPool.submit((RestCall<CustomerModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomerModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CustomerModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomerModel>(){},"26.11.1"));
     }
 
     /**
@@ -7670,7 +7742,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/certificates/active");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.10.1")).call();
+        return ((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -7697,7 +7769,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/certificates/active");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.11.1"));
     }
 
     /**
@@ -7733,7 +7805,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/attributes");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<FetchResult<CustomerAttributeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerAttributeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CustomerAttributeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerAttributeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -7769,7 +7841,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/attributes");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<FetchResult<CustomerAttributeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerAttributeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CustomerAttributeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerAttributeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -7796,8 +7868,8 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Swagger Name: AvaTaxClient
      * @param companyId The unique ID number of the company that recorded this customer
      * @param customerCode The unique code representing this customer
-     * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of customers linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate   * jurisdictions - Retrieves the list of jurisdictions associated with the certificate
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* originalFilename, exemptionNumber, jurisdictions, ecmsId, ecmsStatus, pdf, pages
+     * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of customers linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate   * jurisdictions - Retrieves the list of jurisdictions associated with the certificate   * product_exemptions - Retrieves the product exemption categories the certificate is limited to
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* originalFilename, exemptionNumber, jurisdictions, productExemptionCategories, ecmsId, ecmsStatus, pdf, pages
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -7812,7 +7884,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -7839,8 +7911,8 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Swagger Name: AvaTaxClient
      * @param companyId The unique ID number of the company that recorded this customer
      * @param customerCode The unique code representing this customer
-     * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of customers linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate   * jurisdictions - Retrieves the list of jurisdictions associated with the certificate
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* originalFilename, exemptionNumber, jurisdictions, ecmsId, ecmsStatus, pdf, pages
+     * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of customers linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate   * jurisdictions - Retrieves the list of jurisdictions associated with the certificate   * product_exemptions - Retrieves the product exemption categories the certificate is limited to
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* originalFilename, exemptionNumber, jurisdictions, productExemptionCategories, ecmsId, ecmsStatus, pdf, pages
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -7855,7 +7927,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateModel>>(){},"26.11.1"));
     }
 
     /**
@@ -7881,7 +7953,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/custom-fields");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.10.1")).call();
+        return ((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -7907,7 +7979,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/custom-fields");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.11.1"));
     }
 
     /**
@@ -7935,7 +8007,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/certificates/inactive");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.10.1")).call();
+        return ((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -7963,7 +8035,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/certificates/inactive");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.11.1"));
     }
 
     /**
@@ -7990,7 +8062,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/shiptostate");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<FetchResult<StateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<StateModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<StateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<StateModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -8017,7 +8089,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/shiptostate");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<FetchResult<StateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<StateModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<StateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<StateModel>>(){},"26.11.1"));
     }
 
     /**
@@ -8057,7 +8129,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("customerCode", customerCode);
         path.applyField("country", country);
         path.applyField("region", region);
-        return ((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.10.1")).call();
+        return ((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -8097,7 +8169,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("customerCode", customerCode);
         path.applyField("country", country);
         path.applyField("region", region);
-        return this.threadPool.submit((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ExemptionStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExemptionStatusModel>(){},"26.11.1"));
     }
 
     /**
@@ -8137,7 +8209,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Swagger Name: AvaTaxClient
      * @param companyId The unique ID number of the company that recorded this customer
      * @param include OPTIONAL - You can specify any of the values in `certificates`, `attributes`, `active_certificates`, `histories`, `logs`, `jobs`, `billTos`, `shipTos`, `shipToStates`, and `custom_fields` to fetch additional information for this certificate.
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* isoCode
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -8151,7 +8223,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -8191,7 +8263,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Swagger Name: AvaTaxClient
      * @param companyId The unique ID number of the company that recorded this customer
      * @param include OPTIONAL - You can specify any of the values in `certificates`, `attributes`, `active_certificates`, `histories`, `logs`, `jobs`, `billTos`, `shipTos`, `shipToStates`, and `custom_fields` to fetch additional information for this certificate.
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* isoCode
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -8205,7 +8277,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CustomerModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomerModel>>(){},"26.11.1"));
     }
 
     /**
@@ -8233,7 +8305,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/shiptostate");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<FetchResult<StateModel>>)restCallFactory.createRestCall("delete", path, model, new TypeToken<FetchResult<StateModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<StateModel>>)restCallFactory.createRestCall("delete", path, model, new TypeToken<FetchResult<StateModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -8261,7 +8333,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/shiptostate");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<FetchResult<StateModel>>)restCallFactory.createRestCall("delete", path, model, new TypeToken<FetchResult<StateModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<StateModel>>)restCallFactory.createRestCall("delete", path, model, new TypeToken<FetchResult<StateModel>>(){},"26.11.1"));
     }
 
     /**
@@ -8298,7 +8370,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/attributes/unlink");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<FetchResult<CustomerAttributeModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<FetchResult<CustomerAttributeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CustomerAttributeModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<FetchResult<CustomerAttributeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -8335,7 +8407,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/attributes/unlink");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<FetchResult<CustomerAttributeModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<FetchResult<CustomerAttributeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CustomerAttributeModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<FetchResult<CustomerAttributeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -8369,7 +8441,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/certificates/unlink");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -8403,7 +8475,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/certificates/unlink");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CertificateModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<CertificateModel>>(){},"26.11.1"));
     }
 
     /**
@@ -8437,7 +8509,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<CustomerModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CustomerModel>(){},"26.10.1")).call();
+        return ((RestCall<CustomerModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CustomerModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -8471,7 +8543,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<CustomerModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CustomerModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CustomerModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CustomerModel>(){},"26.11.1"));
     }
 
     /**
@@ -8499,7 +8571,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/custom-fields");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return ((RestCall<Void>)restCallFactory.createRestCall("put", path, model, new TypeToken<Void>(){},"26.10.1")).call();
+        return ((RestCall<Void>)restCallFactory.createRestCall("put", path, model, new TypeToken<Void>(){},"26.11.1")).call();
     }
 
     /**
@@ -8527,7 +8599,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customers/{customerCode}/custom-fields");
         path.applyField("companyId", companyId);
         path.applyField("customerCode", customerCode);
-        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("put", path, model, new TypeToken<Void>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("put", path, model, new TypeToken<Void>(){},"26.11.1"));
     }
 
     /**
@@ -8640,7 +8712,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public CustomRuleOutputModel createCustomRule(Integer companyId, CustomRuleInputModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customrules");
         path.applyField("companyId", companyId);
-        return ((RestCall<CustomRuleOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomRuleOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<CustomRuleOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomRuleOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -8753,7 +8825,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<CustomRuleOutputModel> createCustomRuleAsync(Integer companyId, CustomRuleInputModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customrules");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<CustomRuleOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomRuleOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CustomRuleOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomRuleOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -8786,7 +8858,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customrules/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -8819,7 +8891,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customrules/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -8873,7 +8945,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return ((RestCall<CustomRulesExportModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomRulesExportModel>(){},"26.10.1")).call();
+        return ((RestCall<CustomRulesExportModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomRulesExportModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -8927,7 +8999,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return this.threadPool.submit((RestCall<CustomRulesExportModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomRulesExportModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CustomRulesExportModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomRulesExportModel>(){},"26.11.1"));
     }
 
     /**
@@ -8959,7 +9031,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customrules/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<CustomRuleOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomRuleOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<CustomRuleOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomRuleOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -8991,7 +9063,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customrules/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<CustomRuleOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomRuleOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CustomRuleOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CustomRuleOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -9031,7 +9103,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CustomRuleComponentDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleComponentDefinitionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CustomRuleComponentDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleComponentDefinitionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -9071,7 +9143,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CustomRuleComponentDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleComponentDefinitionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CustomRuleComponentDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleComponentDefinitionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -9106,7 +9178,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CustomRuleFieldDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleFieldDefinitionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CustomRuleFieldDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleFieldDefinitionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -9141,7 +9213,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CustomRuleFieldDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleFieldDefinitionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CustomRuleFieldDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleFieldDefinitionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -9163,7 +9235,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public CustomRuleDefinitionOutputModel getCustomRuleTemplate(Integer companyId, CustomRuleTemplateRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customrules/definitions/template");
         path.applyField("companyId", companyId);
-        return ((RestCall<CustomRuleDefinitionOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomRuleDefinitionOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<CustomRuleDefinitionOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomRuleDefinitionOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -9185,7 +9257,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<CustomRuleDefinitionOutputModel> getCustomRuleTemplateAsync(Integer companyId, CustomRuleTemplateRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customrules/definitions/template");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<CustomRuleDefinitionOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomRuleDefinitionOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CustomRuleDefinitionOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomRuleDefinitionOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -9233,7 +9305,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CustomRuleTokenDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleTokenDefinitionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CustomRuleTokenDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleTokenDefinitionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -9281,7 +9353,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CustomRuleTokenDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleTokenDefinitionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CustomRuleTokenDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleTokenDefinitionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -9334,7 +9406,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("includeEntities", includeEntities);
-        return ((RestCall<FetchResult<CustomRuleSummaryModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleSummaryModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CustomRuleSummaryModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleSummaryModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -9387,7 +9459,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("includeEntities", includeEntities);
-        return this.threadPool.submit((RestCall<FetchResult<CustomRuleSummaryModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleSummaryModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CustomRuleSummaryModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CustomRuleSummaryModel>>(){},"26.11.1"));
     }
 
     /**
@@ -9507,7 +9579,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customrules/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<CustomRuleOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CustomRuleOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<CustomRuleOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CustomRuleOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -9627,7 +9699,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customrules/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<CustomRuleOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CustomRuleOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CustomRuleOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CustomRuleOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -9664,7 +9736,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public CustomRuleValidationResultModel validateCustomRule(Integer companyId, CustomRuleInputModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customrules/validate");
         path.applyField("companyId", companyId);
-        return ((RestCall<CustomRuleValidationResultModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomRuleValidationResultModel>(){},"26.10.1")).call();
+        return ((RestCall<CustomRuleValidationResultModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomRuleValidationResultModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -9701,7 +9773,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<CustomRuleValidationResultModel> validateCustomRuleAsync(Integer companyId, CustomRuleInputModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/customrules/validate");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<CustomRuleValidationResultModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomRuleValidationResultModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CustomRuleValidationResultModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CustomRuleValidationResultModel>(){},"26.11.1"));
     }
 
     /**
@@ -9722,7 +9794,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<DataSourceModel> createDataSources(Integer companyId, ArrayList<DataSourceModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/datasources");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<DataSourceModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<DataSourceModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<DataSourceModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<DataSourceModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -9743,7 +9815,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<DataSourceModel>> createDataSourcesAsync(Integer companyId, ArrayList<DataSourceModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/datasources");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<DataSourceModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<DataSourceModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<DataSourceModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<DataSourceModel>>(){},"26.11.1"));
     }
 
     /**
@@ -9765,7 +9837,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/datasources/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -9787,7 +9859,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/datasources/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -9809,7 +9881,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/datasources/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<DataSourceModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<DataSourceModel>(){},"26.10.1")).call();
+        return ((RestCall<DataSourceModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<DataSourceModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -9831,7 +9903,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/datasources/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<DataSourceModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<DataSourceModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<DataSourceModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<DataSourceModel>(){},"26.11.1"));
     }
 
     /**
@@ -9859,7 +9931,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<DataSourceModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<DataSourceModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<DataSourceModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<DataSourceModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -9887,7 +9959,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<DataSourceModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<DataSourceModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<DataSourceModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<DataSourceModel>>(){},"26.11.1"));
     }
 
     /**
@@ -9916,7 +9988,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<DataSourceModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<DataSourceModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<DataSourceModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<DataSourceModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -9945,7 +10017,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<DataSourceModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<DataSourceModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<DataSourceModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<DataSourceModel>>(){},"26.11.1"));
     }
 
     /**
@@ -9968,7 +10040,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/datasources/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<DataSourceModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<DataSourceModel>(){},"26.10.1")).call();
+        return ((RestCall<DataSourceModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<DataSourceModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -9991,7 +10063,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/datasources/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<DataSourceModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<DataSourceModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<DataSourceModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<DataSourceModel>(){},"26.11.1"));
     }
 
     /**
@@ -10021,7 +10093,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/crossborder/{country}/{hsCode}/hierarchy");
         path.applyField("country", country);
         path.applyField("hsCode", hsCode);
-        return ((RestCall<FetchResult<HsCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<HsCodeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<HsCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<HsCodeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10051,7 +10123,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/crossborder/{country}/{hsCode}/hierarchy");
         path.applyField("country", country);
         path.applyField("hsCode", hsCode);
-        return this.threadPool.submit((RestCall<FetchResult<HsCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<HsCodeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<HsCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<HsCodeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10070,7 +10142,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<MarketplaceModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MarketplaceModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<MarketplaceModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MarketplaceModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10089,7 +10161,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<MarketplaceModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MarketplaceModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<MarketplaceModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MarketplaceModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10108,7 +10180,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<UnitOfBasisModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UnitOfBasisModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<UnitOfBasisModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UnitOfBasisModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10127,7 +10199,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<UnitOfBasisModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UnitOfBasisModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<UnitOfBasisModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UnitOfBasisModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10152,7 +10224,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<AvaFileFormModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AvaFileFormModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<AvaFileFormModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AvaFileFormModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10177,7 +10249,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<AvaFileFormModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AvaFileFormModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<AvaFileFormModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<AvaFileFormModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10205,7 +10277,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10233,7 +10305,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CertificateAttributeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateAttributeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10259,7 +10331,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ExemptionReasonModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExemptionReasonModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ExemptionReasonModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExemptionReasonModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10285,7 +10357,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ExemptionReasonModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExemptionReasonModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ExemptionReasonModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExemptionReasonModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10311,7 +10383,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ExposureZoneModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExposureZoneModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ExposureZoneModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExposureZoneModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10337,7 +10409,73 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ExposureZoneModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExposureZoneModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ExposureZoneModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExposureZoneModel>>(){},"26.11.1"));
+    }
+
+    /**
+     * List product exemption categories defined by a company
+     * 
+     * List the product exemption categories defined by a company either specified by the user or the user's default company.
+     *             
+     * A product exemption category groups the tax codes an exemption certificate can be limited to. A certificate
+     * limited to one or more categories is only exempt for transaction lines whose tax code belongs to one of
+     * those categories. Categories are configured in the exemption certificate management portal and are
+     * identified by name.
+     *             
+     * To see the categories a certificate is limited to, specify `$include=product_exemptions` when calling
+     * `GetCertificate` or `QueryCertificates`.
+     *             
+     * If you see the 'CertCaptureNotConfiguredError', please use CheckProvision and RequestProvision endpoints to
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyid Id of the company the user wish to fetch the product exemption categories from. If not specified the API will use user's default company.
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* taxCodes
+     * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
+     * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
+     * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
+     * @return FetchResult<CertificateProductExemptionCategoryModel>
+     */
+    public FetchResult<CertificateProductExemptionCategoryModel> listCertificateProductExemptionCategories(Integer companyid, String filter, Integer top, Integer skip, String orderBy) throws Exception {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/certificateproductexemptioncategories");
+        path.addQuery("companyid", companyid);
+        path.addQuery("$filter", filter);
+        path.addQuery("$top", top);
+        path.addQuery("$skip", skip);
+        path.addQuery("$orderBy", orderBy);
+        return ((RestCall<FetchResult<CertificateProductExemptionCategoryModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateProductExemptionCategoryModel>>(){},"26.11.1")).call();
+    }
+
+    /**
+     * List product exemption categories defined by a company
+     * 
+     * List the product exemption categories defined by a company either specified by the user or the user's default company.
+     *             
+     * A product exemption category groups the tax codes an exemption certificate can be limited to. A certificate
+     * limited to one or more categories is only exempt for transaction lines whose tax code belongs to one of
+     * those categories. Categories are configured in the exemption certificate management portal and are
+     * identified by name.
+     *             
+     * To see the categories a certificate is limited to, specify `$include=product_exemptions` when calling
+     * `GetCertificate` or `QueryCertificates`.
+     *             
+     * If you see the 'CertCaptureNotConfiguredError', please use CheckProvision and RequestProvision endpoints to
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyid Id of the company the user wish to fetch the product exemption categories from. If not specified the API will use user's default company.
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* taxCodes
+     * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
+     * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
+     * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
+     * @return FetchResult<CertificateProductExemptionCategoryModel>
+     */
+    public Future<FetchResult<CertificateProductExemptionCategoryModel>> listCertificateProductExemptionCategoriesAsync(Integer companyid, String filter, Integer top, Integer skip, String orderBy) {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/certificateproductexemptioncategories");
+        path.addQuery("companyid", companyid);
+        path.addQuery("$filter", filter);
+        path.addQuery("$top", top);
+        path.addQuery("$skip", skip);
+        path.addQuery("$orderBy", orderBy);
+        return this.threadPool.submit((RestCall<FetchResult<CertificateProductExemptionCategoryModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CertificateProductExemptionCategoryModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10359,7 +10497,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ClassificationParameterUsageMapModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ClassificationParameterUsageMapModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ClassificationParameterUsageMapModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ClassificationParameterUsageMapModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10381,7 +10519,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ClassificationParameterUsageMapModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ClassificationParameterUsageMapModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ClassificationParameterUsageMapModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ClassificationParameterUsageMapModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10402,7 +10540,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CommunicationsTSPairModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CommunicationsTSPairModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CommunicationsTSPairModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CommunicationsTSPairModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10423,7 +10561,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CommunicationsTSPairModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CommunicationsTSPairModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CommunicationsTSPairModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CommunicationsTSPairModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10444,7 +10582,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CommunicationsTransactionTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CommunicationsTransactionTypeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CommunicationsTransactionTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CommunicationsTransactionTypeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10465,7 +10603,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CommunicationsTransactionTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CommunicationsTransactionTypeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CommunicationsTransactionTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CommunicationsTransactionTypeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10486,7 +10624,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CommunicationsTSPairModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CommunicationsTSPairModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CommunicationsTSPairModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CommunicationsTSPairModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10507,7 +10645,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CommunicationsTSPairModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CommunicationsTSPairModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CommunicationsTSPairModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CommunicationsTSPairModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10535,7 +10673,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$scope", scope);
-        return ((RestCall<FetchResult<IsoCountryModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoCountryModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<IsoCountryModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoCountryModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10563,7 +10701,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$scope", scope);
-        return this.threadPool.submit((RestCall<FetchResult<IsoCountryModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoCountryModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<IsoCountryModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoCountryModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10590,7 +10728,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CoverLetterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CoverLetterModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CoverLetterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CoverLetterModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10617,7 +10755,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CoverLetterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CoverLetterModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CoverLetterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CoverLetterModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10653,7 +10791,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<HsCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<HsCodeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<HsCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<HsCodeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10689,7 +10827,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<HsCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<HsCodeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<HsCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<HsCodeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10711,7 +10849,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public FetchResult<HsCodeModel> listCrossBorderSections() throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/crossborder/sections");
-        return ((RestCall<FetchResult<HsCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<HsCodeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<HsCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<HsCodeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10733,7 +10871,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<FetchResult<HsCodeModel>> listCrossBorderSectionsAsync() {
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/crossborder/sections");
-        return this.threadPool.submit((RestCall<FetchResult<HsCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<HsCodeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<HsCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<HsCodeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10756,7 +10894,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CurrencyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CurrencyModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CurrencyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CurrencyModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10779,7 +10917,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CurrencyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CurrencyModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CurrencyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CurrencyModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10806,7 +10944,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CurrencyRoundingRuleDefaultModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CurrencyRoundingRuleDefaultModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CurrencyRoundingRuleDefaultModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CurrencyRoundingRuleDefaultModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10833,7 +10971,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CurrencyRoundingRuleDefaultModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CurrencyRoundingRuleDefaultModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CurrencyRoundingRuleDefaultModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CurrencyRoundingRuleDefaultModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10857,7 +10995,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<EntityUseCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<EntityUseCodeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<EntityUseCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<EntityUseCodeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10881,7 +11019,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<EntityUseCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<EntityUseCodeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<EntityUseCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<EntityUseCodeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10917,7 +11055,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return ((RestCall<FetchResult<ExchangeRateProviderDefinitionOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExchangeRateProviderDefinitionOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ExchangeRateProviderDefinitionOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExchangeRateProviderDefinitionOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10953,7 +11091,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return this.threadPool.submit((RestCall<FetchResult<ExchangeRateProviderDefinitionOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExchangeRateProviderDefinitionOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ExchangeRateProviderDefinitionOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExchangeRateProviderDefinitionOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -10974,7 +11112,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<FilingFrequencyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<FilingFrequencyModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<FilingFrequencyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<FilingFrequencyModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -10995,7 +11133,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<FilingFrequencyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<FilingFrequencyModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<FilingFrequencyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<FilingFrequencyModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11012,7 +11150,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public ArrayList<ItemHSCodeClassificationStatusOutputModel> listItemHSCodeClassificationStatus() throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/items/hscode-classification-status");
-        return ((RestCall<ArrayList<ItemHSCodeClassificationStatusOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemHSCodeClassificationStatusOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemHSCodeClassificationStatusOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemHSCodeClassificationStatusOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11029,7 +11167,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<ArrayList<ItemHSCodeClassificationStatusOutputModel>> listItemHSCodeClassificationStatusAsync() {
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/items/hscode-classification-status");
-        return this.threadPool.submit((RestCall<ArrayList<ItemHSCodeClassificationStatusOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemHSCodeClassificationStatusOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemHSCodeClassificationStatusOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemHSCodeClassificationStatusOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11046,7 +11184,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public ArrayList<ItemReverseSyncEventDefinitionOutputModel> listItemReverseSyncEvents() throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/items/events");
-        return ((RestCall<ArrayList<ItemReverseSyncEventDefinitionOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemReverseSyncEventDefinitionOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemReverseSyncEventDefinitionOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemReverseSyncEventDefinitionOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11063,7 +11201,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<ArrayList<ItemReverseSyncEventDefinitionOutputModel>> listItemReverseSyncEventsAsync() {
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/items/events");
-        return this.threadPool.submit((RestCall<ArrayList<ItemReverseSyncEventDefinitionOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemReverseSyncEventDefinitionOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemReverseSyncEventDefinitionOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemReverseSyncEventDefinitionOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11080,7 +11218,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public ArrayList<ItemTaxCodeRecommendationStatusModel> listItemsRecommendationsStatus() throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/items/recommendationstatus");
-        return ((RestCall<ArrayList<ItemTaxCodeRecommendationStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemTaxCodeRecommendationStatusModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemTaxCodeRecommendationStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemTaxCodeRecommendationStatusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11097,7 +11235,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<ArrayList<ItemTaxCodeRecommendationStatusModel>> listItemsRecommendationsStatusAsync() {
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/items/recommendationstatus");
-        return this.threadPool.submit((RestCall<ArrayList<ItemTaxCodeRecommendationStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemTaxCodeRecommendationStatusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemTaxCodeRecommendationStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemTaxCodeRecommendationStatusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11114,7 +11252,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public ArrayList<ItemStatusModel> listItemsStatus() throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/items/status");
-        return ((RestCall<ArrayList<ItemStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemStatusModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemStatusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11131,7 +11269,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<ArrayList<ItemStatusModel>> listItemsStatusAsync() {
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/items/status");
-        return this.threadPool.submit((RestCall<ArrayList<ItemStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemStatusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<ItemStatusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11158,7 +11296,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("companyId", companyId);
-        return ((RestCall<FetchResult<JurisdictionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<JurisdictionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11185,7 +11323,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("companyId", companyId);
-        return this.threadPool.submit((RestCall<FetchResult<JurisdictionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<JurisdictionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11231,7 +11369,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<JurisdictionOverrideModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionOverrideModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<JurisdictionOverrideModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionOverrideModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11277,7 +11415,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<JurisdictionOverrideModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionOverrideModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<JurisdictionOverrideModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionOverrideModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11316,7 +11454,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$includeCustomContent", includeCustomContent);
-        return ((RestCall<FetchResult<JurisdictionRateTypeTaxTypeMappingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionRateTypeTaxTypeMappingModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<JurisdictionRateTypeTaxTypeMappingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionRateTypeTaxTypeMappingModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11355,7 +11493,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$includeCustomContent", includeCustomContent);
-        return this.threadPool.submit((RestCall<FetchResult<JurisdictionRateTypeTaxTypeMappingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionRateTypeTaxTypeMappingModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<JurisdictionRateTypeTaxTypeMappingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionRateTypeTaxTypeMappingModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11379,7 +11517,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<JurisdictionHierarchyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionHierarchyModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<JurisdictionHierarchyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionHierarchyModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11403,7 +11541,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<JurisdictionHierarchyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionHierarchyModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<JurisdictionHierarchyModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionHierarchyModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11446,7 +11584,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$filter", filter);
         path.addQuery("$includeCustomContent", includeCustomContent);
         path.addQuery("$includeRateTypes", includeRateTypes);
-        return ((RestCall<FetchResult<JurisdictionTaxTypesAndSubTypesModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionTaxTypesAndSubTypesModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<JurisdictionTaxTypesAndSubTypesModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionTaxTypesAndSubTypesModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11489,7 +11627,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$filter", filter);
         path.addQuery("$includeCustomContent", includeCustomContent);
         path.addQuery("$includeRateTypes", includeRateTypes);
-        return this.threadPool.submit((RestCall<FetchResult<JurisdictionTaxTypesAndSubTypesModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionTaxTypesAndSubTypesModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<JurisdictionTaxTypesAndSubTypesModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionTaxTypesAndSubTypesModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11510,7 +11648,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("taxSubTypeId", taxSubTypeId);
         path.addQuery("rateTypeId", rateTypeId);
         path.addQuery("$includeCustomContent", includeCustomContent);
-        return ((RestCall<ArrayList<String>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<String>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<String>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<String>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11531,7 +11669,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("taxSubTypeId", taxSubTypeId);
         path.addQuery("rateTypeId", rateTypeId);
         path.addQuery("$includeCustomContent", includeCustomContent);
-        return this.threadPool.submit((RestCall<ArrayList<String>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<String>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<String>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<String>>(){},"26.11.1"));
     }
 
     /**
@@ -11574,7 +11712,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<LocationQuestionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationQuestionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<LocationQuestionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationQuestionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11617,7 +11755,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<LocationQuestionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationQuestionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<LocationQuestionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationQuestionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11636,7 +11774,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<MarketplaceLocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MarketplaceLocationModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<MarketplaceLocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MarketplaceLocationModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11655,7 +11793,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<MarketplaceLocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MarketplaceLocationModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<MarketplaceLocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MarketplaceLocationModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11679,7 +11817,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11703,7 +11841,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11741,7 +11879,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11779,7 +11917,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11805,7 +11943,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11831,7 +11969,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11859,7 +11997,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11887,7 +12025,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -11916,7 +12054,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public NexusByTaxFormModel listNexusByFormCode(String formCode) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/nexus/byform/{formCode}");
         path.applyField("formCode", formCode);
-        return ((RestCall<NexusByTaxFormModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusByTaxFormModel>(){},"26.10.1")).call();
+        return ((RestCall<NexusByTaxFormModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusByTaxFormModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -11945,7 +12083,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<NexusByTaxFormModel> listNexusByFormCodeAsync(String formCode) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/nexus/byform/{formCode}");
         path.applyField("formCode", formCode);
-        return this.threadPool.submit((RestCall<NexusByTaxFormModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusByTaxFormModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<NexusByTaxFormModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusByTaxFormModel>(){},"26.11.1"));
     }
 
     /**
@@ -11971,7 +12109,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -11997,7 +12135,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12018,7 +12156,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NexusTaxTypeGroupModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusTaxTypeGroupModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NexusTaxTypeGroupModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusTaxTypeGroupModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12039,7 +12177,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NexusTaxTypeGroupModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusTaxTypeGroupModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NexusTaxTypeGroupModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusTaxTypeGroupModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12060,7 +12198,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NoticeCustomerFundingOptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeCustomerFundingOptionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NoticeCustomerFundingOptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeCustomerFundingOptionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12081,7 +12219,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NoticeCustomerFundingOptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeCustomerFundingOptionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NoticeCustomerFundingOptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeCustomerFundingOptionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12102,7 +12240,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NoticeCustomerTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeCustomerTypeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NoticeCustomerTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeCustomerTypeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12123,7 +12261,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NoticeCustomerTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeCustomerTypeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NoticeCustomerTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeCustomerTypeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12144,7 +12282,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NoticeFilingTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeFilingTypeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NoticeFilingTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeFilingTypeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12165,7 +12303,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NoticeFilingTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeFilingTypeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NoticeFilingTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeFilingTypeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12186,7 +12324,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NoticePriorityModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticePriorityModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NoticePriorityModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticePriorityModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12207,7 +12345,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NoticePriorityModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticePriorityModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NoticePriorityModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticePriorityModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12228,7 +12366,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NoticeReasonModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeReasonModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NoticeReasonModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeReasonModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12249,7 +12387,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NoticeReasonModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeReasonModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NoticeReasonModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeReasonModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12270,7 +12408,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NoticeResponsibilityModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeResponsibilityModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NoticeResponsibilityModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeResponsibilityModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12291,7 +12429,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NoticeResponsibilityModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeResponsibilityModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NoticeResponsibilityModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeResponsibilityModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12312,7 +12450,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NoticeRootCauseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeRootCauseModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NoticeRootCauseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeRootCauseModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12333,7 +12471,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NoticeRootCauseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeRootCauseModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NoticeRootCauseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeRootCauseModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12354,7 +12492,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NoticeStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeStatusModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NoticeStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeStatusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12375,7 +12513,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NoticeStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeStatusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NoticeStatusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeStatusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12396,7 +12534,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NoticeTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeTypeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NoticeTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeTypeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12417,7 +12555,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NoticeTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeTypeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NoticeTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NoticeTypeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12439,7 +12577,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12461,7 +12599,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12482,7 +12620,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12503,7 +12641,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12545,7 +12683,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12587,7 +12725,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12611,7 +12749,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$include", include);
-        return ((RestCall<FetchResult<ParameterUsageModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterUsageModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ParameterUsageModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterUsageModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12635,7 +12773,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<FetchResult<ParameterUsageModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterUsageModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ParameterUsageModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterUsageModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12652,7 +12790,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/permissions");
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return ((RestCall<FetchResult<String>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<String>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<String>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<String>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12669,7 +12807,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/permissions");
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return this.threadPool.submit((RestCall<FetchResult<String>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<String>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<String>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<String>>(){},"26.11.1"));
     }
 
     /**
@@ -12690,7 +12828,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("includeExpiredPostalCodes", includeExpiredPostalCodes);
-        return ((RestCall<FetchResult<PostalCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<PostalCodeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<PostalCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<PostalCodeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12711,7 +12849,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("includeExpiredPostalCodes", includeExpiredPostalCodes);
-        return this.threadPool.submit((RestCall<FetchResult<PostalCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<PostalCodeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<PostalCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<PostalCodeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12739,7 +12877,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<PreferredProgramModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<PreferredProgramModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<PreferredProgramModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<PreferredProgramModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12767,7 +12905,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<PreferredProgramModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<PreferredProgramModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<PreferredProgramModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<PreferredProgramModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12792,7 +12930,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$countryCode", countryCode);
-        return ((RestCall<FetchResult<ProductClassificationSystemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ProductClassificationSystemModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ProductClassificationSystemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ProductClassificationSystemModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12817,7 +12955,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$countryCode", countryCode);
-        return this.threadPool.submit((RestCall<FetchResult<ProductClassificationSystemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ProductClassificationSystemModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ProductClassificationSystemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ProductClassificationSystemModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12852,7 +12990,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$countryCode", countryCode);
-        return ((RestCall<FetchResult<ProductClassificationSystemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ProductClassificationSystemModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ProductClassificationSystemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ProductClassificationSystemModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12887,7 +13025,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$countryCode", countryCode);
-        return this.threadPool.submit((RestCall<FetchResult<ProductClassificationSystemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ProductClassificationSystemModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ProductClassificationSystemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ProductClassificationSystemModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12910,7 +13048,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<RateTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<RateTypeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<RateTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<RateTypeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12933,7 +13071,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<RateTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<RateTypeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<RateTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<RateTypeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -12962,7 +13100,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$includeCustomContent", includeCustomContent);
-        return ((RestCall<FetchResult<RateTypesModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<RateTypesModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<RateTypesModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<RateTypesModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -12991,7 +13129,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$includeCustomContent", includeCustomContent);
-        return this.threadPool.submit((RestCall<FetchResult<RateTypesModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<RateTypesModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<RateTypesModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<RateTypesModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13013,7 +13151,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<IsoRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoRegionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<IsoRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoRegionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13035,7 +13173,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<IsoRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoRegionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<IsoRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoRegionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13059,7 +13197,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<IsoRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoRegionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<IsoRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoRegionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13083,7 +13221,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<IsoRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoRegionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<IsoRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoRegionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13117,7 +13255,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$scope", scope);
-        return ((RestCall<FetchResult<IsoRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoRegionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<IsoRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoRegionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13151,7 +13289,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$scope", scope);
-        return this.threadPool.submit((RestCall<FetchResult<IsoRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoRegionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<IsoRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<IsoRegionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13173,7 +13311,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ReturnsParameterUsageModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ReturnsParameterUsageModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ReturnsParameterUsageModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ReturnsParameterUsageModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13195,7 +13333,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ReturnsParameterUsageModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ReturnsParameterUsageModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ReturnsParameterUsageModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ReturnsParameterUsageModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13217,7 +13355,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<SecurityRoleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SecurityRoleModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<SecurityRoleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SecurityRoleModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13239,7 +13377,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<SecurityRoleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SecurityRoleModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<SecurityRoleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SecurityRoleModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13262,7 +13400,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<SubscriptionTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionTypeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<SubscriptionTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionTypeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13285,7 +13423,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<SubscriptionTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionTypeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<SubscriptionTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionTypeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13304,7 +13442,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TagsModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TagsModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TagsModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TagsModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13323,7 +13461,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TagsModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TagsModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TagsModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TagsModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13344,7 +13482,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TaxAuthorityModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxAuthorityModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxAuthorityModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxAuthorityModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13365,7 +13503,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TaxAuthorityModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxAuthorityModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxAuthorityModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxAuthorityModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13388,7 +13526,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TaxAuthorityFormModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxAuthorityFormModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxAuthorityFormModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxAuthorityFormModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13411,7 +13549,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TaxAuthorityFormModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxAuthorityFormModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxAuthorityFormModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxAuthorityFormModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13432,7 +13570,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TaxAuthorityTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxAuthorityTypeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxAuthorityTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxAuthorityTypeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13453,7 +13591,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TaxAuthorityTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxAuthorityTypeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxAuthorityTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxAuthorityTypeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13482,7 +13620,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TaxCodeDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxCodeDefinitionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxCodeDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxCodeDefinitionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13511,7 +13649,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TaxCodeDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxCodeDefinitionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxCodeDefinitionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxCodeDefinitionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13529,7 +13667,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/taxcodetypes");
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return ((RestCall<TaxCodeTypesModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxCodeTypesModel>(){},"26.10.1")).call();
+        return ((RestCall<TaxCodeTypesModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxCodeTypesModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -13547,7 +13685,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/definitions/taxcodetypes");
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return this.threadPool.submit((RestCall<TaxCodeTypesModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxCodeTypesModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TaxCodeTypesModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxCodeTypesModel>(){},"26.11.1"));
     }
 
     /**
@@ -13568,7 +13706,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<FormMasterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<FormMasterModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<FormMasterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<FormMasterModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13589,7 +13727,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<FormMasterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<FormMasterModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<FormMasterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<FormMasterModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13610,7 +13748,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TaxSubTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxSubTypeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxSubTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxSubTypeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13631,7 +13769,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TaxSubTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxSubTypeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxSubTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxSubTypeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13660,7 +13798,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$scope", scope);
-        return ((RestCall<FetchResult<TaxSubTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxSubTypeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxSubTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxSubTypeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13689,7 +13827,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$scope", scope);
-        return this.threadPool.submit((RestCall<FetchResult<TaxSubTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxSubTypeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxSubTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxSubTypeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13714,7 +13852,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TaxSubTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxSubTypeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxSubTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxSubTypeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13739,7 +13877,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TaxSubTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxSubTypeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxSubTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxSubTypeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13760,7 +13898,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TaxTypeGroupModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxTypeGroupModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxTypeGroupModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxTypeGroupModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13781,7 +13919,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TaxTypeGroupModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxTypeGroupModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxTypeGroupModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxTypeGroupModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13804,7 +13942,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$scope", scope);
-        return ((RestCall<FetchResult<TaxTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxTypeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxTypeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13827,7 +13965,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$scope", scope);
-        return this.threadPool.submit((RestCall<FetchResult<TaxTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxTypeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxTypeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13858,7 +13996,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<UnitOfBasisModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UnitOfBasisModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<UnitOfBasisModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UnitOfBasisModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13889,7 +14027,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<UnitOfBasisModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UnitOfBasisModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<UnitOfBasisModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UnitOfBasisModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13911,7 +14049,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<UomModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UomModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<UomModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UomModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13933,7 +14071,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<UomModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UomModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<UomModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UomModel>>(){},"26.11.1"));
     }
 
     /**
@@ -13957,7 +14095,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<CompanyDistanceThresholdModel> createDistanceThreshold(Integer companyId, ArrayList<CompanyDistanceThresholdModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/distancethresholds");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<CompanyDistanceThresholdModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyDistanceThresholdModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<CompanyDistanceThresholdModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyDistanceThresholdModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -13981,7 +14119,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<CompanyDistanceThresholdModel>> createDistanceThresholdAsync(Integer companyId, ArrayList<CompanyDistanceThresholdModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/distancethresholds");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<CompanyDistanceThresholdModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyDistanceThresholdModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<CompanyDistanceThresholdModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<CompanyDistanceThresholdModel>>(){},"26.11.1"));
     }
 
     /**
@@ -14006,7 +14144,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/distancethresholds/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -14031,7 +14169,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/distancethresholds/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -14056,7 +14194,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/distancethresholds/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<CompanyDistanceThresholdModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyDistanceThresholdModel>(){},"26.10.1")).call();
+        return ((RestCall<CompanyDistanceThresholdModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyDistanceThresholdModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -14081,7 +14219,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/distancethresholds/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<CompanyDistanceThresholdModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyDistanceThresholdModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CompanyDistanceThresholdModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<CompanyDistanceThresholdModel>(){},"26.11.1"));
     }
 
     /**
@@ -14114,7 +14252,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CompanyDistanceThresholdModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyDistanceThresholdModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CompanyDistanceThresholdModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyDistanceThresholdModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -14147,7 +14285,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CompanyDistanceThresholdModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyDistanceThresholdModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CompanyDistanceThresholdModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyDistanceThresholdModel>>(){},"26.11.1"));
     }
 
     /**
@@ -14181,7 +14319,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CompanyDistanceThresholdModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyDistanceThresholdModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CompanyDistanceThresholdModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyDistanceThresholdModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -14215,7 +14353,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CompanyDistanceThresholdModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyDistanceThresholdModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CompanyDistanceThresholdModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyDistanceThresholdModel>>(){},"26.11.1"));
     }
 
     /**
@@ -14244,7 +14382,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/distancethresholds/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<CompanyDistanceThresholdModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CompanyDistanceThresholdModel>(){},"26.10.1")).call();
+        return ((RestCall<CompanyDistanceThresholdModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CompanyDistanceThresholdModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -14273,7 +14411,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/distancethresholds/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<CompanyDistanceThresholdModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CompanyDistanceThresholdModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CompanyDistanceThresholdModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<CompanyDistanceThresholdModel>(){},"26.11.1"));
     }
 
     /**
@@ -14285,7 +14423,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public DcvCreationResponse createDcv(DomainNameViewModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/domain-control-verifications");
-        return ((RestCall<DcvCreationResponse>)restCallFactory.createRestCall("post", path, model, new TypeToken<DcvCreationResponse>(){},"26.10.1")).call();
+        return ((RestCall<DcvCreationResponse>)restCallFactory.createRestCall("post", path, model, new TypeToken<DcvCreationResponse>(){},"26.11.1")).call();
     }
 
     /**
@@ -14297,7 +14435,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<DcvCreationResponse> createDcvAsync(DomainNameViewModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/domain-control-verifications");
-        return this.threadPool.submit((RestCall<DcvCreationResponse>)restCallFactory.createRestCall("post", path, model, new TypeToken<DcvCreationResponse>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<DcvCreationResponse>)restCallFactory.createRestCall("post", path, model, new TypeToken<DcvCreationResponse>(){},"26.11.1"));
     }
 
     /**
@@ -14310,7 +14448,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<DcvViewModel> filterDcv(String filter) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/domain-control-verifications");
         path.addQuery("$filter", filter);
-        return ((RestCall<ArrayList<DcvViewModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<DcvViewModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<DcvViewModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<DcvViewModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -14323,7 +14461,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<DcvViewModel>> filterDcvAsync(String filter) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/domain-control-verifications");
         path.addQuery("$filter", filter);
-        return this.threadPool.submit((RestCall<ArrayList<DcvViewModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<DcvViewModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<DcvViewModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<DcvViewModel>>(){},"26.11.1"));
     }
 
     /**
@@ -14336,7 +14474,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public DcvViewModel getDcvById(String domainControlVerificationId) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/domain-control-verifications/{domainControlVerificationId}");
         path.applyField("domainControlVerificationId", domainControlVerificationId);
-        return ((RestCall<DcvViewModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<DcvViewModel>(){},"26.10.1")).call();
+        return ((RestCall<DcvViewModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<DcvViewModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -14349,7 +14487,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<DcvViewModel> getDcvByIdAsync(String domainControlVerificationId) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/domain-control-verifications/{domainControlVerificationId}");
         path.applyField("domainControlVerificationId", domainControlVerificationId);
-        return this.threadPool.submit((RestCall<DcvViewModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<DcvViewModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<DcvViewModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<DcvViewModel>(){},"26.11.1"));
     }
 
     /**
@@ -14369,7 +14507,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FetchResult<EventMessageResponse> deleteAfcEventNotifications(Boolean isDlq, EventDeleteMessageModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/event-notifications/afc");
         path.addQuery("isDlq", isDlq);
-        return ((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("delete", path, model, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("delete", path, model, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.11.1")).call();
     }
 
     /**
@@ -14389,7 +14527,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FetchResult<EventMessageResponse>> deleteAfcEventNotificationsAsync(Boolean isDlq, EventDeleteMessageModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/event-notifications/afc");
         path.addQuery("isDlq", isDlq);
-        return this.threadPool.submit((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("delete", path, model, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("delete", path, model, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.11.1"));
     }
 
     /**
@@ -14409,7 +14547,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FetchResult<EventMessageResponse> deleteEventNotifications(Integer companyId, EventDeleteMessageModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/event-notifications/companies/{companyId}");
         path.applyField("companyId", companyId);
-        return ((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("delete", path, model, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("delete", path, model, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.11.1")).call();
     }
 
     /**
@@ -14429,7 +14567,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FetchResult<EventMessageResponse>> deleteEventNotificationsAsync(Integer companyId, EventDeleteMessageModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/event-notifications/companies/{companyId}");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("delete", path, model, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("delete", path, model, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.11.1"));
     }
 
     /**
@@ -14448,7 +14586,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FetchResult<EventMessageResponse> getEventNotifications(Integer companyId) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/event-notifications/companies/{companyId}");
         path.applyField("companyId", companyId);
-        return ((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.11.1")).call();
     }
 
     /**
@@ -14467,7 +14605,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FetchResult<EventMessageResponse>> getEventNotificationsAsync(Integer companyId) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/event-notifications/companies/{companyId}");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.11.1"));
     }
 
     /**
@@ -14486,7 +14624,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FetchResult<EventMessageResponse> listAfcEventNotifications(Boolean isDlq) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/event-notifications/afc");
         path.addQuery("isDlq", isDlq);
-        return ((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.11.1")).call();
     }
 
     /**
@@ -14505,7 +14643,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FetchResult<EventMessageResponse>> listAfcEventNotificationsAsync(Boolean isDlq) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/event-notifications/afc");
         path.addQuery("isDlq", isDlq);
-        return this.threadPool.submit((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<EventMessageResponse>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<EventMessageResponse>>(){},"26.11.1"));
     }
 
     /**
@@ -14514,9 +14652,9 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Creates a new ecommerce token.
      *             
      * This API is used to create a new ecommerce token. An ecommerce token is required in order to launch the ECM/CertCapture ecommerce plugin. Create a separate token for each of your ECM/CertCapture customers.
-     * 
+     *             
      * Use the SDK to embed ECM’s document submission form into your ecommerce platform or online store. Once the token is created, place the returned token value for that customer record in the token field in your ecommerce SDK code. This allows customers to manage their exemption certificates before or after making the purchase. More information is available in the [ECM/CertCapture integration guide](https://developer.avalara.com/document-management/set-up-ecm-for-ecommerce/ecm-in-ecom-environments/).
-     * 
+     *             
      * You can also use the [ecommerce Plugin Demo](https://developer.avalara.com/certcapture/cert-demo/) on developer.avalara.com to test generating a token. Using your AvaTax username and password, try generating the token and combining it with various parameters.
      * 
      * ### Security Policies
@@ -14531,7 +14669,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ECommerceTokenOutputModel createECommerceToken(Integer companyId, CreateECommerceTokenInputModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/ecommercetokens");
         path.applyField("companyId", companyId);
-        return ((RestCall<ECommerceTokenOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ECommerceTokenOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ECommerceTokenOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ECommerceTokenOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -14540,9 +14678,9 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Creates a new ecommerce token.
      *             
      * This API is used to create a new ecommerce token. An ecommerce token is required in order to launch the ECM/CertCapture ecommerce plugin. Create a separate token for each of your ECM/CertCapture customers.
-     * 
+     *             
      * Use the SDK to embed ECM’s document submission form into your ecommerce platform or online store. Once the token is created, place the returned token value for that customer record in the token field in your ecommerce SDK code. This allows customers to manage their exemption certificates before or after making the purchase. More information is available in the [ECM/CertCapture integration guide](https://developer.avalara.com/document-management/set-up-ecm-for-ecommerce/ecm-in-ecom-environments/).
-     * 
+     *             
      * You can also use the [ecommerce Plugin Demo](https://developer.avalara.com/certcapture/cert-demo/) on developer.avalara.com to test generating a token. Using your AvaTax username and password, try generating the token and combining it with various parameters.
      * 
      * ### Security Policies
@@ -14557,7 +14695,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ECommerceTokenOutputModel> createECommerceTokenAsync(Integer companyId, CreateECommerceTokenInputModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/ecommercetokens");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ECommerceTokenOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ECommerceTokenOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ECommerceTokenOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ECommerceTokenOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -14579,7 +14717,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FetchResult<ECommerceTokenOutputModel> refreshECommerceToken(Integer companyId, RefreshECommerceTokenInputModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/ecommercetokens");
         path.applyField("companyId", companyId);
-        return ((RestCall<FetchResult<ECommerceTokenOutputModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<FetchResult<ECommerceTokenOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ECommerceTokenOutputModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<FetchResult<ECommerceTokenOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -14601,7 +14739,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FetchResult<ECommerceTokenOutputModel>> refreshECommerceTokenAsync(Integer companyId, RefreshECommerceTokenInputModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/ecommercetokens");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<FetchResult<ECommerceTokenOutputModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<FetchResult<ECommerceTokenOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ECommerceTokenOutputModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<FetchResult<ECommerceTokenOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -14637,7 +14775,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/econexusthresholds");
         path.applyField("companyId", companyId);
         path.addQuery("region", region);
-        return ((RestCall<EcoNexusThresholdsModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<EcoNexusThresholdsModel>(){},"26.10.1")).call();
+        return ((RestCall<EcoNexusThresholdsModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<EcoNexusThresholdsModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -14673,7 +14811,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/econexusthresholds");
         path.applyField("companyId", companyId);
         path.addQuery("region", region);
-        return this.threadPool.submit((RestCall<EcoNexusThresholdsModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<EcoNexusThresholdsModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<EcoNexusThresholdsModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<EcoNexusThresholdsModel>(){},"26.11.1"));
     }
 
     /**
@@ -14703,7 +14841,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ExchangeRateProviderConfigOutputModel createExchangeRateProviderConfig(Integer companyId, ExchangeRateProviderConfigInputModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/exchangerateproviderconfigurations");
         path.applyField("companyId", companyId);
-        return ((RestCall<ExchangeRateProviderConfigOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ExchangeRateProviderConfigOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ExchangeRateProviderConfigOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ExchangeRateProviderConfigOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -14733,7 +14871,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ExchangeRateProviderConfigOutputModel> createExchangeRateProviderConfigAsync(Integer companyId, ExchangeRateProviderConfigInputModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/exchangerateproviderconfigurations");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ExchangeRateProviderConfigOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ExchangeRateProviderConfigOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ExchangeRateProviderConfigOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ExchangeRateProviderConfigOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -14764,7 +14902,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/exchangerateproviderconfigurations/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -14795,7 +14933,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/exchangerateproviderconfigurations/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -14823,7 +14961,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/exchangerateproviderconfigurations/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ExchangeRateProviderConfigOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExchangeRateProviderConfigOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ExchangeRateProviderConfigOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExchangeRateProviderConfigOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -14851,7 +14989,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/exchangerateproviderconfigurations/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ExchangeRateProviderConfigOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExchangeRateProviderConfigOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ExchangeRateProviderConfigOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ExchangeRateProviderConfigOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -14896,7 +15034,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return ((RestCall<FetchResult<ExchangeRateProviderConfigOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExchangeRateProviderConfigOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ExchangeRateProviderConfigOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExchangeRateProviderConfigOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -14941,7 +15079,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return this.threadPool.submit((RestCall<FetchResult<ExchangeRateProviderConfigOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExchangeRateProviderConfigOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ExchangeRateProviderConfigOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ExchangeRateProviderConfigOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -14975,7 +15113,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/exchangerateproviderconfigurations/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ExchangeRateProviderConfigOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ExchangeRateProviderConfigOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ExchangeRateProviderConfigOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ExchangeRateProviderConfigOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15009,7 +15147,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/exchangerateproviderconfigurations/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ExchangeRateProviderConfigOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ExchangeRateProviderConfigOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ExchangeRateProviderConfigOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ExchangeRateProviderConfigOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -15028,7 +15166,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FirmClientLinkageOutputModel approveFirmClientLinkage(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/{id}/approve");
         path.applyField("id", id);
-        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15047,7 +15185,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FirmClientLinkageOutputModel> approveFirmClientLinkageAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/{id}/approve");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -15074,7 +15212,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public FirmClientLinkageOutputModel createAndLinkNewFirmClientAccount(NewFirmClientAccountRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/createandlinkclient");
-        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15101,7 +15239,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<FirmClientLinkageOutputModel> createAndLinkNewFirmClientAccountAsync(NewFirmClientAccountRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/createandlinkclient");
-        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -15119,7 +15257,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public FirmClientLinkageOutputModel createFirmClientLinkage(FirmClientLinkageInputModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages");
-        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15137,7 +15275,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<FirmClientLinkageOutputModel> createFirmClientLinkageAsync(FirmClientLinkageInputModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages");
-        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -15156,7 +15294,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<ErrorDetail> deleteFirmClientLinkage(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/{id}");
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -15175,7 +15313,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<ErrorDetail>> deleteFirmClientLinkageAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -15194,7 +15332,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FirmClientLinkageOutputModel getFirmClientLinkage(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/{id}");
         path.applyField("id", id);
-        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15213,7 +15351,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FirmClientLinkageOutputModel> getFirmClientLinkageAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -15232,7 +15370,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public FirmClientLinkageOutputModel insertFirmClientLinkage(FirmClientLinkageModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/insert");
-        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15251,7 +15389,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<FirmClientLinkageOutputModel> insertFirmClientLinkageAsync(FirmClientLinkageModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/insert");
-        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -15270,7 +15408,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FetchResult<FirmClientLinkageOutputModel> listFirmClientLinkage(String filter) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages");
         path.addQuery("$filter", filter);
-        return ((RestCall<FetchResult<FirmClientLinkageOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<FirmClientLinkageOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<FirmClientLinkageOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<FirmClientLinkageOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -15289,7 +15427,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FetchResult<FirmClientLinkageOutputModel>> listFirmClientLinkageAsync(String filter) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages");
         path.addQuery("$filter", filter);
-        return this.threadPool.submit((RestCall<FetchResult<FirmClientLinkageOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<FirmClientLinkageOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<FirmClientLinkageOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<FirmClientLinkageOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -15308,7 +15446,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FirmClientLinkageOutputModel rejectFirmClientLinkage(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/{id}/reject");
         path.applyField("id", id);
-        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15327,7 +15465,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FirmClientLinkageOutputModel> rejectFirmClientLinkageAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/{id}/reject");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -15346,7 +15484,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FirmClientLinkageOutputModel resetFirmClientLinkage(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/{id}/reset");
         path.applyField("id", id);
-        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15365,7 +15503,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FirmClientLinkageOutputModel> resetFirmClientLinkageAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/{id}/reset");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -15384,7 +15522,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FirmClientLinkageOutputModel revokeFirmClientLinkage(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/{id}/revoke");
         path.applyField("id", id);
-        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15403,7 +15541,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FirmClientLinkageOutputModel> revokeFirmClientLinkageAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages/{id}/revoke");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -15422,7 +15560,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public FirmClientLinkageOutputModel updateFirmClientLinkage(FirmClientLinkageModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages");
-        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15441,7 +15579,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<FirmClientLinkageOutputModel> updateFirmClientLinkageAsync(FirmClientLinkageModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/firmclientlinkages");
-        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FirmClientLinkageOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<FirmClientLinkageOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -15461,7 +15599,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FormTypeMappingModel resolveFormTypeTask(String form_type) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/form-type-mappings/resolve-task");
         path.addQuery("form_type", form_type);
-        return ((RestCall<FormTypeMappingModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FormTypeMappingModel>(){},"26.10.1")).call();
+        return ((RestCall<FormTypeMappingModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FormTypeMappingModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15481,7 +15619,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FormTypeMappingModel> resolveFormTypeTaskAsync(String form_type) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/form-type-mappings/resolve-task");
         path.addQuery("form_type", form_type);
-        return this.threadPool.submit((RestCall<FormTypeMappingModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FormTypeMappingModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FormTypeMappingModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FormTypeMappingModel>(){},"26.11.1"));
     }
 
     /**
@@ -15520,7 +15658,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("subscriptionType", subscriptionType);
         path.addQuery("currency", currency);
         path.addQuery("agreementType", agreementType);
-        return ((RestCall<FundingStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FundingStatusModel>(){},"26.10.1")).call();
+        return ((RestCall<FundingStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FundingStatusModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15559,7 +15697,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("subscriptionType", subscriptionType);
         path.addQuery("currency", currency);
         path.addQuery("agreementType", agreementType);
-        return this.threadPool.submit((RestCall<FundingStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FundingStatusModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FundingStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FundingStatusModel>(){},"26.11.1"));
     }
 
     /**
@@ -15592,7 +15730,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("id", id);
         path.addQuery("businessUnit", businessUnit);
         path.addQuery("subscriptionType", subscriptionType);
-        return ((RestCall<FundingStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FundingStatusModel>(){},"26.10.1")).call();
+        return ((RestCall<FundingStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FundingStatusModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15625,7 +15763,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("id", id);
         path.addQuery("businessUnit", businessUnit);
         path.addQuery("subscriptionType", subscriptionType);
-        return this.threadPool.submit((RestCall<FundingStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FundingStatusModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FundingStatusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<FundingStatusModel>(){},"26.11.1"));
     }
 
     /**
@@ -15639,7 +15777,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public GLAccountBulkUploadOutputModel bulkUploadGLAccounts(Integer companyid, GLAccountBulkUploadInputModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/glaccounts/$upload");
         path.applyField("companyid", companyid);
-        return ((RestCall<GLAccountBulkUploadOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<GLAccountBulkUploadOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<GLAccountBulkUploadOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<GLAccountBulkUploadOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15653,7 +15791,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<GLAccountBulkUploadOutputModel> bulkUploadGLAccountsAsync(Integer companyid, GLAccountBulkUploadInputModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/glaccounts/$upload");
         path.applyField("companyid", companyid);
-        return this.threadPool.submit((RestCall<GLAccountBulkUploadOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<GLAccountBulkUploadOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<GLAccountBulkUploadOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<GLAccountBulkUploadOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -15670,7 +15808,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public GLAccountSuccessResponseModel createGLAccount(Integer companyid, GLAccountRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/glaccounts");
         path.applyField("companyid", companyid);
-        return ((RestCall<GLAccountSuccessResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<GLAccountSuccessResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<GLAccountSuccessResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<GLAccountSuccessResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15687,7 +15825,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<GLAccountSuccessResponseModel> createGLAccountAsync(Integer companyid, GLAccountRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/glaccounts");
         path.applyField("companyid", companyid);
-        return this.threadPool.submit((RestCall<GLAccountSuccessResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<GLAccountSuccessResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<GLAccountSuccessResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<GLAccountSuccessResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -15702,7 +15840,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/glaccounts/{glaccountid}");
         path.applyField("companyid", companyid);
         path.applyField("glaccountid", glaccountid);
-        return ((RestCall<TaxProfileErrorResponseModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<TaxProfileErrorResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<TaxProfileErrorResponseModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<TaxProfileErrorResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15717,7 +15855,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/glaccounts/{glaccountid}");
         path.applyField("companyid", companyid);
         path.applyField("glaccountid", glaccountid);
-        return this.threadPool.submit((RestCall<TaxProfileErrorResponseModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<TaxProfileErrorResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TaxProfileErrorResponseModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<TaxProfileErrorResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -15732,7 +15870,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/glaccounts/{glaccountid}");
         path.applyField("companyid", companyid);
         path.applyField("glaccountid", glaccountid);
-        return ((RestCall<GLAccountSuccessResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<GLAccountSuccessResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<GLAccountSuccessResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<GLAccountSuccessResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15747,7 +15885,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/glaccounts/{glaccountid}");
         path.applyField("companyid", companyid);
         path.applyField("glaccountid", glaccountid);
-        return this.threadPool.submit((RestCall<GLAccountSuccessResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<GLAccountSuccessResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<GLAccountSuccessResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<GLAccountSuccessResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -15770,7 +15908,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<GLAccountSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<GLAccountSuccessResponseModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<GLAccountSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<GLAccountSuccessResponseModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -15793,7 +15931,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<GLAccountSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<GLAccountSuccessResponseModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<GLAccountSuccessResponseModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<GLAccountSuccessResponseModel>>(){},"26.11.1"));
     }
 
     /**
@@ -15809,7 +15947,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/glaccounts/{glaccountid}");
         path.applyField("companyid", companyid);
         path.applyField("glaccountid", glaccountid);
-        return ((RestCall<GLAccountSuccessResponseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<GLAccountSuccessResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<GLAccountSuccessResponseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<GLAccountSuccessResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15825,7 +15963,249 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyid}/glaccounts/{glaccountid}");
         path.applyField("companyid", companyid);
         path.applyField("glaccountid", glaccountid);
-        return this.threadPool.submit((RestCall<GLAccountSuccessResponseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<GLAccountSuccessResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<GLAccountSuccessResponseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<GLAccountSuccessResponseModel>(){},"26.11.1"));
+    }
+
+    /**
+     * Retrieve a single tax region from the AvaTaxGlobal database.
+     * 
+     * This API is restricted to compliance, tech support, and firm-level users. Data is sourced from the AvaTaxGlobal database.
+     * 
+     * ### Security Policies
+     * 
+     * * This API depends on the following active services:*Returns* (at least one of):  Mrs, MRSComplianceManager, AvaTaxCsp.*Firm Managed* (for accounts managed by a firm):  ARA, ARAManaged.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param id The ID of the tax region to retrieve.
+     * @return GlobalTaxRegionModel
+     */
+    public GlobalTaxRegionModel getGlobalTaxRegion(Integer id) throws Exception {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/compliance/global/taxregions/{id}");
+        path.applyField("id", id);
+        return ((RestCall<GlobalTaxRegionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<GlobalTaxRegionModel>(){},"26.11.1")).call();
+    }
+
+    /**
+     * Retrieve a single tax region from the AvaTaxGlobal database.
+     * 
+     * This API is restricted to compliance, tech support, and firm-level users. Data is sourced from the AvaTaxGlobal database.
+     * 
+     * ### Security Policies
+     * 
+     * * This API depends on the following active services:*Returns* (at least one of):  Mrs, MRSComplianceManager, AvaTaxCsp.*Firm Managed* (for accounts managed by a firm):  ARA, ARAManaged.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param id The ID of the tax region to retrieve.
+     * @return GlobalTaxRegionModel
+     */
+    public Future<GlobalTaxRegionModel> getGlobalTaxRegionAsync(Integer id) {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/compliance/global/taxregions/{id}");
+        path.applyField("id", id);
+        return this.threadPool.submit((RestCall<GlobalTaxRegionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<GlobalTaxRegionModel>(){},"26.11.1"));
+    }
+
+    /**
+     * Retrieve StateConfig information from the AvaTaxGlobal database.
+     * 
+     * This API is restricted to compliance, tech support, and firm-level users. Data is sourced from the AvaTaxGlobal database.
+     * 
+     * ### Security Policies
+     * 
+     * * This API depends on the following active services:*Returns* (at least one of):  Mrs, MRSComplianceManager, AvaTaxCsp.*Firm Managed* (for accounts managed by a firm):  ARA, ARAManaged.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* endDate, hasBoundary, createDate
+     * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
+     * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
+     * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
+     * @return FetchResult<GlobalStateConfigModel>
+     */
+    public FetchResult<GlobalStateConfigModel> queryGlobalStateConfig(String filter, Integer top, Integer skip, String orderBy) throws Exception {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/compliance/global/stateconfig");
+        path.addQuery("$filter", filter);
+        path.addQuery("$top", top);
+        path.addQuery("$skip", skip);
+        path.addQuery("$orderBy", orderBy);
+        return ((RestCall<FetchResult<GlobalStateConfigModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<GlobalStateConfigModel>>(){},"26.11.1")).call();
+    }
+
+    /**
+     * Retrieve StateConfig information from the AvaTaxGlobal database.
+     * 
+     * This API is restricted to compliance, tech support, and firm-level users. Data is sourced from the AvaTaxGlobal database.
+     * 
+     * ### Security Policies
+     * 
+     * * This API depends on the following active services:*Returns* (at least one of):  Mrs, MRSComplianceManager, AvaTaxCsp.*Firm Managed* (for accounts managed by a firm):  ARA, ARAManaged.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* endDate, hasBoundary, createDate
+     * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
+     * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
+     * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
+     * @return FetchResult<GlobalStateConfigModel>
+     */
+    public Future<FetchResult<GlobalStateConfigModel>> queryGlobalStateConfigAsync(String filter, Integer top, Integer skip, String orderBy) {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/compliance/global/stateconfig");
+        path.addQuery("$filter", filter);
+        path.addQuery("$top", top);
+        path.addQuery("$skip", skip);
+        path.addQuery("$orderBy", orderBy);
+        return this.threadPool.submit((RestCall<FetchResult<GlobalStateConfigModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<GlobalStateConfigModel>>(){},"26.11.1"));
+    }
+
+    /**
+     * Retrieve all tax rates from the AvaTaxGlobal database.
+     * 
+     * This API is restricted to compliance, tech support, and firm-level users. Data is sourced from the AvaTaxGlobal database.
+     * 
+     * ### Security Policies
+     * 
+     * * This API depends on the following active services:*Returns* (at least one of):  Mrs, MRSComplianceManager, AvaTaxCsp.*Firm Managed* (for accounts managed by a firm):  ARA, ARAManaged.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* createDate, source, currencyCode, uomId
+     * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
+     * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
+     * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
+     * @return FetchResult<GlobalTaxRateModel>
+     */
+    public FetchResult<GlobalTaxRateModel> queryGlobalTaxRates(String filter, Integer top, Integer skip, String orderBy) throws Exception {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/compliance/global/taxrates");
+        path.addQuery("$filter", filter);
+        path.addQuery("$top", top);
+        path.addQuery("$skip", skip);
+        path.addQuery("$orderBy", orderBy);
+        return ((RestCall<FetchResult<GlobalTaxRateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<GlobalTaxRateModel>>(){},"26.11.1")).call();
+    }
+
+    /**
+     * Retrieve all tax rates from the AvaTaxGlobal database.
+     * 
+     * This API is restricted to compliance, tech support, and firm-level users. Data is sourced from the AvaTaxGlobal database.
+     * 
+     * ### Security Policies
+     * 
+     * * This API depends on the following active services:*Returns* (at least one of):  Mrs, MRSComplianceManager, AvaTaxCsp.*Firm Managed* (for accounts managed by a firm):  ARA, ARAManaged.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* createDate, source, currencyCode, uomId
+     * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
+     * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
+     * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
+     * @return FetchResult<GlobalTaxRateModel>
+     */
+    public Future<FetchResult<GlobalTaxRateModel>> queryGlobalTaxRatesAsync(String filter, Integer top, Integer skip, String orderBy) {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/compliance/global/taxrates");
+        path.addQuery("$filter", filter);
+        path.addQuery("$top", top);
+        path.addQuery("$skip", skip);
+        path.addQuery("$orderBy", orderBy);
+        return this.threadPool.submit((RestCall<FetchResult<GlobalTaxRateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<GlobalTaxRateModel>>(){},"26.11.1"));
+    }
+
+    /**
+     * Retrieve all tax region jurisdictions from the AvaTaxGlobal database.
+     * 
+     * This API is restricted to compliance, tech support, and firm-level users. Data is sourced from the AvaTaxGlobal database.
+     * 
+     * ### Security Policies
+     * 
+     * * This API depends on the following active services:*Returns* (at least one of):  Mrs, MRSComplianceManager, AvaTaxCsp.*Firm Managed* (for accounts managed by a firm):  ARA, ARAManaged.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* createDate
+     * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
+     * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
+     * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
+     * @return FetchResult<GlobalTaxRegionJurisdictionModel>
+     */
+    public FetchResult<GlobalTaxRegionJurisdictionModel> queryGlobalTaxRegionJurisdictions(String filter, Integer top, Integer skip, String orderBy) throws Exception {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/compliance/global/taxregionjurisdictions");
+        path.addQuery("$filter", filter);
+        path.addQuery("$top", top);
+        path.addQuery("$skip", skip);
+        path.addQuery("$orderBy", orderBy);
+        return ((RestCall<FetchResult<GlobalTaxRegionJurisdictionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<GlobalTaxRegionJurisdictionModel>>(){},"26.11.1")).call();
+    }
+
+    /**
+     * Retrieve all tax region jurisdictions from the AvaTaxGlobal database.
+     * 
+     * This API is restricted to compliance, tech support, and firm-level users. Data is sourced from the AvaTaxGlobal database.
+     * 
+     * ### Security Policies
+     * 
+     * * This API depends on the following active services:*Returns* (at least one of):  Mrs, MRSComplianceManager, AvaTaxCsp.*Firm Managed* (for accounts managed by a firm):  ARA, ARAManaged.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* createDate
+     * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
+     * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
+     * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
+     * @return FetchResult<GlobalTaxRegionJurisdictionModel>
+     */
+    public Future<FetchResult<GlobalTaxRegionJurisdictionModel>> queryGlobalTaxRegionJurisdictionsAsync(String filter, Integer top, Integer skip, String orderBy) {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/compliance/global/taxregionjurisdictions");
+        path.addQuery("$filter", filter);
+        path.addQuery("$top", top);
+        path.addQuery("$skip", skip);
+        path.addQuery("$orderBy", orderBy);
+        return this.threadPool.submit((RestCall<FetchResult<GlobalTaxRegionJurisdictionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<GlobalTaxRegionJurisdictionModel>>(){},"26.11.1"));
+    }
+
+    /**
+     * Retrieve all tax regions from the AvaTaxGlobal database.
+     * 
+     * This API is restricted to compliance, tech support, and firm-level users. Data is sourced from the AvaTaxGlobal database.
+     * 
+     * ### Security Policies
+     * 
+     * * This API depends on the following active services:*Returns* (at least one of):  Mrs, MRSComplianceManager, AvaTaxCsp.*Firm Managed* (for accounts managed by a firm):  ARA, ARAManaged.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* county, city, taxRegionSignatureCode, effDate, endDate, createDate, jurisdictions
+     * @param include A comma separated list of objects to fetch underneath this tax region. Supports "Jurisdictions".
+     * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
+     * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
+     * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
+     * @return FetchResult<GlobalTaxRegionModel>
+     */
+    public FetchResult<GlobalTaxRegionModel> queryGlobalTaxRegions(String filter, String include, Integer top, Integer skip, String orderBy) throws Exception {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/compliance/global/taxregions");
+        path.addQuery("$filter", filter);
+        path.addQuery("$include", include);
+        path.addQuery("$top", top);
+        path.addQuery("$skip", skip);
+        path.addQuery("$orderBy", orderBy);
+        return ((RestCall<FetchResult<GlobalTaxRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<GlobalTaxRegionModel>>(){},"26.11.1")).call();
+    }
+
+    /**
+     * Retrieve all tax regions from the AvaTaxGlobal database.
+     * 
+     * This API is restricted to compliance, tech support, and firm-level users. Data is sourced from the AvaTaxGlobal database.
+     * 
+     * ### Security Policies
+     * 
+     * * This API depends on the following active services:*Returns* (at least one of):  Mrs, MRSComplianceManager, AvaTaxCsp.*Firm Managed* (for accounts managed by a firm):  ARA, ARAManaged.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* county, city, taxRegionSignatureCode, effDate, endDate, createDate, jurisdictions
+     * @param include A comma separated list of objects to fetch underneath this tax region. Supports "Jurisdictions".
+     * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
+     * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
+     * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
+     * @return FetchResult<GlobalTaxRegionModel>
+     */
+    public Future<FetchResult<GlobalTaxRegionModel>> queryGlobalTaxRegionsAsync(String filter, String include, Integer top, Integer skip, String orderBy) {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/compliance/global/taxregions");
+        path.addQuery("$filter", filter);
+        path.addQuery("$include", include);
+        path.addQuery("$top", top);
+        path.addQuery("$skip", skip);
+        path.addQuery("$orderBy", orderBy);
+        return this.threadPool.submit((RestCall<FetchResult<GlobalTaxRegionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<GlobalTaxRegionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -15862,7 +16242,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public NaturalLanguageSearchResponseModel aIsearch(Integer companyId, NaturalLanguageSearchRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/nlq/$parse");
         path.applyField("companyId", companyId);
-        return ((RestCall<NaturalLanguageSearchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NaturalLanguageSearchResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<NaturalLanguageSearchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NaturalLanguageSearchResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -15899,7 +16279,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<NaturalLanguageSearchResponseModel> aIsearchAsync(Integer companyId, NaturalLanguageSearchRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/nlq/$parse");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<NaturalLanguageSearchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NaturalLanguageSearchResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<NaturalLanguageSearchResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NaturalLanguageSearchResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -15924,7 +16304,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/classifications");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -15949,7 +16329,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/classifications");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.11.1"));
     }
 
     /**
@@ -15976,7 +16356,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/custom-parameters");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16003,7 +16383,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/custom-parameters");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16030,7 +16410,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/parameters");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16057,7 +16437,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/parameters");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16098,7 +16478,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addHeader("x-Avalara-Batch-Id", x_Avalara_Batch_Id);
         path.addHeader("x-Avalara-Is-Last-Chunk", x_Avalara_Is_Last_Chunk);
         path.addHeader("x-Avalara-Tax-Mode", x_Avalara_Tax_Mode);
-        return ((RestCall<ItemBulkUploadOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemBulkUploadOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemBulkUploadOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemBulkUploadOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -16139,7 +16519,51 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addHeader("x-Avalara-Batch-Id", x_Avalara_Batch_Id);
         path.addHeader("x-Avalara-Is-Last-Chunk", x_Avalara_Is_Last_Chunk);
         path.addHeader("x-Avalara-Tax-Mode", x_Avalara_Tax_Mode);
-        return this.threadPool.submit((RestCall<ItemBulkUploadOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemBulkUploadOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemBulkUploadOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemBulkUploadOutputModel>(){},"26.11.1"));
+    }
+
+    /**
+     * Save the HS Duty Detail for an item into the database.
+     * 
+     * 
+     * 
+     * ### Security Policies
+     * 
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AvaTaxOnlyAccountAdmin, AvaTaxOnlyCompanyAdmin, BatchServiceAdmin, CompanyAdmin, CSPTester, SSTAdmin, TechnicalSupportAdmin.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyId The ID of the company for which you want to create these duty quotes.
+     * @param itemId The ID of the item for which you want to create duty quotes.
+     * @param model Item HS Duty Quote pass-through envelope input Model
+     * @return ArrayList<ItemHSDutyDetailModel>
+     */
+    public ArrayList<ItemHSDutyDetailModel> createHSDutyDetail(Integer companyId, Long itemId, ArrayList<ItemHSDutyDetailModel> model) throws Exception {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hscode/dutydetails");
+        path.applyField("companyId", companyId);
+        path.applyField("itemId", itemId);
+        return ((RestCall<ArrayList<ItemHSDutyDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemHSDutyDetailModel>>(){},"26.11.1")).call();
+    }
+
+    /**
+     * Save the HS Duty Detail for an item into the database.
+     * 
+     * 
+     * 
+     * ### Security Policies
+     * 
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AvaTaxOnlyAccountAdmin, AvaTaxOnlyCompanyAdmin, BatchServiceAdmin, CompanyAdmin, CSPTester, SSTAdmin, TechnicalSupportAdmin.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyId The ID of the company for which you want to create these duty quotes.
+     * @param itemId The ID of the item for which you want to create duty quotes.
+     * @param model Item HS Duty Quote pass-through envelope input Model
+     * @return ArrayList<ItemHSDutyDetailModel>
+     */
+    public Future<ArrayList<ItemHSDutyDetailModel>> createHSDutyDetailAsync(Integer companyId, Long itemId, ArrayList<ItemHSDutyDetailModel> model) {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hscode/dutydetails");
+        path.applyField("companyId", companyId);
+        path.applyField("itemId", itemId);
+        return this.threadPool.submit((RestCall<ArrayList<ItemHSDutyDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemHSDutyDetailModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16167,7 +16591,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/classifications");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<ItemClassificationOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemClassificationOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemClassificationOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemClassificationOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16195,7 +16619,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/classifications");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<ItemClassificationOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemClassificationOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemClassificationOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemClassificationOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16223,7 +16647,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/custom-parameters");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<ItemCustomParametersModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemCustomParametersModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemCustomParametersModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemCustomParametersModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16251,7 +16675,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/custom-parameters");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<ItemCustomParametersModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemCustomParametersModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemCustomParametersModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemCustomParametersModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16285,7 +16709,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/parameters");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<ItemParameterModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemParameterModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemParameterModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemParameterModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16319,7 +16743,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/parameters");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<ItemParameterModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemParameterModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemParameterModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemParameterModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16358,7 +16782,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.addQuery("processRecommendationsSynchronously", processRecommendationsSynchronously);
         path.addHeader("x-Avalara-Tax-Mode", x_Avalara_Tax_Mode);
-        return ((RestCall<ArrayList<ItemModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16397,7 +16821,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.addQuery("processRecommendationsSynchronously", processRecommendationsSynchronously);
         path.addHeader("x-Avalara-Tax-Mode", x_Avalara_Tax_Mode);
-        return this.threadPool.submit((RestCall<ArrayList<ItemModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16421,7 +16845,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/tags");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<ItemTagDetailOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemTagDetailOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemTagDetailOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemTagDetailOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16445,16 +16869,22 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/tags");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<ItemTagDetailOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemTagDetailOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemTagDetailOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemTagDetailOutputModel>>(){},"26.11.1"));
     }
 
     /**
      * Creates a batch to generate tax code recommendations asynchronously.
      * 
      * Creates a new batch for asynchronous tax code recommendations processing.
-     * The batch is processed asynchronously, and you can check the status using the GetBatchTaxCodeRecommendations endpoint.
+     * The batch is processed asynchronously; check its status with the GetBatchTaxCodeRecommendations endpoint.
+     * Recommendations (and data quality) are returned from that endpoint, not from this response.
      *             
-     * Maximum items created per request: 2,000 (subject to change).
+     * The `thinkingMode` query parameter applies to the whole batch and is fixed at batch-creation time.
+     * A batch created with `thinkingMode=high` can contain only one item.
+     *             
+     * The `X-Avalara-Client` header is required for this API; a missing header returns 400 Bad Request.
+     *             
+     * The maximum number of items that can be created in a single call is 2,000 (This limit is subject to change).
      *             
      * Batches are automatically deleted after 1 day.
      * 
@@ -16463,23 +16893,31 @@ This endpoint is secured and requires appropriate subscription and permission le
      * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * 
      * Swagger Name: AvaTaxClient
-     * @param companyId The unique ID of the company.
-     * @param model The list of items to include in the batch (maximum 2,000).
+     * @param companyId The ID of the company to get tax code recommendations for.
+     * @param thinkingMode Controls how thorough the tax code recommendation is. `low` is the fastest. `medium` is slower and more thorough. `high` is the slowest and most thorough, can take up to 36 seconds, and accepts only one item per request (more than one returns 400 Bad Request). An unrecognized value returns 400 Bad Request.
+     * @param model Array of items to process (maximum 2,000).
      * @return ArrayList<TaxcodeBatchOutputModel>
      */
-    public ArrayList<TaxcodeBatchOutputModel> createTaxcodeBatch(Integer companyId, ArrayList<ItemTaxcodeRecommendationBatchesInputModel> model) throws Exception {
+    public ArrayList<TaxcodeBatchOutputModel> createTaxcodeBatch(Integer companyId, String thinkingMode, ArrayList<ItemTaxcodeRecommendationBatchesInputModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcode-recommendations/batches");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<TaxcodeBatchOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<TaxcodeBatchOutputModel>>(){},"26.10.1")).call();
+        path.addQuery("thinkingMode", thinkingMode);
+        return ((RestCall<ArrayList<TaxcodeBatchOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<TaxcodeBatchOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
      * Creates a batch to generate tax code recommendations asynchronously.
      * 
      * Creates a new batch for asynchronous tax code recommendations processing.
-     * The batch is processed asynchronously, and you can check the status using the GetBatchTaxCodeRecommendations endpoint.
+     * The batch is processed asynchronously; check its status with the GetBatchTaxCodeRecommendations endpoint.
+     * Recommendations (and data quality) are returned from that endpoint, not from this response.
      *             
-     * Maximum items created per request: 2,000 (subject to change).
+     * The `thinkingMode` query parameter applies to the whole batch and is fixed at batch-creation time.
+     * A batch created with `thinkingMode=high` can contain only one item.
+     *             
+     * The `X-Avalara-Client` header is required for this API; a missing header returns 400 Bad Request.
+     *             
+     * The maximum number of items that can be created in a single call is 2,000 (This limit is subject to change).
      *             
      * Batches are automatically deleted after 1 day.
      * 
@@ -16488,14 +16926,16 @@ This endpoint is secured and requires appropriate subscription and permission le
      * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * 
      * Swagger Name: AvaTaxClient
-     * @param companyId The unique ID of the company.
-     * @param model The list of items to include in the batch (maximum 2,000).
+     * @param companyId The ID of the company to get tax code recommendations for.
+     * @param thinkingMode Controls how thorough the tax code recommendation is. `low` is the fastest. `medium` is slower and more thorough. `high` is the slowest and most thorough, can take up to 36 seconds, and accepts only one item per request (more than one returns 400 Bad Request). An unrecognized value returns 400 Bad Request.
+     * @param model Array of items to process (maximum 2,000).
      * @return ArrayList<TaxcodeBatchOutputModel>
      */
-    public Future<ArrayList<TaxcodeBatchOutputModel>> createTaxcodeBatchAsync(Integer companyId, ArrayList<ItemTaxcodeRecommendationBatchesInputModel> model) {
+    public Future<ArrayList<TaxcodeBatchOutputModel>> createTaxcodeBatchAsync(Integer companyId, String thinkingMode, ArrayList<ItemTaxcodeRecommendationBatchesInputModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcode-recommendations/batches");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<TaxcodeBatchOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<TaxcodeBatchOutputModel>>(){},"26.10.1"));
+        path.addQuery("thinkingMode", thinkingMode);
+        return this.threadPool.submit((RestCall<ArrayList<TaxcodeBatchOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<TaxcodeBatchOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16519,7 +16959,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ItemTaxCodeClassificationRequestOutputModel createTaxCodeClassificationRequest(Integer companyId, ItemTaxCodeClassificationRequestInputModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/classificationrequests/taxcode");
         path.applyField("companyId", companyId);
-        return ((RestCall<ItemTaxCodeClassificationRequestOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemTaxCodeClassificationRequestOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemTaxCodeClassificationRequestOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemTaxCodeClassificationRequestOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -16543,7 +16983,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ItemTaxCodeClassificationRequestOutputModel> createTaxCodeClassificationRequestAsync(Integer companyId, ItemTaxCodeClassificationRequestInputModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/classificationrequests/taxcode");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ItemTaxCodeClassificationRequestOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemTaxCodeClassificationRequestOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemTaxCodeClassificationRequestOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemTaxCodeClassificationRequestOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -16566,7 +17006,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcode-recommendations/batches/{batchId}");
         path.applyField("companyId", companyId);
         path.applyField("batchId", batchId);
-        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16589,7 +17029,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcode-recommendations/batches/{batchId}");
         path.applyField("companyId", companyId);
         path.applyField("batchId", batchId);
-        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16624,7 +17064,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/itemcatalogue/{itemCode}");
         path.applyField("companyId", companyId);
         path.applyField("itemCode", itemCode);
-        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16659,7 +17099,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/itemcatalogue/{itemCode}");
         path.applyField("companyId", companyId);
         path.applyField("itemCode", itemCode);
-        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16682,7 +17122,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return ((RestCall<Void>)restCallFactory.createRestCall("delete", path, null, new TypeToken<Void>(){},"26.10.1")).call();
+        return ((RestCall<Void>)restCallFactory.createRestCall("delete", path, null, new TypeToken<Void>(){},"26.11.1")).call();
     }
 
     /**
@@ -16705,7 +17145,53 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("delete", path, null, new TypeToken<Void>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("delete", path, null, new TypeToken<Void>(){},"26.11.1"));
+    }
+
+    /**
+     * Delete HS Duty Detail for the CompanyId, ItemId and CountryOfImport
+     * 
+     * 
+     * 
+     * ### Security Policies
+     * 
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AvaTaxOnlyAccountAdmin, AvaTaxOnlyCompanyAdmin, BatchServiceAdmin, CompanyAdmin, CSPTester, SSTAdmin, TechnicalSupportAdmin.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyId The ID of the company.
+     * @param itemId The ID of the item.
+     * @param countryOfImport The country of import (required).
+     * @return ArrayList<ObjectDeletedErrorModel>
+     */
+    public ArrayList<ObjectDeletedErrorModel> deleteHSDutyDetail(Integer companyId, Long itemId, String countryOfImport) throws Exception {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hscode/dutydetails");
+        path.applyField("companyId", companyId);
+        path.applyField("itemId", itemId);
+        path.addQuery("countryOfImport", countryOfImport);
+        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1")).call();
+    }
+
+    /**
+     * Delete HS Duty Detail for the CompanyId, ItemId and CountryOfImport
+     * 
+     * 
+     * 
+     * ### Security Policies
+     * 
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AvaTaxOnlyAccountAdmin, AvaTaxOnlyCompanyAdmin, BatchServiceAdmin, CompanyAdmin, CSPTester, SSTAdmin, TechnicalSupportAdmin.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyId The ID of the company.
+     * @param itemId The ID of the item.
+     * @param countryOfImport The country of import (required).
+     * @return ArrayList<ObjectDeletedErrorModel>
+     */
+    public Future<ArrayList<ObjectDeletedErrorModel>> deleteHSDutyDetailAsync(Integer companyId, Long itemId, String countryOfImport) {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hscode/dutydetails");
+        path.applyField("companyId", companyId);
+        path.applyField("itemId", itemId);
+        path.addQuery("countryOfImport", countryOfImport);
+        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16734,7 +17220,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16763,7 +17249,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16790,7 +17276,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16817,7 +17303,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16846,7 +17332,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16875,7 +17361,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16904,7 +17390,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("imageId", imageId);
-        return ((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16933,7 +17419,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("imageId", imageId);
-        return this.threadPool.submit((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.11.1"));
     }
 
     /**
@@ -16962,7 +17448,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -16991,7 +17477,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1"));
     }
 
     /**
@@ -17016,7 +17502,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("itemTagDetailId", itemTagDetailId);
-        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -17041,7 +17527,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("itemTagDetailId", itemTagDetailId);
-        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1"));
     }
 
     /**
@@ -17064,7 +17550,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/tags");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -17087,7 +17573,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/tags");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<AssociatedObjectDeletedErrorDetailsModel>>(){},"26.11.1"));
     }
 
     /**
@@ -17103,14 +17589,16 @@ This endpoint is secured and requires appropriate subscription and permission le
      * @param companyId The ID of the company to which this item belongs.
      * @param itemId The ID of the item whose classification status you want to update.
      * @param country The country of the HS code classification request status record that is to be updated.
+     * @param isExport If true, operate against the Schedule B / HTSB (export) code set instead of the default HTS (import) code set.
      * @return ItemHSCodeClassificationStatusModel
      */
-    public ItemHSCodeClassificationStatusModel dismissHSCodeClassificationStatus(Integer companyId, Long itemId, String country) throws Exception {
+    public ItemHSCodeClassificationStatusModel dismissHSCodeClassificationStatus(Integer companyId, Long itemId, String country, Boolean isExport) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hscode-classifications-status/$dismiss");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.addQuery("country", country);
-        return ((RestCall<ItemHSCodeClassificationStatusModel>)restCallFactory.createRestCall("put", path, null, new TypeToken<ItemHSCodeClassificationStatusModel>(){},"26.10.1")).call();
+        path.addQuery("isExport", isExport);
+        return ((RestCall<ItemHSCodeClassificationStatusModel>)restCallFactory.createRestCall("put", path, null, new TypeToken<ItemHSCodeClassificationStatusModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -17126,14 +17614,16 @@ This endpoint is secured and requires appropriate subscription and permission le
      * @param companyId The ID of the company to which this item belongs.
      * @param itemId The ID of the item whose classification status you want to update.
      * @param country The country of the HS code classification request status record that is to be updated.
+     * @param isExport If true, operate against the Schedule B / HTSB (export) code set instead of the default HTS (import) code set.
      * @return ItemHSCodeClassificationStatusModel
      */
-    public Future<ItemHSCodeClassificationStatusModel> dismissHSCodeClassificationStatusAsync(Integer companyId, Long itemId, String country) {
+    public Future<ItemHSCodeClassificationStatusModel> dismissHSCodeClassificationStatusAsync(Integer companyId, Long itemId, String country, Boolean isExport) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hscode-classifications-status/$dismiss");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.addQuery("country", country);
-        return this.threadPool.submit((RestCall<ItemHSCodeClassificationStatusModel>)restCallFactory.createRestCall("put", path, null, new TypeToken<ItemHSCodeClassificationStatusModel>(){},"26.10.1"));
+        path.addQuery("isExport", isExport);
+        return this.threadPool.submit((RestCall<ItemHSCodeClassificationStatusModel>)restCallFactory.createRestCall("put", path, null, new TypeToken<ItemHSCodeClassificationStatusModel>(){},"26.11.1"));
     }
 
     /**
@@ -17155,7 +17645,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hsdutydetails/$fetch-additional-hsdutydetails");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<ItemHSCodeDutyDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemHSCodeDutyDetailModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemHSCodeDutyDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemHSCodeDutyDetailModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -17177,16 +17667,61 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hsdutydetails/$fetch-additional-hsdutydetails");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<ItemHSCodeDutyDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemHSCodeDutyDetailModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemHSCodeDutyDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemHSCodeDutyDetailModel>>(){},"26.11.1"));
+    }
+
+    /**
+     * Fetch the HS Duty Detail from quoting/MTCC, no database persistence.
+     * 
+     * This endpoint does not save data. Use the CreateHSDutyDetail endpoint to save it.
+     * 
+     * ### Security Policies
+     * 
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyId The ID of the company for which you want to get additional HS Duty Details.
+     * @param itemId The unique ID of the item for which you want to get additional HS Duty Details.
+     * @param model Item HS Duty Detail fetch input Model
+     * @return ArrayList<ItemHSDutyDetailModel>
+     */
+    public ArrayList<ItemHSDutyDetailModel> fetchHSDutyDetail(Integer companyId, Long itemId, ArrayList<ItemHSDutyDetailFetchInputModel> model) throws Exception {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hscode/dutydetails/$fetch");
+        path.applyField("companyId", companyId);
+        path.applyField("itemId", itemId);
+        return ((RestCall<ArrayList<ItemHSDutyDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemHSDutyDetailModel>>(){},"26.11.1")).call();
+    }
+
+    /**
+     * Fetch the HS Duty Detail from quoting/MTCC, no database persistence.
+     * 
+     * This endpoint does not save data. Use the CreateHSDutyDetail endpoint to save it.
+     * 
+     * ### Security Policies
+     * 
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyId The ID of the company for which you want to get additional HS Duty Details.
+     * @param itemId The unique ID of the item for which you want to get additional HS Duty Details.
+     * @param model Item HS Duty Detail fetch input Model
+     * @return ArrayList<ItemHSDutyDetailModel>
+     */
+    public Future<ArrayList<ItemHSDutyDetailModel>> fetchHSDutyDetailAsync(Integer companyId, Long itemId, ArrayList<ItemHSDutyDetailFetchInputModel> model) {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hscode/dutydetails/$fetch");
+        path.applyField("companyId", companyId);
+        path.applyField("itemId", itemId);
+        return this.threadPool.submit((RestCall<ArrayList<ItemHSDutyDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemHSDutyDetailModel>>(){},"26.11.1"));
     }
 
     /**
      * Retrieves the status and results of a tax code recommendation batch.
      * 
-     * Retrieves the status and results of a tax code recommendation batch for the specified company.
-     * If the batch status is "Completed", the response includes the tax code recommendations for all items in the batch.
-     * If the batch status is "Waiting", "Processing", or any other non-complete status, only the status information is returned.
-     * Returns '404 Not Found' if the batch has been deleted or does not exist.
+     * Retrieves the status of a tax code recommendation batch created with CreateTaxcodeBatch.
+     * When the batch status is `Completed`, the response also includes the tax code recommendations, and the data quality (`dqLabel` / `dqIssues`) of each item, for all items in the batch.
+     * For any other status only the status information is returned.
+     *             
+     * Returns '404 Not Found' if the company or the batch does not exist, or the batch has been deleted.
      *             
      * Batches are automatically deleted after 1 day.
      * 
@@ -17195,24 +17730,25 @@ This endpoint is secured and requires appropriate subscription and permission le
      * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * 
      * Swagger Name: AvaTaxClient
-     * @param companyId The unique ID of the company.
-     * @param batchId The unique ID of the recommendation batch.
+     * @param companyId The ID of the company that owns the batch.
+     * @param batchId The ID of the batch, as returned by CreateTaxcodeBatch.
      * @return ItemTaxcodeRecommendationBatchStatusOutputModel
      */
     public ItemTaxcodeRecommendationBatchStatusOutputModel getBatchTaxCodeRecommendations(Integer companyId, Long batchId) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcode-recommendations/batches/{batchId}");
         path.applyField("companyId", companyId);
         path.applyField("batchId", batchId);
-        return ((RestCall<ItemTaxcodeRecommendationBatchStatusOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemTaxcodeRecommendationBatchStatusOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemTaxcodeRecommendationBatchStatusOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemTaxcodeRecommendationBatchStatusOutputModel>(){},"26.11.1")).call();
     }
 
     /**
      * Retrieves the status and results of a tax code recommendation batch.
      * 
-     * Retrieves the status and results of a tax code recommendation batch for the specified company.
-     * If the batch status is "Completed", the response includes the tax code recommendations for all items in the batch.
-     * If the batch status is "Waiting", "Processing", or any other non-complete status, only the status information is returned.
-     * Returns '404 Not Found' if the batch has been deleted or does not exist.
+     * Retrieves the status of a tax code recommendation batch created with CreateTaxcodeBatch.
+     * When the batch status is `Completed`, the response also includes the tax code recommendations, and the data quality (`dqLabel` / `dqIssues`) of each item, for all items in the batch.
+     * For any other status only the status information is returned.
+     *             
+     * Returns '404 Not Found' if the company or the batch does not exist, or the batch has been deleted.
      *             
      * Batches are automatically deleted after 1 day.
      * 
@@ -17221,15 +17757,15 @@ This endpoint is secured and requires appropriate subscription and permission le
      * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * 
      * Swagger Name: AvaTaxClient
-     * @param companyId The unique ID of the company.
-     * @param batchId The unique ID of the recommendation batch.
+     * @param companyId The ID of the company that owns the batch.
+     * @param batchId The ID of the batch, as returned by CreateTaxcodeBatch.
      * @return ItemTaxcodeRecommendationBatchStatusOutputModel
      */
     public Future<ItemTaxcodeRecommendationBatchStatusOutputModel> getBatchTaxCodeRecommendationsAsync(Integer companyId, Long batchId) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcode-recommendations/batches/{batchId}");
         path.applyField("companyId", companyId);
         path.applyField("batchId", batchId);
-        return this.threadPool.submit((RestCall<ItemTaxcodeRecommendationBatchStatusOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemTaxcodeRecommendationBatchStatusOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemTaxcodeRecommendationBatchStatusOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemTaxcodeRecommendationBatchStatusOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -17250,7 +17786,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ItemHSCodeClassificationSlaOutputModel getHSCodeClassificationSLA(Integer companyId) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/hscode-classification/$get-sla");
         path.applyField("companyId", companyId);
-        return ((RestCall<ItemHSCodeClassificationSlaOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemHSCodeClassificationSlaOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemHSCodeClassificationSlaOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemHSCodeClassificationSlaOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -17271,7 +17807,53 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ItemHSCodeClassificationSlaOutputModel> getHSCodeClassificationSLAAsync(Integer companyId) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/hscode-classification/$get-sla");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ItemHSCodeClassificationSlaOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemHSCodeClassificationSlaOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemHSCodeClassificationSlaOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemHSCodeClassificationSlaOutputModel>(){},"26.11.1"));
+    }
+
+    /**
+     * Fetches the HS Duty Detail for the given CompanyId, ItemId and CountryOfImport
+     * 
+     * 
+     * 
+     * ### Security Policies
+     * 
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyId The ID of the company.
+     * @param itemId The ID of the item.
+     * @param countryOfImport The country of import (required).
+     * @return ItemHSDutyDetailModel
+     */
+    public ItemHSDutyDetailModel getHSDutyDetail(Integer companyId, Long itemId, String countryOfImport) throws Exception {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hscode/dutydetails");
+        path.applyField("companyId", companyId);
+        path.applyField("itemId", itemId);
+        path.addQuery("countryOfImport", countryOfImport);
+        return ((RestCall<ItemHSDutyDetailModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemHSDutyDetailModel>(){},"26.11.1")).call();
+    }
+
+    /**
+     * Fetches the HS Duty Detail for the given CompanyId, ItemId and CountryOfImport
+     * 
+     * 
+     * 
+     * ### Security Policies
+     * 
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyId The ID of the company.
+     * @param itemId The ID of the item.
+     * @param countryOfImport The country of import (required).
+     * @return ItemHSDutyDetailModel
+     */
+    public Future<ItemHSDutyDetailModel> getHSDutyDetailAsync(Integer companyId, Long itemId, String countryOfImport) {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hscode/dutydetails");
+        path.applyField("companyId", companyId);
+        path.applyField("itemId", itemId);
+        path.addQuery("countryOfImport", countryOfImport);
+        return this.threadPool.submit((RestCall<ItemHSDutyDetailModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemHSDutyDetailModel>(){},"26.11.1"));
     }
 
     /**
@@ -17300,7 +17882,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return ((RestCall<ItemModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -17329,7 +17911,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<ItemModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemModel>(){},"26.11.1"));
     }
 
     /**
@@ -17356,7 +17938,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return ((RestCall<ItemClassificationOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemClassificationOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemClassificationOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemClassificationOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -17383,7 +17965,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ItemClassificationOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemClassificationOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemClassificationOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemClassificationOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -17412,7 +17994,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return ((RestCall<ItemCustomParametersModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemCustomParametersModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemCustomParametersModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemCustomParametersModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -17441,7 +18023,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ItemCustomParametersModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemCustomParametersModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemCustomParametersModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemCustomParametersModel>(){},"26.11.1"));
     }
 
     /**
@@ -17470,7 +18052,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return ((RestCall<ItemParameterModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemParameterModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemParameterModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemParameterModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -17499,7 +18081,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ItemParameterModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemParameterModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemParameterModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemParameterModel>(){},"26.11.1"));
     }
 
     /**
@@ -17528,7 +18110,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$filter", filter);
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return ((RestCall<FetchResult<ItemTagDetailOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemTagDetailOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ItemTagDetailOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemTagDetailOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -17557,7 +18139,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$filter", filter);
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
-        return this.threadPool.submit((RestCall<FetchResult<ItemTagDetailOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemTagDetailOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ItemTagDetailOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemTagDetailOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -17578,7 +18160,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/taxcoderecommendations");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<TaxCodeRecommendationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<TaxCodeRecommendationOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<TaxCodeRecommendationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<TaxCodeRecommendationOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -17599,7 +18181,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/taxcoderecommendations");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<TaxCodeRecommendationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<TaxCodeRecommendationOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<TaxCodeRecommendationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<ArrayList<TaxCodeRecommendationOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -17633,7 +18215,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("itemCode", itemCode);
         path.applyField("systemCode", systemCode);
         path.addQuery("country", country);
-        return ((RestCall<ItemPremiumClassificationOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemPremiumClassificationOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemPremiumClassificationOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemPremiumClassificationOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -17667,7 +18249,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("itemCode", itemCode);
         path.applyField("systemCode", systemCode);
         path.addQuery("country", country);
-        return this.threadPool.submit((RestCall<ItemPremiumClassificationOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemPremiumClassificationOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemPremiumClassificationOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemPremiumClassificationOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -17693,7 +18275,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("imageId", imageId);
-        return ((RestCall<ItemImageDetailOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemImageDetailOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemImageDetailOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemImageDetailOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -17719,55 +18301,63 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("imageId", imageId);
-        return this.threadPool.submit((RestCall<ItemImageDetailOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemImageDetailOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemImageDetailOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemImageDetailOutputModel>(){},"26.11.1"));
     }
 
     /**
      * Get the real-time tax code recommendations for the specified items without saving item data.
      * 
-     * Provides immediate tax code recommendations for item details submitted in the request. Item data is processed only for recommendation purposes and is not persisted.
+     * Generates real-time tax code recommendations for provided item details.
      *             
-     * Maximum items per request: 50 (subject to change).
+     * For callers that identify themselves via X-Avalara-Client: AVATAXUI, each item in the request must include itemId (the primary key of an existing item within this company); the recommendation is persisted against that item. For every other caller, itemId is optional and ignored — no data is stored and behavior is unchanged from before.
+     *             
+     * The maximum number of items that can be processed in a single call is 50 (This limit is subject to change).
+     *             
+     * The recommendation depth is controlled by the `thinkingMode` query parameter. Response time grows with the mode and the number of items; a request that does not complete in time returns 504 Gateway Timeout. The timeout is 20 seconds, or 36 seconds for callers that identify themselves as AVATAXUI. If a request with several items times out, retry with fewer items. If a request with `thinkingMode=high` times out, it is already limited to one item, so use CreateTaxcodeBatch instead. Data quality (`dqLabel` / `dqIssues`) is returned for any mode whenever downstream services report it for the item.
      * 
      * ### Security Policies
      * 
      * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * 
      * Swagger Name: AvaTaxClient
-     * @param companyId The unique ID of the company.
-     * @param x_Avalara_Tax_Mode Optional. The `X-Avalara-Tax-Mode` header (Accepted values:'HIGH', 'MEDIUM', 'LOW'). Governs downstream ICP tax code classification.
-     * @param model The list of items to analyze for tax code recommendations (maximum 50).
+     * @param companyId The ID of the company to get tax code recommendations for.
+     * @param thinkingMode Controls how thorough the tax code recommendation is. `low` is the fastest. `medium` is slower and more thorough. `high` is the slowest and most thorough, can take up to 36 seconds, and accepts only one item per request (more than one returns 400 Bad Request). An unrecognized value returns 400 Bad Request.
+     * @param model Array of items for which to get tax code recommendations (maximum 50).
      * @return ArrayList<ItemTaxcodeRecommendationBatchesOutputModel>
      */
-    public ArrayList<ItemTaxcodeRecommendationBatchesOutputModel> getSyncTaxCodeRecommendations(Integer companyId, String x_Avalara_Tax_Mode, ArrayList<ItemTaxcodeRecommendationBatchesInputModel> model) throws Exception {
+    public ArrayList<ItemTaxcodeRecommendationBatchesOutputModel> getSyncTaxCodeRecommendations(Integer companyId, String thinkingMode, ArrayList<ItemTaxcodeRecommendationBatchesInputModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/$taxcode-recommendations");
         path.applyField("companyId", companyId);
-        path.addHeader("x-Avalara-Tax-Mode", x_Avalara_Tax_Mode);
-        return ((RestCall<ArrayList<ItemTaxcodeRecommendationBatchesOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemTaxcodeRecommendationBatchesOutputModel>>(){},"26.10.1")).call();
+        path.addQuery("thinkingMode", thinkingMode);
+        return ((RestCall<ArrayList<ItemTaxcodeRecommendationBatchesOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemTaxcodeRecommendationBatchesOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
      * Get the real-time tax code recommendations for the specified items without saving item data.
      * 
-     * Provides immediate tax code recommendations for item details submitted in the request. Item data is processed only for recommendation purposes and is not persisted.
+     * Generates real-time tax code recommendations for provided item details.
      *             
-     * Maximum items per request: 50 (subject to change).
+     * For callers that identify themselves via X-Avalara-Client: AVATAXUI, each item in the request must include itemId (the primary key of an existing item within this company); the recommendation is persisted against that item. For every other caller, itemId is optional and ignored — no data is stored and behavior is unchanged from before.
+     *             
+     * The maximum number of items that can be processed in a single call is 50 (This limit is subject to change).
+     *             
+     * The recommendation depth is controlled by the `thinkingMode` query parameter. Response time grows with the mode and the number of items; a request that does not complete in time returns 504 Gateway Timeout. The timeout is 20 seconds, or 36 seconds for callers that identify themselves as AVATAXUI. If a request with several items times out, retry with fewer items. If a request with `thinkingMode=high` times out, it is already limited to one item, so use CreateTaxcodeBatch instead. Data quality (`dqLabel` / `dqIssues`) is returned for any mode whenever downstream services report it for the item.
      * 
      * ### Security Policies
      * 
      * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * 
      * Swagger Name: AvaTaxClient
-     * @param companyId The unique ID of the company.
-     * @param x_Avalara_Tax_Mode Optional. The `X-Avalara-Tax-Mode` header (Accepted values:'HIGH', 'MEDIUM', 'LOW'). Governs downstream ICP tax code classification.
-     * @param model The list of items to analyze for tax code recommendations (maximum 50).
+     * @param companyId The ID of the company to get tax code recommendations for.
+     * @param thinkingMode Controls how thorough the tax code recommendation is. `low` is the fastest. `medium` is slower and more thorough. `high` is the slowest and most thorough, can take up to 36 seconds, and accepts only one item per request (more than one returns 400 Bad Request). An unrecognized value returns 400 Bad Request.
+     * @param model Array of items for which to get tax code recommendations (maximum 50).
      * @return ArrayList<ItemTaxcodeRecommendationBatchesOutputModel>
      */
-    public Future<ArrayList<ItemTaxcodeRecommendationBatchesOutputModel>> getSyncTaxCodeRecommendationsAsync(Integer companyId, String x_Avalara_Tax_Mode, ArrayList<ItemTaxcodeRecommendationBatchesInputModel> model) {
+    public Future<ArrayList<ItemTaxcodeRecommendationBatchesOutputModel>> getSyncTaxCodeRecommendationsAsync(Integer companyId, String thinkingMode, ArrayList<ItemTaxcodeRecommendationBatchesInputModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/$taxcode-recommendations");
         path.applyField("companyId", companyId);
-        path.addHeader("x-Avalara-Tax-Mode", x_Avalara_Tax_Mode);
-        return this.threadPool.submit((RestCall<ArrayList<ItemTaxcodeRecommendationBatchesOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemTaxcodeRecommendationBatchesOutputModel>>(){},"26.10.1"));
+        path.addQuery("thinkingMode", thinkingMode);
+        return this.threadPool.submit((RestCall<ArrayList<ItemTaxcodeRecommendationBatchesOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemTaxcodeRecommendationBatchesOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -17787,7 +18377,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<ItemHSCodeClassificationOutputModel> initiateHSCodeClassification(Integer companyId, ArrayList<ItemHSCodeClassificationInputModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/$initiate-hscode-classification");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<ItemHSCodeClassificationOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemHSCodeClassificationOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemHSCodeClassificationOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemHSCodeClassificationOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -17807,7 +18397,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<ItemHSCodeClassificationOutputModel>> initiateHSCodeClassificationAsync(Integer companyId, ArrayList<ItemHSCodeClassificationInputModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/$initiate-hscode-classification");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<ItemHSCodeClassificationOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemHSCodeClassificationOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemHSCodeClassificationOutputModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ItemHSCodeClassificationOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -17845,7 +18435,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ItemRestrictionOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemRestrictionOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ItemRestrictionOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemRestrictionOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -17883,7 +18473,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ItemRestrictionOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemRestrictionOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ItemRestrictionOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemRestrictionOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -17919,7 +18509,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ItemClassificationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemClassificationOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ItemClassificationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemClassificationOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -17955,7 +18545,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ItemClassificationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemClassificationOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ItemClassificationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemClassificationOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -17993,7 +18583,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ItemCustomParametersModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemCustomParametersModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ItemCustomParametersModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemCustomParametersModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -18031,7 +18621,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ItemCustomParametersModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemCustomParametersModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ItemCustomParametersModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemCustomParametersModel>>(){},"26.11.1"));
     }
 
     /**
@@ -18069,7 +18659,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ItemParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemParameterModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ItemParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemParameterModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -18107,7 +18697,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ItemParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemParameterModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ItemParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemParameterModel>>(){},"26.11.1"));
     }
 
     /**
@@ -18145,7 +18735,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$top", top);
-        return ((RestCall<FetchResult<ItemPremiumClassificationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemPremiumClassificationOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ItemPremiumClassificationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemPremiumClassificationOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -18183,7 +18773,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
         path.addQuery("$top", top);
-        return this.threadPool.submit((RestCall<FetchResult<ItemPremiumClassificationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemPremiumClassificationOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ItemPremiumClassificationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemPremiumClassificationOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -18257,7 +18847,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("hsCodeClassificationStatus", hsCodeClassificationStatus);
         path.addQuery("hsCodeExistsInCountries", hsCodeExistsInCountries);
         path.addQuery("hsCodeDoesNotExistsInCountries", hsCodeDoesNotExistsInCountries);
-        return ((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -18331,7 +18921,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("hsCodeClassificationStatus", hsCodeClassificationStatus);
         path.addQuery("hsCodeExistsInCountries", hsCodeExistsInCountries);
         path.addQuery("hsCodeDoesNotExistsInCountries", hsCodeDoesNotExistsInCountries);
-        return this.threadPool.submit((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemModel>>(){},"26.11.1"));
     }
 
     /**
@@ -18362,7 +18952,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -18393,7 +18983,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ParameterModel>>(){},"26.11.1"));
     }
 
     /**
@@ -18426,7 +19016,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ItemModel>)restCallFactory.createRestCall("patch", path, model, new TypeToken<ItemModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemModel>)restCallFactory.createRestCall("patch", path, model, new TypeToken<ItemModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -18459,7 +19049,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ItemModel>)restCallFactory.createRestCall("patch", path, model, new TypeToken<ItemModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemModel>)restCallFactory.createRestCall("patch", path, model, new TypeToken<ItemModel>(){},"26.11.1"));
     }
 
     /**
@@ -18496,7 +19086,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -18533,7 +19123,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemModel>>(){},"26.11.1"));
     }
 
     /**
@@ -18571,7 +19161,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<ItemModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<ItemModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -18609,7 +19199,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<ItemModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<FetchResult<ItemModel>>(){},"26.11.1"));
     }
 
     /**
@@ -18650,7 +19240,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -18691,7 +19281,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemModel>>(){},"26.11.1"));
     }
 
     /**
@@ -18724,7 +19314,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ItemCatalogueOutputModel syncItemCatalogue(Integer companyId, ArrayList<ItemCatalogueInputModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/itemcatalogue");
         path.applyField("companyId", companyId);
-        return ((RestCall<ItemCatalogueOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemCatalogueOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemCatalogueOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemCatalogueOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -18757,7 +19347,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ItemCatalogueOutputModel> syncItemCatalogueAsync(Integer companyId, ArrayList<ItemCatalogueInputModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/itemcatalogue");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ItemCatalogueOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemCatalogueOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemCatalogueOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemCatalogueOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -18791,7 +19381,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public SyncItemsResponseModel syncItems(Integer companyId, SyncItemsRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/sync");
         path.applyField("companyId", companyId);
-        return ((RestCall<SyncItemsResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<SyncItemsResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<SyncItemsResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<SyncItemsResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -18825,7 +19415,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<SyncItemsResponseModel> syncItemsAsync(Integer companyId, SyncItemsRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/sync");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<SyncItemsResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<SyncItemsResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<SyncItemsResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<SyncItemsResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -18847,7 +19437,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hsdutydetails");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<ItemHSCodeDutyDetailModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemHSCodeDutyDetailModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemHSCodeDutyDetailModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemHSCodeDutyDetailModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -18869,7 +19459,51 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hsdutydetails");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<ItemHSCodeDutyDetailModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemHSCodeDutyDetailModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemHSCodeDutyDetailModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemHSCodeDutyDetailModel>>(){},"26.11.1"));
+    }
+
+    /**
+     * Update the HS Duty detail already saved in the database.
+     * 
+     * 
+     * 
+     * ### Security Policies
+     * 
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AvaTaxOnlyAccountAdmin, AvaTaxOnlyCompanyAdmin, BatchServiceAdmin, CompanyAdmin, CSPTester, SSTAdmin, TechnicalSupportAdmin.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyId The ID of the company for which you want to update these duty quotes.
+     * @param itemId The ID of the item for which you want to update duty quotes.
+     * @param model Item HS Duty Quote pass-through envelope input Model
+     * @return ArrayList<ItemHSDutyDetailModel>
+     */
+    public ArrayList<ItemHSDutyDetailModel> updateHSDutyDetail(Integer companyId, Long itemId, ArrayList<ItemHSDutyDetailModel> model) throws Exception {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hscode/dutydetails");
+        path.applyField("companyId", companyId);
+        path.applyField("itemId", itemId);
+        return ((RestCall<ArrayList<ItemHSDutyDetailModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemHSDutyDetailModel>>(){},"26.11.1")).call();
+    }
+
+    /**
+     * Update the HS Duty detail already saved in the database.
+     * 
+     * 
+     * 
+     * ### Security Policies
+     * 
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AvaTaxOnlyAccountAdmin, AvaTaxOnlyCompanyAdmin, BatchServiceAdmin, CompanyAdmin, CSPTester, SSTAdmin, TechnicalSupportAdmin.
+     * 
+     * Swagger Name: AvaTaxClient
+     * @param companyId The ID of the company for which you want to update these duty quotes.
+     * @param itemId The ID of the item for which you want to update duty quotes.
+     * @param model Item HS Duty Quote pass-through envelope input Model
+     * @return ArrayList<ItemHSDutyDetailModel>
+     */
+    public Future<ArrayList<ItemHSDutyDetailModel>> updateHSDutyDetailAsync(Integer companyId, Long itemId, ArrayList<ItemHSDutyDetailModel> model) {
+        AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/hscode/dutydetails");
+        path.applyField("companyId", companyId);
+        path.applyField("itemId", itemId);
+        return this.threadPool.submit((RestCall<ArrayList<ItemHSDutyDetailModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemHSDutyDetailModel>>(){},"26.11.1"));
     }
 
     /**
@@ -18895,7 +19529,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("imageId", imageId);
-        return ((RestCall<ItemImageDetailsModel>)restCallFactory.createRestCall("put", path, null, new TypeToken<ItemImageDetailsModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemImageDetailsModel>)restCallFactory.createRestCall("put", path, null, new TypeToken<ItemImageDetailsModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -18921,7 +19555,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("imageId", imageId);
-        return this.threadPool.submit((RestCall<ItemImageDetailsModel>)restCallFactory.createRestCall("put", path, null, new TypeToken<ItemImageDetailsModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemImageDetailsModel>)restCallFactory.createRestCall("put", path, null, new TypeToken<ItemImageDetailsModel>(){},"26.11.1"));
     }
 
     /**
@@ -18958,7 +19592,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("id", id);
         path.addQuery("isRecommendationSelected", isRecommendationSelected);
         path.addQuery("isRecommendationRejected", isRecommendationRejected);
-        return ((RestCall<ItemModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -18995,7 +19629,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("id", id);
         path.addQuery("isRecommendationSelected", isRecommendationSelected);
         path.addQuery("isRecommendationRejected", isRecommendationRejected);
-        return this.threadPool.submit((RestCall<ItemModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemModel>(){},"26.11.1"));
     }
 
     /**
@@ -19025,7 +19659,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return ((RestCall<ItemClassificationOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemClassificationOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemClassificationOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemClassificationOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19055,7 +19689,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ItemClassificationOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemClassificationOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemClassificationOutputModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemClassificationOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -19085,7 +19719,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return ((RestCall<ItemCustomParametersModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemCustomParametersModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemCustomParametersModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemCustomParametersModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19115,7 +19749,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ItemCustomParametersModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemCustomParametersModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemCustomParametersModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemCustomParametersModel>(){},"26.11.1"));
     }
 
     /**
@@ -19148,7 +19782,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return ((RestCall<ItemParameterModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemParameterModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemParameterModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemParameterModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19181,7 +19815,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ItemParameterModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemParameterModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemParameterModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<ItemParameterModel>(){},"26.11.1"));
     }
 
     /**
@@ -19205,7 +19839,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/images");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ItemImageDetailsModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<ItemImageDetailsModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemImageDetailsModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<ItemImageDetailsModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19229,7 +19863,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/images");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ItemImageDetailsModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<ItemImageDetailsModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemImageDetailsModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<ItemImageDetailsModel>(){},"26.11.1"));
     }
 
     /**
@@ -19250,14 +19884,16 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Swagger Name: AvaTaxClient
      * @param companyId The company ID.
      * @param itemId The item ID.
+     * @param isExport If true, classify against the Schedule B / HTSB (export) code set instead of the default HTS (import) code set.
      * @param model The item classifications you want to create.
      * @return ArrayList<ItemClassificationOutputModel>
      */
-    public ArrayList<ItemClassificationOutputModel> upsertItemClassifications(Integer companyId, Long itemId, ArrayList<ItemClassificationInputModel> model) throws Exception {
+    public ArrayList<ItemClassificationOutputModel> upsertItemClassifications(Integer companyId, Long itemId, Boolean isExport, ArrayList<ItemClassificationInputModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/classifications");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<ItemClassificationOutputModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemClassificationOutputModel>>(){},"26.10.1")).call();
+        path.addQuery("isExport", isExport);
+        return ((RestCall<ArrayList<ItemClassificationOutputModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemClassificationOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -19278,14 +19914,16 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Swagger Name: AvaTaxClient
      * @param companyId The company ID.
      * @param itemId The item ID.
+     * @param isExport If true, classify against the Schedule B / HTSB (export) code set instead of the default HTS (import) code set.
      * @param model The item classifications you want to create.
      * @return ArrayList<ItemClassificationOutputModel>
      */
-    public Future<ArrayList<ItemClassificationOutputModel>> upsertItemClassificationsAsync(Integer companyId, Long itemId, ArrayList<ItemClassificationInputModel> model) {
+    public Future<ArrayList<ItemClassificationOutputModel>> upsertItemClassificationsAsync(Integer companyId, Long itemId, Boolean isExport, ArrayList<ItemClassificationInputModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/classifications");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<ItemClassificationOutputModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemClassificationOutputModel>>(){},"26.10.1"));
+        path.addQuery("isExport", isExport);
+        return this.threadPool.submit((RestCall<ArrayList<ItemClassificationOutputModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemClassificationOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -19313,7 +19951,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/custom-parameters");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<ItemCustomParametersModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemCustomParametersModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemCustomParametersModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemCustomParametersModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -19341,7 +19979,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/custom-parameters");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<ItemCustomParametersModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemCustomParametersModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemCustomParametersModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemCustomParametersModel>>(){},"26.11.1"));
     }
 
     /**
@@ -19372,7 +20010,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/parameters");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return ((RestCall<ArrayList<ItemParameterModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemParameterModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ItemParameterModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemParameterModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -19403,7 +20041,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/{itemId}/parameters");
         path.applyField("companyId", companyId);
         path.applyField("itemId", itemId);
-        return this.threadPool.submit((RestCall<ArrayList<ItemParameterModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemParameterModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ItemParameterModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<ItemParameterModel>>(){},"26.11.1"));
     }
 
     /**
@@ -19423,7 +20061,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ItemHSCodeVerificationOutputModel verifyHSCode(Integer companyId, ArrayList<ItemHSCodeVerificationInputModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/hscodes/$verify");
         path.applyField("companyId", companyId);
-        return ((RestCall<ItemHSCodeVerificationOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemHSCodeVerificationOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemHSCodeVerificationOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemHSCodeVerificationOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19443,7 +20081,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ItemHSCodeVerificationOutputModel> verifyHSCodeAsync(Integer companyId, ArrayList<ItemHSCodeVerificationInputModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/items/hscodes/$verify");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ItemHSCodeVerificationOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemHSCodeVerificationOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemHSCodeVerificationOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemHSCodeVerificationOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -19467,7 +20105,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ItemReverseSyncRegistrationOutputModel createReverseSyncRegistration(Integer companyId, ArrayList<ItemReverseSyncRegistrationInputModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/connector-sync/companies/{companyId}/registrations");
         path.applyField("companyId", companyId);
-        return ((RestCall<ItemReverseSyncRegistrationOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemReverseSyncRegistrationOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemReverseSyncRegistrationOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemReverseSyncRegistrationOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19491,7 +20129,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ItemReverseSyncRegistrationOutputModel> createReverseSyncRegistrationAsync(Integer companyId, ArrayList<ItemReverseSyncRegistrationInputModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/connector-sync/companies/{companyId}/registrations");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ItemReverseSyncRegistrationOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemReverseSyncRegistrationOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemReverseSyncRegistrationOutputModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<ItemReverseSyncRegistrationOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -19512,7 +20150,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/connector-sync/companies/{companyId}/registrations/{registrationId}");
         path.applyField("companyId", companyId);
         path.applyField("registrationId", registrationId);
-        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -19533,7 +20171,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/connector-sync/companies/{companyId}/registrations/{registrationId}");
         path.applyField("companyId", companyId);
         path.applyField("registrationId", registrationId);
-        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ObjectDeletedErrorModel>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ObjectDeletedErrorModel>>(){},"26.11.1"));
     }
 
     /**
@@ -19554,7 +20192,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/connector-sync/companies/{companyId}/registrations/{registrationId}");
         path.applyField("companyId", companyId);
         path.applyField("registrationId", registrationId);
-        return ((RestCall<ItemReverseSyncRegistrationOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemReverseSyncRegistrationOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemReverseSyncRegistrationOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemReverseSyncRegistrationOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19575,7 +20213,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/connector-sync/companies/{companyId}/registrations/{registrationId}");
         path.applyField("companyId", companyId);
         path.applyField("registrationId", registrationId);
-        return this.threadPool.submit((RestCall<ItemReverseSyncRegistrationOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemReverseSyncRegistrationOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemReverseSyncRegistrationOutputModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ItemReverseSyncRegistrationOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -19594,7 +20232,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public FetchResult<ItemReverseSyncRegistrationOutputModel> listReverseSyncRegistrations(Integer companyId) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/connector-sync/companies/{companyId}/registrations");
         path.applyField("companyId", companyId);
-        return ((RestCall<FetchResult<ItemReverseSyncRegistrationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemReverseSyncRegistrationOutputModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ItemReverseSyncRegistrationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemReverseSyncRegistrationOutputModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -19613,7 +20251,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<FetchResult<ItemReverseSyncRegistrationOutputModel>> listReverseSyncRegistrationsAsync(Integer companyId) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/connector-sync/companies/{companyId}/registrations");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<FetchResult<ItemReverseSyncRegistrationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemReverseSyncRegistrationOutputModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ItemReverseSyncRegistrationOutputModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ItemReverseSyncRegistrationOutputModel>>(){},"26.11.1"));
     }
 
     /**
@@ -19636,7 +20274,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/connector-sync/companies/{companyId}/registrations/{registrationId}");
         path.applyField("companyId", companyId);
         path.applyField("registrationId", registrationId);
-        return ((RestCall<ItemReverseSyncRegistrationOutputModel>)restCallFactory.createRestCall("patch", path, model, new TypeToken<ItemReverseSyncRegistrationOutputModel>(){},"26.10.1")).call();
+        return ((RestCall<ItemReverseSyncRegistrationOutputModel>)restCallFactory.createRestCall("patch", path, model, new TypeToken<ItemReverseSyncRegistrationOutputModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19659,7 +20297,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/connector-sync/companies/{companyId}/registrations/{registrationId}");
         path.applyField("companyId", companyId);
         path.applyField("registrationId", registrationId);
-        return this.threadPool.submit((RestCall<ItemReverseSyncRegistrationOutputModel>)restCallFactory.createRestCall("patch", path, model, new TypeToken<ItemReverseSyncRegistrationOutputModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ItemReverseSyncRegistrationOutputModel>)restCallFactory.createRestCall("patch", path, model, new TypeToken<ItemReverseSyncRegistrationOutputModel>(){},"26.11.1"));
     }
 
     /**
@@ -19680,7 +20318,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public JobModel createJob(Integer companyId, JobModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/jobs");
         path.applyField("companyId", companyId);
-        return ((RestCall<JobModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<JobModel>(){},"26.10.1")).call();
+        return ((RestCall<JobModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<JobModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19701,7 +20339,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<JobModel> createJobAsync(Integer companyId, JobModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/jobs");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<JobModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<JobModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<JobModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<JobModel>(){},"26.11.1"));
     }
 
     /**
@@ -19724,7 +20362,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/jobs/{jobId}/phases");
         path.applyField("companyId", companyId);
         path.applyField("jobId", jobId);
-        return ((RestCall<JobPhaseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<JobPhaseModel>(){},"26.10.1")).call();
+        return ((RestCall<JobPhaseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<JobPhaseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19747,7 +20385,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/jobs/{jobId}/phases");
         path.applyField("companyId", companyId);
         path.applyField("jobId", jobId);
-        return this.threadPool.submit((RestCall<JobPhaseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<JobPhaseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<JobPhaseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<JobPhaseModel>(){},"26.11.1"));
     }
 
     /**
@@ -19772,7 +20410,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("jobId", jobId);
         path.applyField("phaseId", phaseId);
-        return ((RestCall<JobTaskModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<JobTaskModel>(){},"26.10.1")).call();
+        return ((RestCall<JobTaskModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<JobTaskModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19797,7 +20435,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("jobId", jobId);
         path.applyField("phaseId", phaseId);
-        return this.threadPool.submit((RestCall<JobTaskModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<JobTaskModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<JobTaskModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<JobTaskModel>(){},"26.11.1"));
     }
 
     /**
@@ -19819,7 +20457,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/jobs/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<JobModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<JobModel>(){},"26.10.1")).call();
+        return ((RestCall<JobModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<JobModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19841,7 +20479,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/jobs/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<JobModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<JobModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<JobModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<JobModel>(){},"26.11.1"));
     }
 
     /**
@@ -19865,7 +20503,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("jobId", jobId);
         path.applyField("phaseId", phaseId);
-        return ((RestCall<JobPhaseModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<JobPhaseModel>(){},"26.10.1")).call();
+        return ((RestCall<JobPhaseModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<JobPhaseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19889,7 +20527,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("jobId", jobId);
         path.applyField("phaseId", phaseId);
-        return this.threadPool.submit((RestCall<JobPhaseModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<JobPhaseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<JobPhaseModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<JobPhaseModel>(){},"26.11.1"));
     }
 
     /**
@@ -19915,7 +20553,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("jobId", jobId);
         path.applyField("phaseId", phaseId);
         path.applyField("taskId", taskId);
-        return ((RestCall<JobTaskModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<JobTaskModel>(){},"26.10.1")).call();
+        return ((RestCall<JobTaskModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<JobTaskModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -19941,7 +20579,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("jobId", jobId);
         path.applyField("phaseId", phaseId);
         path.applyField("taskId", taskId);
-        return this.threadPool.submit((RestCall<JobTaskModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<JobTaskModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<JobTaskModel>)restCallFactory.createRestCall("delete", path, null, new TypeToken<JobTaskModel>(){},"26.11.1"));
     }
 
     /**
@@ -19978,7 +20616,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return ((RestCall<JobModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<JobModel>(){},"26.10.1")).call();
+        return ((RestCall<JobModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<JobModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -20015,7 +20653,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<JobModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<JobModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<JobModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<JobModel>(){},"26.11.1"));
     }
 
     /**
@@ -20058,7 +20696,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<JobModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JobModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<JobModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JobModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -20101,7 +20739,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<JobModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JobModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<JobModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JobModel>>(){},"26.11.1"));
     }
 
     /**
@@ -20124,7 +20762,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/jobs/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<JobModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JobModel>(){},"26.10.1")).call();
+        return ((RestCall<JobModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JobModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -20147,7 +20785,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/jobs/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<JobModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JobModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<JobModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JobModel>(){},"26.11.1"));
     }
 
     /**
@@ -20172,7 +20810,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("jobId", jobId);
         path.applyField("phaseId", phaseId);
-        return ((RestCall<JobPhaseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JobPhaseModel>(){},"26.10.1")).call();
+        return ((RestCall<JobPhaseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JobPhaseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -20197,7 +20835,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("jobId", jobId);
         path.applyField("phaseId", phaseId);
-        return this.threadPool.submit((RestCall<JobPhaseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JobPhaseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<JobPhaseModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JobPhaseModel>(){},"26.11.1"));
     }
 
     /**
@@ -20224,7 +20862,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("jobId", jobId);
         path.applyField("phaseId", phaseId);
         path.applyField("taskId", taskId);
-        return ((RestCall<JobTaskModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JobTaskModel>(){},"26.10.1")).call();
+        return ((RestCall<JobTaskModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JobTaskModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -20251,7 +20889,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("jobId", jobId);
         path.applyField("phaseId", phaseId);
         path.applyField("taskId", taskId);
-        return this.threadPool.submit((RestCall<JobTaskModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JobTaskModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<JobTaskModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JobTaskModel>(){},"26.11.1"));
     }
 
     /**
@@ -20276,7 +20914,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<JurisdictionOverrideModel> createJurisdictionOverrides(Integer accountId, ArrayList<JurisdictionOverrideModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/jurisdictionoverrides");
         path.applyField("accountId", accountId);
-        return ((RestCall<ArrayList<JurisdictionOverrideModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<JurisdictionOverrideModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<JurisdictionOverrideModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<JurisdictionOverrideModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -20301,7 +20939,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<JurisdictionOverrideModel>> createJurisdictionOverridesAsync(Integer accountId, ArrayList<JurisdictionOverrideModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/jurisdictionoverrides");
         path.applyField("accountId", accountId);
-        return this.threadPool.submit((RestCall<ArrayList<JurisdictionOverrideModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<JurisdictionOverrideModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<JurisdictionOverrideModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<JurisdictionOverrideModel>>(){},"26.11.1"));
     }
 
     /**
@@ -20322,7 +20960,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/jurisdictionoverrides/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -20343,7 +20981,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/jurisdictionoverrides/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -20369,7 +21007,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/jurisdictionoverrides/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return ((RestCall<JurisdictionOverrideModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<JurisdictionOverrideModel>(){},"26.10.1")).call();
+        return ((RestCall<JurisdictionOverrideModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<JurisdictionOverrideModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -20395,7 +21033,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/jurisdictionoverrides/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<JurisdictionOverrideModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<JurisdictionOverrideModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<JurisdictionOverrideModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<JurisdictionOverrideModel>(){},"26.11.1"));
     }
 
     /**
@@ -20432,7 +21070,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<JurisdictionOverrideModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionOverrideModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<JurisdictionOverrideModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionOverrideModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -20469,7 +21107,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<JurisdictionOverrideModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionOverrideModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<JurisdictionOverrideModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionOverrideModel>>(){},"26.11.1"));
     }
 
     /**
@@ -20504,7 +21142,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<JurisdictionOverrideModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionOverrideModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<JurisdictionOverrideModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionOverrideModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -20539,7 +21177,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<JurisdictionOverrideModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionOverrideModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<JurisdictionOverrideModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<JurisdictionOverrideModel>>(){},"26.11.1"));
     }
 
     /**
@@ -20561,7 +21199,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/jurisdictionoverrides/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return ((RestCall<JurisdictionOverrideModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JurisdictionOverrideModel>(){},"26.10.1")).call();
+        return ((RestCall<JurisdictionOverrideModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JurisdictionOverrideModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -20583,7 +21221,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/jurisdictionoverrides/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<JurisdictionOverrideModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JurisdictionOverrideModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<JurisdictionOverrideModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<JurisdictionOverrideModel>(){},"26.11.1"));
     }
 
     /**
@@ -20615,7 +21253,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/locations/{locationId}/parameters");
         path.applyField("companyId", companyId);
         path.applyField("locationId", locationId);
-        return ((RestCall<ArrayList<LocationParameterModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<LocationParameterModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<LocationParameterModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<LocationParameterModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -20647,7 +21285,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/locations/{locationId}/parameters");
         path.applyField("companyId", companyId);
         path.applyField("locationId", locationId);
-        return this.threadPool.submit((RestCall<ArrayList<LocationParameterModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<LocationParameterModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<LocationParameterModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<LocationParameterModel>>(){},"26.11.1"));
     }
 
     /**
@@ -20667,7 +21305,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<LocationModel> createLocations(Integer companyId, ArrayList<LocationModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/locations");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<LocationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<LocationModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<LocationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<LocationModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -20687,7 +21325,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<LocationModel>> createLocationsAsync(Integer companyId, ArrayList<LocationModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/locations");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<LocationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<LocationModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<LocationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<LocationModel>>(){},"26.11.1"));
     }
 
     /**
@@ -20708,7 +21346,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/locations/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -20729,7 +21367,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/locations/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -20758,7 +21396,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("locationId", locationId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -20787,7 +21425,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("locationId", locationId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -20819,7 +21457,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return ((RestCall<LocationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<LocationModel>(){},"26.10.1")).call();
+        return ((RestCall<LocationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<LocationModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -20851,7 +21489,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<LocationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<LocationModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<LocationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<LocationModel>(){},"26.11.1"));
     }
 
     /**
@@ -20880,7 +21518,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("locationId", locationId);
         path.applyField("id", id);
-        return ((RestCall<LocationParameterModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<LocationParameterModel>(){},"26.10.1")).call();
+        return ((RestCall<LocationParameterModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<LocationParameterModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -20909,7 +21547,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("locationId", locationId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<LocationParameterModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<LocationParameterModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<LocationParameterModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<LocationParameterModel>(){},"26.11.1"));
     }
 
     /**
@@ -20947,7 +21585,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<LocationParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationParameterModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<LocationParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationParameterModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -20985,7 +21623,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<LocationParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationParameterModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<LocationParameterModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationParameterModel>>(){},"26.11.1"));
     }
 
     /**
@@ -21025,7 +21663,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<LocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<LocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -21065,7 +21703,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<LocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<LocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationModel>>(){},"26.11.1"));
     }
 
     /**
@@ -21104,7 +21742,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<LocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<LocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -21143,7 +21781,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<LocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<LocationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<LocationModel>>(){},"26.11.1"));
     }
 
     /**
@@ -21167,7 +21805,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/locations/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<LocationModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<LocationModel>(){},"26.10.1")).call();
+        return ((RestCall<LocationModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<LocationModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -21191,7 +21829,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/locations/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<LocationModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<LocationModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<LocationModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<LocationModel>(){},"26.11.1"));
     }
 
     /**
@@ -21221,7 +21859,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("locationId", locationId);
         path.applyField("id", id);
-        return ((RestCall<LocationParameterModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<LocationParameterModel>(){},"26.10.1")).call();
+        return ((RestCall<LocationParameterModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<LocationParameterModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -21251,7 +21889,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("locationId", locationId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<LocationParameterModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<LocationParameterModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<LocationParameterModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<LocationParameterModel>(){},"26.11.1"));
     }
 
     /**
@@ -21274,7 +21912,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/locations/{id}/validate");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<LocationValidationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<LocationValidationModel>(){},"26.10.1")).call();
+        return ((RestCall<LocationValidationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<LocationValidationModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -21297,7 +21935,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/locations/{id}/validate");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<LocationValidationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<LocationValidationModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<LocationValidationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<LocationValidationModel>(){},"26.11.1"));
     }
 
     /**
@@ -21339,7 +21977,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("code", code);
         path.applyField("type", type);
         path.addQuery("include", include);
-        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.10.1")).call();
+        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -21381,7 +22019,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("code", code);
         path.applyField("type", type);
         path.addQuery("include", include);
-        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.11.1"));
     }
 
     /**
@@ -21424,7 +22062,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/multidocument/{code}/type/{type}/audit");
         path.applyField("code", code);
         path.applyField("type", type);
-        return ((RestCall<AuditMultiDocumentModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AuditMultiDocumentModel>(){},"26.10.1")).call();
+        return ((RestCall<AuditMultiDocumentModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AuditMultiDocumentModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -21467,7 +22105,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/multidocument/{code}/type/{type}/audit");
         path.applyField("code", code);
         path.applyField("type", type);
-        return this.threadPool.submit((RestCall<AuditMultiDocumentModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AuditMultiDocumentModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<AuditMultiDocumentModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AuditMultiDocumentModel>(){},"26.11.1"));
     }
 
     /**
@@ -21481,7 +22119,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * sales, purchases, inventory transfer, and returns (also called refunds).
      *             
      * Any changes made to a committed transaction will generate a transaction history.
-     * 
+     *             
      * NOTE: If your companyCode or transactionCode contains any of these characters /, +, ? or a space please use the following encoding before making a request:
      * * Replace '/' with '\_-ava2f-\_'  For example: document/Code becomes document_-ava2f-_Code
      * * Replace '+' with '\_-ava2b-\_'  For example: document+Code becomes document_-ava2b-_Code
@@ -21501,7 +22139,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public MultiDocumentModel commitMultiDocumentTransaction(CommitMultiDocumentModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/multidocument/commit");
-        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.10.1")).call();
+        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -21515,7 +22153,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * sales, purchases, inventory transfer, and returns (also called refunds).
      *             
      * Any changes made to a committed transaction will generate a transaction history.
-     * 
+     *             
      * NOTE: If your companyCode or transactionCode contains any of these characters /, +, ? or a space please use the following encoding before making a request:
      * * Replace '/' with '\_-ava2f-\_'  For example: document/Code becomes document_-ava2f-_Code
      * * Replace '+' with '\_-ava2b-\_'  For example: document+Code becomes document_-ava2b-_Code
@@ -21535,7 +22173,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<MultiDocumentModel> commitMultiDocumentTransactionAsync(CommitMultiDocumentModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/multidocument/commit");
-        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.11.1"));
     }
 
     /**
@@ -21584,7 +22222,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro.
      * 
      * Swagger Name: AvaTaxClient
@@ -21595,7 +22233,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public MultiDocumentModel createMultiDocumentTransaction(String include, CreateMultiDocumentModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/multidocument");
         path.addQuery("$include", include);
-        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.10.1")).call();
+        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -21644,7 +22282,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro.
      * 
      * Swagger Name: AvaTaxClient
@@ -21655,7 +22293,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<MultiDocumentModel> createMultiDocumentTransactionAsync(String include, CreateMultiDocumentModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/multidocument");
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.11.1"));
     }
 
     /**
@@ -21698,7 +22336,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("code", code);
         path.applyField("type", type);
         path.addQuery("$include", include);
-        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<MultiDocumentModel>(){},"26.10.1")).call();
+        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<MultiDocumentModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -21741,7 +22379,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("code", code);
         path.applyField("type", type);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<MultiDocumentModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<MultiDocumentModel>(){},"26.11.1"));
     }
 
     /**
@@ -21791,7 +22429,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/multidocument/{id}");
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<MultiDocumentModel>(){},"26.10.1")).call();
+        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<MultiDocumentModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -21841,7 +22479,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/multidocument/{id}");
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<MultiDocumentModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<MultiDocumentModel>(){},"26.11.1"));
     }
 
     /**
@@ -21895,7 +22533,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<MultiDocumentModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MultiDocumentModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<MultiDocumentModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MultiDocumentModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -21949,7 +22587,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<MultiDocumentModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MultiDocumentModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<MultiDocumentModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<MultiDocumentModel>>(){},"26.11.1"));
     }
 
     /**
@@ -21991,7 +22629,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * * LinesOnly (omit details - reduces API response size)
      *             
      * If you omit the `$include` parameter, the API will assume you want `Summary,Addresses`.
-     * 
+     *             
      * NOTE: If your companyCode or transactionCode contains any of these characters /, +, ? or a space please use the following encoding before making a request:
      * * Replace '/' with '\_-ava2f-\_'  For example: document/Code becomes document_-ava2f-_Code
      * * Replace '+' with '\_-ava2b-\_'  For example: document+Code becomes document_-ava2b-_Code
@@ -22002,7 +22640,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro.
      * 
      * Swagger Name: AvaTaxClient
@@ -22017,7 +22655,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("code", code);
         path.applyField("type", type);
         path.addQuery("$include", include);
-        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.10.1")).call();
+        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -22059,7 +22697,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * * LinesOnly (omit details - reduces API response size)
      *             
      * If you omit the `$include` parameter, the API will assume you want `Summary,Addresses`.
-     * 
+     *             
      * NOTE: If your companyCode or transactionCode contains any of these characters /, +, ? or a space please use the following encoding before making a request:
      * * Replace '/' with '\_-ava2f-\_'  For example: document/Code becomes document_-ava2f-_Code
      * * Replace '+' with '\_-ava2b-\_'  For example: document+Code becomes document_-ava2b-_Code
@@ -22070,7 +22708,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro.
      * 
      * Swagger Name: AvaTaxClient
@@ -22085,7 +22723,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("code", code);
         path.applyField("type", type);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.11.1"));
     }
 
     /**
@@ -22108,7 +22746,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ProStoresOperator, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ProStoresOperator, SSTAdmin, TechnicalSupportAdmin.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro.
      * 
      * Swagger Name: AvaTaxClient
@@ -22117,7 +22755,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public MultiDocumentModel verifyMultiDocumentTransaction(VerifyMultiDocumentModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/multidocument/verify");
-        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.10.1")).call();
+        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -22140,7 +22778,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ProStoresOperator, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ProStoresOperator, SSTAdmin, TechnicalSupportAdmin.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro.
      * 
      * Swagger Name: AvaTaxClient
@@ -22149,7 +22787,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<MultiDocumentModel> verifyMultiDocumentTransactionAsync(VerifyMultiDocumentModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/multidocument/verify");
-        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.11.1"));
     }
 
     /**
@@ -22188,7 +22826,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/multidocument/{code}/type/{type}/void");
         path.applyField("code", code);
         path.applyField("type", type);
-        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.10.1")).call();
+        return ((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -22227,7 +22865,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/multidocument/{code}/type/{type}/void");
         path.applyField("code", code);
         path.applyField("type", type);
-        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<MultiDocumentModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<MultiDocumentModel>(){},"26.11.1"));
     }
 
     /**
@@ -22265,7 +22903,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<NexusModel> createNexus(Integer companyId, ArrayList<NexusModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/nexus");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<NexusModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NexusModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<NexusModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NexusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -22303,7 +22941,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<NexusModel>> createNexusAsync(Integer companyId, ArrayList<NexusModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/nexus");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<NexusModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NexusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<NexusModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NexusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -22334,7 +22972,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/nexus/{nexusId}/parameters");
         path.applyField("companyId", companyId);
         path.applyField("nexusId", nexusId);
-        return ((RestCall<ArrayList<NexusParameterDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NexusParameterDetailModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<NexusParameterDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NexusParameterDetailModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -22365,7 +23003,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/nexus/{nexusId}/parameters");
         path.applyField("companyId", companyId);
         path.applyField("nexusId", nexusId);
-        return this.threadPool.submit((RestCall<ArrayList<NexusParameterDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NexusParameterDetailModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<NexusParameterDetailModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NexusParameterDetailModel>>(){},"26.11.1"));
     }
 
     /**
@@ -22399,7 +23037,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<NexusByAddressModel> declareNexusByAddress(Integer companyId, ArrayList<DeclareNexusByAddressModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/nexus/byaddress");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<NexusByAddressModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NexusByAddressModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<NexusByAddressModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NexusByAddressModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -22433,7 +23071,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<NexusByAddressModel>> declareNexusByAddressAsync(Integer companyId, ArrayList<DeclareNexusByAddressModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/nexus/byaddress");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<NexusByAddressModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NexusByAddressModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<NexusByAddressModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NexusByAddressModel>>(){},"26.11.1"));
     }
 
     /**
@@ -22463,7 +23101,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("cascadeDelete", cascadeDelete);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -22493,7 +23131,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("cascadeDelete", cascadeDelete);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -22521,7 +23159,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("nexusId", nexusId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -22549,7 +23187,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("nexusId", nexusId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -22575,7 +23213,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/nexus/{nexusId}/parameters");
         path.applyField("companyId", companyId);
         path.applyField("nexusId", nexusId);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -22601,7 +23239,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/nexus/{nexusId}/parameters");
         path.applyField("companyId", companyId);
         path.applyField("nexusId", nexusId);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -22632,7 +23270,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return ((RestCall<NexusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusModel>(){},"26.10.1")).call();
+        return ((RestCall<NexusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -22663,7 +23301,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<NexusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<NexusModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusModel>(){},"26.11.1"));
     }
 
     /**
@@ -22697,7 +23335,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("formCode", formCode);
         path.addQuery("$include", include);
-        return ((RestCall<NexusByTaxFormModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusByTaxFormModel>(){},"26.10.1")).call();
+        return ((RestCall<NexusByTaxFormModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusByTaxFormModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -22731,7 +23369,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("formCode", formCode);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<NexusByTaxFormModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusByTaxFormModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<NexusByTaxFormModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusByTaxFormModel>(){},"26.11.1"));
     }
 
     /**
@@ -22759,7 +23397,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("nexusId", nexusId);
         path.applyField("id", id);
-        return ((RestCall<NexusParameterDetailModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusParameterDetailModel>(){},"26.10.1")).call();
+        return ((RestCall<NexusParameterDetailModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusParameterDetailModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -22787,7 +23425,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("nexusId", nexusId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<NexusParameterDetailModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusParameterDetailModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<NexusParameterDetailModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NexusParameterDetailModel>(){},"26.11.1"));
     }
 
     /**
@@ -22827,7 +23465,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -22867,7 +23505,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -22908,7 +23546,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -22949,7 +23587,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -22986,7 +23624,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NexusParameterDetailModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusParameterDetailModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NexusParameterDetailModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusParameterDetailModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -23023,7 +23661,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NexusParameterDetailModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusParameterDetailModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NexusParameterDetailModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusParameterDetailModel>>(){},"26.11.1"));
     }
 
     /**
@@ -23061,7 +23699,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -23099,7 +23737,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NexusModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NexusModel>>(){},"26.11.1"));
     }
 
     /**
@@ -23139,7 +23777,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/nexus/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<NexusModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<NexusModel>(){},"26.10.1")).call();
+        return ((RestCall<NexusModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<NexusModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -23179,7 +23817,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/nexus/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<NexusModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<NexusModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<NexusModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<NexusModel>(){},"26.11.1"));
     }
 
     /**
@@ -23209,7 +23847,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("nexusId", nexusId);
         path.applyField("id", id);
-        return ((RestCall<NexusParameterDetailModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<NexusParameterDetailModel>(){},"26.10.1")).call();
+        return ((RestCall<NexusParameterDetailModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<NexusParameterDetailModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -23239,7 +23877,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("nexusId", nexusId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<NexusParameterDetailModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<NexusParameterDetailModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<NexusParameterDetailModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<NexusParameterDetailModel>(){},"26.11.1"));
     }
 
     /**
@@ -23258,7 +23896,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public NoticeResponsibilityModel createNoticeResponsibilityType(CreateNoticeResponsibilityTypeModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notices/responsibilities");
-        return ((RestCall<NoticeResponsibilityModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NoticeResponsibilityModel>(){},"26.10.1")).call();
+        return ((RestCall<NoticeResponsibilityModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NoticeResponsibilityModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -23277,7 +23915,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<NoticeResponsibilityModel> createNoticeResponsibilityTypeAsync(CreateNoticeResponsibilityTypeModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notices/responsibilities");
-        return this.threadPool.submit((RestCall<NoticeResponsibilityModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NoticeResponsibilityModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<NoticeResponsibilityModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NoticeResponsibilityModel>(){},"26.11.1"));
     }
 
     /**
@@ -23296,7 +23934,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public NoticeRootCauseModel createNoticeRootCauseType(CreateNoticeRootCauseTypeModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notices/rootcauses");
-        return ((RestCall<NoticeRootCauseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NoticeRootCauseModel>(){},"26.10.1")).call();
+        return ((RestCall<NoticeRootCauseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NoticeRootCauseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -23315,7 +23953,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<NoticeRootCauseModel> createNoticeRootCauseTypeAsync(CreateNoticeRootCauseTypeModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notices/rootcauses");
-        return this.threadPool.submit((RestCall<NoticeRootCauseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NoticeRootCauseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<NoticeRootCauseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NoticeRootCauseModel>(){},"26.11.1"));
     }
 
     /**
@@ -23334,7 +23972,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<ErrorDetail> deleteNoticeResponsibilityType(Integer responsibilityId) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notices/responsibilities/{responsibilityId}");
         path.applyField("responsibilityId", responsibilityId);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -23353,7 +23991,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<ErrorDetail>> deleteNoticeResponsibilityTypeAsync(Integer responsibilityId) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notices/responsibilities/{responsibilityId}");
         path.applyField("responsibilityId", responsibilityId);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -23372,7 +24010,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<ErrorDetail> deleteNoticeRootCauseType(Integer rootCauseId) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notices/rootcauses/{rootCauseId}");
         path.applyField("rootCauseId", rootCauseId);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -23391,7 +24029,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<ErrorDetail>> deleteNoticeRootCauseTypeAsync(Integer rootCauseId) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notices/rootcauses/{rootCauseId}");
         path.applyField("rootCauseId", rootCauseId);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -23423,7 +24061,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public NotificationModel dismissNotification(Long id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notifications/{id}/dismiss");
         path.applyField("id", id);
-        return ((RestCall<NotificationModel>)restCallFactory.createRestCall("put", path, null, new TypeToken<NotificationModel>(){},"26.10.1")).call();
+        return ((RestCall<NotificationModel>)restCallFactory.createRestCall("put", path, null, new TypeToken<NotificationModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -23455,7 +24093,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<NotificationModel> dismissNotificationAsync(Long id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notifications/{id}/dismiss");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<NotificationModel>)restCallFactory.createRestCall("put", path, null, new TypeToken<NotificationModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<NotificationModel>)restCallFactory.createRestCall("put", path, null, new TypeToken<NotificationModel>(){},"26.11.1"));
     }
 
     /**
@@ -23481,7 +24119,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public NotificationModel getNotification(Long id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notifications/{id}");
         path.applyField("id", id);
-        return ((RestCall<NotificationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NotificationModel>(){},"26.10.1")).call();
+        return ((RestCall<NotificationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NotificationModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -23507,7 +24145,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<NotificationModel> getNotificationAsync(Long id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notifications/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<NotificationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NotificationModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<NotificationModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<NotificationModel>(){},"26.11.1"));
     }
 
     /**
@@ -23542,7 +24180,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<NotificationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NotificationModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<NotificationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NotificationModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -23577,7 +24215,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<NotificationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NotificationModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<NotificationModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<NotificationModel>>(){},"26.11.1"));
     }
 
     /**
@@ -23613,7 +24251,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public NewAccountModel requestNewAccount(NewAccountRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/request");
-        return ((RestCall<NewAccountModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NewAccountModel>(){},"26.10.1")).call();
+        return ((RestCall<NewAccountModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NewAccountModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -23649,7 +24287,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<NewAccountModel> requestNewAccountAsync(NewAccountRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/request");
-        return this.threadPool.submit((RestCall<NewAccountModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NewAccountModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<NewAccountModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<NewAccountModel>(){},"26.11.1"));
     }
 
     /**
@@ -23673,7 +24311,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/entitlements/{offer}");
         path.applyField("id", id);
         path.applyField("offer", offer);
-        return ((RestCall<OfferModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<OfferModel>(){},"26.10.1")).call();
+        return ((RestCall<OfferModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<OfferModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -23697,7 +24335,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}/entitlements/{offer}");
         path.applyField("id", id);
         path.applyField("offer", offer);
-        return this.threadPool.submit((RestCall<OfferModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<OfferModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<OfferModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<OfferModel>(){},"26.11.1"));
     }
 
     /**
@@ -23719,7 +24357,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public ArrayList<AccountModel> createAccount(AccountModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts");
-        return ((RestCall<ArrayList<AccountModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AccountModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<AccountModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AccountModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -23741,7 +24379,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<ArrayList<AccountModel>> createAccountAsync(AccountModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts");
-        return this.threadPool.submit((RestCall<ArrayList<AccountModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AccountModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<AccountModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<AccountModel>>(){},"26.11.1"));
     }
 
     /**
@@ -23772,7 +24410,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public ArrayList<NotificationModel> createNotifications(ArrayList<NotificationModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notifications");
-        return ((RestCall<ArrayList<NotificationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NotificationModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<NotificationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NotificationModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -23803,7 +24441,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<ArrayList<NotificationModel>> createNotificationsAsync(ArrayList<NotificationModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notifications");
-        return this.threadPool.submit((RestCall<ArrayList<NotificationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NotificationModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<NotificationModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<NotificationModel>>(){},"26.11.1"));
     }
 
     /**
@@ -23827,7 +24465,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<SubscriptionModel> createSubscriptions(Integer accountId, ArrayList<SubscriptionModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/subscriptions");
         path.applyField("accountId", accountId);
-        return ((RestCall<ArrayList<SubscriptionModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<SubscriptionModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<SubscriptionModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<SubscriptionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -23851,7 +24489,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<SubscriptionModel>> createSubscriptionsAsync(Integer accountId, ArrayList<SubscriptionModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/subscriptions");
         path.applyField("accountId", accountId);
-        return this.threadPool.submit((RestCall<ArrayList<SubscriptionModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<SubscriptionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<SubscriptionModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<SubscriptionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -23874,7 +24512,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<ErrorDetail> deleteAccount(Integer id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}");
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -23897,7 +24535,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<ErrorDetail>> deleteAccountAsync(Integer id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -23926,7 +24564,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<ErrorDetail> deleteNotification(Long id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notifications/{id}");
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -23955,7 +24593,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<ErrorDetail>> deleteNotificationAsync(Long id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notifications/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -23979,7 +24617,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/subscriptions/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -24003,7 +24641,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/subscriptions/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -24034,7 +24672,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<SubscriptionTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionTypeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<SubscriptionTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionTypeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -24065,7 +24703,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<SubscriptionTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionTypeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<SubscriptionTypeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionTypeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -24093,7 +24731,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/passwords/{userId}/reset");
         path.applyField("userId", userId);
         path.addQuery("isUndoMigrateRequest", isUndoMigrateRequest);
-        return ((RestCall<String>)restCallFactory.createRestCall("post", path, model, new TypeToken<String>(){},"26.10.1")).call();
+        return ((RestCall<String>)restCallFactory.createRestCall("post", path, model, new TypeToken<String>(){},"26.11.1")).call();
     }
 
     /**
@@ -24121,7 +24759,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/passwords/{userId}/reset");
         path.applyField("userId", userId);
         path.addQuery("isUndoMigrateRequest", isUndoMigrateRequest);
-        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("post", path, model, new TypeToken<String>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("post", path, model, new TypeToken<String>(){},"26.11.1"));
     }
 
     /**
@@ -24144,7 +24782,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public AccountModel updateAccount(Integer id, AccountModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}");
         path.applyField("id", id);
-        return ((RestCall<AccountModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<AccountModel>(){},"26.10.1")).call();
+        return ((RestCall<AccountModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<AccountModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -24167,7 +24805,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<AccountModel> updateAccountAsync(Integer id, AccountModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<AccountModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<AccountModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<AccountModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<AccountModel>(){},"26.11.1"));
     }
 
     /**
@@ -24197,7 +24835,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public NotificationModel updateNotification(Long id, NotificationModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notifications/{id}");
         path.applyField("id", id);
-        return ((RestCall<NotificationModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<NotificationModel>(){},"26.10.1")).call();
+        return ((RestCall<NotificationModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<NotificationModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -24227,7 +24865,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<NotificationModel> updateNotificationAsync(Long id, NotificationModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/notifications/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<NotificationModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<NotificationModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<NotificationModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<NotificationModel>(){},"26.11.1"));
     }
 
     /**
@@ -24256,7 +24894,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/subscriptions/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return ((RestCall<SubscriptionModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<SubscriptionModel>(){},"26.10.1")).call();
+        return ((RestCall<SubscriptionModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<SubscriptionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -24285,7 +24923,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/subscriptions/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<SubscriptionModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<SubscriptionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<SubscriptionModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<SubscriptionModel>(){},"26.11.1"));
     }
 
     /**
@@ -24317,7 +24955,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public String downloadAuditLogReport(String id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/exportauditlogs/{id}/attachment");
         path.applyField("id", id);
-        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1")).call();
+        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1")).call();
     }
 
     /**
@@ -24349,7 +24987,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public InputStream downloadAuditLogReportStream(String id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/exportauditlogs/{id}/attachment");
         path.applyField("id", id);
-        return ((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.10.1")).call();
+        return ((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.11.1")).call();
     }
 
     /**
@@ -24381,7 +25019,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<String> downloadAuditLogReportAsync(String id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/exportauditlogs/{id}/attachment");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1"));
     }
 
     /**
@@ -24413,7 +25051,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<InputStream> downloadAuditLogReportStreamAsync(String id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/exportauditlogs/{id}/attachment");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.11.1"));
     }
 
     /**
@@ -24445,7 +25083,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public String downloadReport(Long id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/{id}/attachment");
         path.applyField("id", id);
-        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1")).call();
+        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1")).call();
     }
 
     /**
@@ -24477,7 +25115,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public InputStream downloadReportStream(Long id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/{id}/attachment");
         path.applyField("id", id);
-        return ((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.10.1")).call();
+        return ((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.11.1")).call();
     }
 
     /**
@@ -24509,7 +25147,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<String> downloadReportAsync(Long id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/{id}/attachment");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1"));
     }
 
     /**
@@ -24541,7 +25179,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<InputStream> downloadReportStreamAsync(Long id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/{id}/attachment");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.11.1"));
     }
 
     /**
@@ -24568,7 +25206,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      *             
      * When `reportType` is `audit`, the `reportSubType` field supports the following valid table names:
      * `NEXUS`, `USER`, `COMPANY`, `ACCOUNT`, `COMPANYLOCATION`, `ACCOUNTSETTING`, `COMPANYLOCATIONSETTING`,
-     * `COMPANYSETTING`, `TAXCODE`, `TAXRULE`, `ADDRESSSERVICECONFIG`, `AUDITADVANCEDRULE`, `COMPANYCONTACT`,
+     * `COMPANYSETTING`, `TAXCODE`, `TAXRULE`, `ADDRESSSERVICECONFIG`, `CUSTOMRULE`, `COMPANYCONTACT`,
      * `COMPANYLOCATIONPARAMETERDETAIL`, `COMPANYLOCATIONSETTINGCONFIG`, `COMPANYPARAMETERDETAIL`, `COMPANYRETURN`,
      * `COMPANYRETURNSETTING`, `ITEM`, `SERVICE`, `EXEMPTCERT`, `AVACERTSERVICECONFIG`, `JURISDICTIONOVERRIDE`, `COSTCENTER`,
      * `FILINGTASKSTATUSHISTORY`, `COMPANYSTATUSHISTORY`.
@@ -24588,7 +25226,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public ArrayList<ReportAuditLogResponseModel> exportAuditLogs(ReportAuditLogModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/exportauditlogs");
-        return ((RestCall<ArrayList<ReportAuditLogResponseModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ReportAuditLogResponseModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ReportAuditLogResponseModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ReportAuditLogResponseModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -24615,7 +25253,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      *             
      * When `reportType` is `audit`, the `reportSubType` field supports the following valid table names:
      * `NEXUS`, `USER`, `COMPANY`, `ACCOUNT`, `COMPANYLOCATION`, `ACCOUNTSETTING`, `COMPANYLOCATIONSETTING`,
-     * `COMPANYSETTING`, `TAXCODE`, `TAXRULE`, `ADDRESSSERVICECONFIG`, `AUDITADVANCEDRULE`, `COMPANYCONTACT`,
+     * `COMPANYSETTING`, `TAXCODE`, `TAXRULE`, `ADDRESSSERVICECONFIG`, `CUSTOMRULE`, `COMPANYCONTACT`,
      * `COMPANYLOCATIONPARAMETERDETAIL`, `COMPANYLOCATIONSETTINGCONFIG`, `COMPANYPARAMETERDETAIL`, `COMPANYRETURN`,
      * `COMPANYRETURNSETTING`, `ITEM`, `SERVICE`, `EXEMPTCERT`, `AVACERTSERVICECONFIG`, `JURISDICTIONOVERRIDE`, `COSTCENTER`,
      * `FILINGTASKSTATUSHISTORY`, `COMPANYSTATUSHISTORY`.
@@ -24635,7 +25273,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<ArrayList<ReportAuditLogResponseModel>> exportAuditLogsAsync(ReportAuditLogModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/exportauditlogs");
-        return this.threadPool.submit((RestCall<ArrayList<ReportAuditLogResponseModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ReportAuditLogResponseModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ReportAuditLogResponseModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ReportAuditLogResponseModel>>(){},"26.11.1"));
     }
 
     /**
@@ -24664,7 +25302,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ReportAuditLogResponseModel getAuditLogReport(String id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/exportauditlogs/{id}");
         path.applyField("id", id);
-        return ((RestCall<ReportAuditLogResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ReportAuditLogResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<ReportAuditLogResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ReportAuditLogResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -24693,7 +25331,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ReportAuditLogResponseModel> getAuditLogReportAsync(String id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/exportauditlogs/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ReportAuditLogResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ReportAuditLogResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ReportAuditLogResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ReportAuditLogResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -24717,7 +25355,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ReportModel getReport(Long id) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/{id}");
         path.applyField("id", id);
-        return ((RestCall<ReportModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ReportModel>(){},"26.10.1")).call();
+        return ((RestCall<ReportModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ReportModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -24741,7 +25379,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ReportModel> getReportAsync(Long id) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/reports/{id}");
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ReportModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ReportModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ReportModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<ReportModel>(){},"26.11.1"));
     }
 
     /**
@@ -24764,11 +25402,16 @@ This endpoint is secured and requires appropriate subscription and permission le
      *             
      * Set `compression` to `GZIP` to reduce the size of the report file and increase download speed.
      *             
-     * The currently supported reports are: **Document**, **Document Summary**, **Document Line**, **Document Line Detail**, **Multitax Line Detail**, **Liability**, **Tax Region**, **AP Document**, **AP Document Detail**, and **Document Line Detail All Taxes**.
+     * The currently supported reports are: **Document**, **Document Summary**, **Document Line**, **Document Line Detail**, **Multitax Line Detail**, **Liability**, **Tax Region**, **AP Document**, **AP Document Detail**, **Document Line Detail All Taxes**, and **SVR Export**.
+     *             
+     * The **SVR Export** (`reportSource` = `SVREXPORT`) sends committed document lines to the SVR platform instead of producing a file,
+     * so it reaches `Completed` without a file to download. It requires `startDate` and `endDate`; `dateFilter` must be
+     * `ModifiedDate` (the default) or `DocumentDate`, and a `DocumentDate` range can be at most 7 days. A window that was already
+     * exported is skipped unless `isOverwrite` is `true`.
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * 
      * Swagger Name: AvaTaxClient
      * @param companyId The unique ID number of the company to report on.
@@ -24778,7 +25421,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<ReportModel> initiateExportDocumentLineReport(Integer companyId, ExportDocumentLineModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/reports/exportdocumentline/initiate");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<ReportModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ReportModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ReportModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ReportModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -24801,11 +25444,16 @@ This endpoint is secured and requires appropriate subscription and permission le
      *             
      * Set `compression` to `GZIP` to reduce the size of the report file and increase download speed.
      *             
-     * The currently supported reports are: **Document**, **Document Summary**, **Document Line**, **Document Line Detail**, **Multitax Line Detail**, **Liability**, **Tax Region**, **AP Document**, **AP Document Detail**, and **Document Line Detail All Taxes**.
+     * The currently supported reports are: **Document**, **Document Summary**, **Document Line**, **Document Line Detail**, **Multitax Line Detail**, **Liability**, **Tax Region**, **AP Document**, **AP Document Detail**, **Document Line Detail All Taxes**, and **SVR Export**.
+     *             
+     * The **SVR Export** (`reportSource` = `SVREXPORT`) sends committed document lines to the SVR platform instead of producing a file,
+     * so it reaches `Completed` without a file to download. It requires `startDate` and `endDate`; `dateFilter` must be
+     * `ModifiedDate` (the default) or `DocumentDate`, and a `DocumentDate` range can be at most 7 days. A window that was already
+     * exported is skipped unless `isOverwrite` is `true`.
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * 
      * Swagger Name: AvaTaxClient
      * @param companyId The unique ID number of the company to report on.
@@ -24815,7 +25463,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<ReportModel>> initiateExportDocumentLineReportAsync(Integer companyId, ExportDocumentLineModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/reports/exportdocumentline/initiate");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<ReportModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ReportModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ReportModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<ReportModel>>(){},"26.11.1"));
     }
 
     /**
@@ -24859,7 +25507,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$top", top);
         path.addQuery("$filter", filter);
-        return ((RestCall<FetchResult<ReportModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ReportModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<ReportModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ReportModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -24903,7 +25551,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$skip", skip);
         path.addQuery("$top", top);
         path.addQuery("$filter", filter);
-        return this.threadPool.submit((RestCall<FetchResult<ReportModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ReportModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<ReportModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<ReportModel>>(){},"26.11.1"));
     }
 
     /**
@@ -24937,7 +25585,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<SettingModel> createSettings(Integer companyId, ArrayList<SettingModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/settings");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<SettingModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<SettingModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<SettingModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<SettingModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -24971,7 +25619,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<SettingModel>> createSettingsAsync(Integer companyId, ArrayList<SettingModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/settings");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<SettingModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<SettingModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<SettingModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<SettingModel>>(){},"26.11.1"));
     }
 
     /**
@@ -25001,7 +25649,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/settings/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -25031,7 +25679,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/settings/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -25061,7 +25709,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/settings/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<SettingModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<SettingModel>(){},"26.10.1")).call();
+        return ((RestCall<SettingModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<SettingModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -25091,7 +25739,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/settings/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<SettingModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<SettingModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<SettingModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<SettingModel>(){},"26.11.1"));
     }
 
     /**
@@ -25132,7 +25780,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<SettingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SettingModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<SettingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SettingModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -25173,7 +25821,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<SettingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SettingModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<SettingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SettingModel>>(){},"26.11.1"));
     }
 
     /**
@@ -25212,7 +25860,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<SettingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SettingModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<SettingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SettingModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -25251,7 +25899,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<SettingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SettingModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<SettingModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SettingModel>>(){},"26.11.1"));
     }
 
     /**
@@ -25286,7 +25934,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/settings/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<SettingModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<SettingModel>(){},"26.10.1")).call();
+        return ((RestCall<SettingModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<SettingModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -25321,7 +25969,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/settings/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<SettingModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<SettingModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<SettingModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<SettingModel>(){},"26.11.1"));
     }
 
     /**
@@ -25344,7 +25992,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/subscriptions/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return ((RestCall<SubscriptionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<SubscriptionModel>(){},"26.10.1")).call();
+        return ((RestCall<SubscriptionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<SubscriptionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -25367,7 +26015,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/subscriptions/{id}");
         path.applyField("accountId", accountId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<SubscriptionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<SubscriptionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<SubscriptionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<SubscriptionModel>(){},"26.11.1"));
     }
 
     /**
@@ -25399,7 +26047,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<SubscriptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<SubscriptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -25431,7 +26079,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<SubscriptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<SubscriptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -25461,7 +26109,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<SubscriptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<SubscriptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -25491,7 +26139,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<SubscriptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<SubscriptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -25515,7 +26163,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<TaxCodeModel> createTaxCodes(Integer companyId, ArrayList<TaxCodeModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcodes");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<TaxCodeModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<TaxCodeModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<TaxCodeModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<TaxCodeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -25539,7 +26187,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<TaxCodeModel>> createTaxCodesAsync(Integer companyId, ArrayList<TaxCodeModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcodes");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<TaxCodeModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<TaxCodeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<TaxCodeModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<TaxCodeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -25560,7 +26208,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcodes/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -25581,7 +26229,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcodes/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -25606,7 +26254,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcodes/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<TaxCodeModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxCodeModel>(){},"26.10.1")).call();
+        return ((RestCall<TaxCodeModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxCodeModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -25631,7 +26279,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcodes/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<TaxCodeModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxCodeModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TaxCodeModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxCodeModel>(){},"26.11.1"));
     }
 
     /**
@@ -25667,7 +26315,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TaxCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxCodeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxCodeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -25703,7 +26351,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TaxCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxCodeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxCodeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -25737,7 +26385,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TaxCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxCodeModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxCodeModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -25771,7 +26419,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TaxCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxCodeModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxCodeModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxCodeModel>>(){},"26.11.1"));
     }
 
     /**
@@ -25799,7 +26447,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcodes/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<TaxCodeModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<TaxCodeModel>(){},"26.10.1")).call();
+        return ((RestCall<TaxCodeModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<TaxCodeModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -25827,7 +26475,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxcodes/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<TaxCodeModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<TaxCodeModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TaxCodeModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<TaxCodeModel>(){},"26.11.1"));
     }
 
     /**
@@ -25868,7 +26516,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public String buildTaxContentFile(PointOfSaleDataRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/pointofsaledata/build");
-        return ((RestCall<String>)restCallFactory.createRestCall("post", path, model, new TypeToken<String>(){},"26.10.1")).call();
+        return ((RestCall<String>)restCallFactory.createRestCall("post", path, model, new TypeToken<String>(){},"26.11.1")).call();
     }
 
     /**
@@ -25909,7 +26557,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public InputStream buildTaxContentFileStream(PointOfSaleDataRequestModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/pointofsaledata/build");
-        return ((RestCall<InputStream>)restCallFactory.createRestCall("post", path, model, new TypeToken<InputStream>(){},"26.10.1")).call();
+        return ((RestCall<InputStream>)restCallFactory.createRestCall("post", path, model, new TypeToken<InputStream>(){},"26.11.1")).call();
     }
 
     /**
@@ -25950,7 +26598,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<String> buildTaxContentFileAsync(PointOfSaleDataRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/pointofsaledata/build");
-        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("post", path, model, new TypeToken<String>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("post", path, model, new TypeToken<String>(){},"26.11.1"));
     }
 
     /**
@@ -25991,7 +26639,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<InputStream> buildTaxContentFileStreamAsync(PointOfSaleDataRequestModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/pointofsaledata/build");
-        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("post", path, model, new TypeToken<InputStream>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("post", path, model, new TypeToken<InputStream>(){},"26.11.1"));
     }
 
     /**
@@ -26043,7 +26691,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("format", format);
         path.addQuery("partnerId", partnerId);
         path.addQuery("includeJurisCodes", includeJurisCodes);
-        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1")).call();
+        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1")).call();
     }
 
     /**
@@ -26095,7 +26743,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("format", format);
         path.addQuery("partnerId", partnerId);
         path.addQuery("includeJurisCodes", includeJurisCodes);
-        return ((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.10.1")).call();
+        return ((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.11.1")).call();
     }
 
     /**
@@ -26147,7 +26795,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("format", format);
         path.addQuery("partnerId", partnerId);
         path.addQuery("includeJurisCodes", includeJurisCodes);
-        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1"));
     }
 
     /**
@@ -26199,7 +26847,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("format", format);
         path.addQuery("partnerId", partnerId);
         path.addQuery("includeJurisCodes", includeJurisCodes);
-        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.11.1"));
     }
 
     /**
@@ -26259,7 +26907,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/taxratesbyzipcode/download/{date}");
         path.applyField("date", date);
         path.addQuery("region", region);
-        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1")).call();
+        return ((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1")).call();
     }
 
     /**
@@ -26319,7 +26967,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/taxratesbyzipcode/download/{date}");
         path.applyField("date", date);
         path.addQuery("region", region);
-        return ((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.10.1")).call();
+        return ((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.11.1")).call();
     }
 
     /**
@@ -26379,7 +27027,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/taxratesbyzipcode/download/{date}");
         path.applyField("date", date);
         path.addQuery("region", region);
-        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("get", path, null, new TypeToken<String>(){},"26.11.1"));
     }
 
     /**
@@ -26439,7 +27087,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/taxratesbyzipcode/download/{date}");
         path.applyField("date", date);
         path.addQuery("region", region);
-        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<InputStream>)restCallFactory.createRestCall("get", path, null, new TypeToken<InputStream>(){},"26.11.1"));
     }
 
     /**
@@ -26464,7 +27112,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<RateItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<RateItemModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<RateItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<RateItemModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -26489,7 +27137,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<RateItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<RateItemModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<RateItemModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<RateItemModel>>(){},"26.11.1"));
     }
 
     /**
@@ -26533,7 +27181,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("region", region);
         path.addQuery("postalCode", postalCode);
         path.addQuery("country", country);
-        return ((RestCall<TaxRateModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxRateModel>(){},"26.10.1")).call();
+        return ((RestCall<TaxRateModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxRateModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -26577,7 +27225,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("region", region);
         path.addQuery("postalCode", postalCode);
         path.addQuery("country", country);
-        return this.threadPool.submit((RestCall<TaxRateModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxRateModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TaxRateModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxRateModel>(){},"26.11.1"));
     }
 
     /**
@@ -26616,7 +27264,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/taxrates/bypostalcode");
         path.addQuery("country", country);
         path.addQuery("postalCode", postalCode);
-        return ((RestCall<TaxRateModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxRateModel>(){},"26.10.1")).call();
+        return ((RestCall<TaxRateModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxRateModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -26655,7 +27303,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/taxrates/bypostalcode");
         path.addQuery("country", country);
         path.addQuery("postalCode", postalCode);
-        return this.threadPool.submit((RestCall<TaxRateModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxRateModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TaxRateModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxRateModel>(){},"26.11.1"));
     }
 
     /**
@@ -26678,7 +27326,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public ArrayList<CountryCoefficientsResponseModel> createCountryCoefficients(CountryCoefficientsRequestEntity model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/countryCoefficients");
-        return ((RestCall<ArrayList<CountryCoefficientsResponseModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<CountryCoefficientsResponseModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<CountryCoefficientsResponseModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<CountryCoefficientsResponseModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -26701,7 +27349,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<ArrayList<CountryCoefficientsResponseModel>> createCountryCoefficientsAsync(CountryCoefficientsRequestEntity model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/countryCoefficients");
-        return this.threadPool.submit((RestCall<ArrayList<CountryCoefficientsResponseModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<CountryCoefficientsResponseModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<CountryCoefficientsResponseModel>>)restCallFactory.createRestCall("put", path, model, new TypeToken<ArrayList<CountryCoefficientsResponseModel>>(){},"26.11.1"));
     }
 
     /**
@@ -26733,7 +27381,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<TaxRuleModel> createTaxRules(Integer companyId, ArrayList<TaxRuleModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxrules");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<TaxRuleModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<TaxRuleModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<TaxRuleModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<TaxRuleModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -26765,7 +27413,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<TaxRuleModel>> createTaxRulesAsync(Integer companyId, ArrayList<TaxRuleModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxrules");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<TaxRuleModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<TaxRuleModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<TaxRuleModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<TaxRuleModel>>(){},"26.11.1"));
     }
 
     /**
@@ -26798,7 +27446,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxrules/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -26831,7 +27479,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxrules/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -26864,7 +27512,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxrules/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<TaxRuleModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxRuleModel>(){},"26.10.1")).call();
+        return ((RestCall<TaxRuleModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxRuleModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -26897,7 +27545,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxrules/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<TaxRuleModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxRuleModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TaxRuleModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TaxRuleModel>(){},"26.11.1"));
     }
 
     /**
@@ -26924,7 +27572,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<CountryCoefficientsEntity>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CountryCoefficientsEntity>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CountryCoefficientsEntity>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CountryCoefficientsEntity>>(){},"26.11.1")).call();
     }
 
     /**
@@ -26951,7 +27599,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<CountryCoefficientsEntity>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CountryCoefficientsEntity>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CountryCoefficientsEntity>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CountryCoefficientsEntity>>(){},"26.11.1"));
     }
 
     /**
@@ -26995,7 +27643,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TaxRuleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxRuleModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxRuleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxRuleModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -27039,7 +27687,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TaxRuleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxRuleModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxRuleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxRuleModel>>(){},"26.11.1"));
     }
 
     /**
@@ -27081,7 +27729,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TaxRuleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxRuleModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TaxRuleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxRuleModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -27123,7 +27771,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TaxRuleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxRuleModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TaxRuleModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TaxRuleModel>>(){},"26.11.1"));
     }
 
     /**
@@ -27157,7 +27805,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxrules/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<TaxRuleModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<TaxRuleModel>(){},"26.10.1")).call();
+        return ((RestCall<TaxRuleModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<TaxRuleModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -27191,7 +27839,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/taxrules/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<TaxRuleModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<TaxRuleModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TaxRuleModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<TaxRuleModel>(){},"26.11.1"));
     }
 
     /**
@@ -27232,7 +27880,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public TransactionModel addLines(String include, AddTransactionLineModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/transactions/lines/add");
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -27273,7 +27921,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<TransactionModel> addLinesAsync(String include, AddTransactionLineModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/transactions/lines/add");
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -27329,7 +27977,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -27385,7 +28033,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -27429,7 +28077,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyCode}/transactions/{transactionCode}/audit");
         path.applyField("companyCode", companyCode);
         path.applyField("transactionCode", transactionCode);
-        return ((RestCall<AuditTransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AuditTransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<AuditTransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AuditTransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -27473,7 +28121,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyCode}/transactions/{transactionCode}/audit");
         path.applyField("companyCode", companyCode);
         path.applyField("transactionCode", transactionCode);
-        return this.threadPool.submit((RestCall<AuditTransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AuditTransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<AuditTransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AuditTransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -27519,7 +28167,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyCode", companyCode);
         path.applyField("transactionCode", transactionCode);
         path.applyField("documentType", documentType);
-        return ((RestCall<AuditTransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AuditTransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<AuditTransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AuditTransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -27565,7 +28213,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyCode", companyCode);
         path.applyField("transactionCode", transactionCode);
         path.applyField("documentType", documentType);
-        return this.threadPool.submit((RestCall<AuditTransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AuditTransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<AuditTransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<AuditTransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -27590,7 +28238,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public BulkLockTransactionResult bulkLockTransaction(BulkLockTransactionModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/lock");
-        return ((RestCall<BulkLockTransactionResult>)restCallFactory.createRestCall("post", path, model, new TypeToken<BulkLockTransactionResult>(){},"26.10.1")).call();
+        return ((RestCall<BulkLockTransactionResult>)restCallFactory.createRestCall("post", path, model, new TypeToken<BulkLockTransactionResult>(){},"26.11.1")).call();
     }
 
     /**
@@ -27615,7 +28263,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<BulkLockTransactionResult> bulkLockTransactionAsync(BulkLockTransactionModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/lock");
-        return this.threadPool.submit((RestCall<BulkLockTransactionResult>)restCallFactory.createRestCall("post", path, model, new TypeToken<BulkLockTransactionResult>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<BulkLockTransactionResult>)restCallFactory.createRestCall("post", path, model, new TypeToken<BulkLockTransactionResult>(){},"26.11.1"));
     }
 
     /**
@@ -27671,7 +28319,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -27727,7 +28375,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -27781,7 +28429,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -27835,7 +28483,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -27855,7 +28503,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * To generate a refund for a transaction, use the `RefundTransaction` API.
      *             
      * An address is required for calculation. If no address is provided at the line level, the document level address will be used.
-     * 
+     *             
      * If you don't specify the field `type` in your request, you will get an estimate of type `SalesOrder`, which will not be recorded in the database.
      *             
      * A transaction represents a unique potentially taxable action that your company has recorded, and transactions include actions like
@@ -27880,7 +28528,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro, BasicReturns.
      * 
      * Swagger Name: AvaTaxClient
@@ -27891,7 +28539,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public TransactionModel createOrAdjustTransaction(String include, CreateOrAdjustTransactionModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/createoradjust");
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -27911,7 +28559,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * To generate a refund for a transaction, use the `RefundTransaction` API.
      *             
      * An address is required for calculation. If no address is provided at the line level, the document level address will be used.
-     * 
+     *             
      * If you don't specify the field `type` in your request, you will get an estimate of type `SalesOrder`, which will not be recorded in the database.
      *             
      * A transaction represents a unique potentially taxable action that your company has recorded, and transactions include actions like
@@ -27936,7 +28584,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro, BasicReturns.
      * 
      * Swagger Name: AvaTaxClient
@@ -27947,7 +28595,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<TransactionModel> createOrAdjustTransactionAsync(String include, CreateOrAdjustTransactionModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/createoradjust");
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -27969,7 +28617,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * To generate a refund for a transaction, use the `RefundTransaction` API.
      *             
      * An address is required for calculation. If no address is provided at the line level, the document level address will be used.
-     * 
+     *             
      * The field `type` identifies the kind of transaction - for example, a sale, purchase, or refund.  If you do not specify
      * a `type` value, you will receive an estimate of type `SalesOrder`, which will not be recorded.
      *             
@@ -27999,7 +28647,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro, BasicReturns.
      * 
      * Swagger Name: AvaTaxClient
@@ -28010,7 +28658,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public TransactionModel createTransaction(String include, CreateTransactionModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/create");
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -28032,7 +28680,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * To generate a refund for a transaction, use the `RefundTransaction` API.
      *             
      * An address is required for calculation. If no address is provided at the line level, the document level address will be used.
-     * 
+     *             
      * The field `type` identifies the kind of transaction - for example, a sale, purchase, or refund.  If you do not specify
      * a `type` value, you will receive an estimate of type `SalesOrder`, which will not be recorded.
      *             
@@ -28062,7 +28710,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro, BasicReturns.
      * 
      * Swagger Name: AvaTaxClient
@@ -28073,7 +28721,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<TransactionModel> createTransactionAsync(String include, CreateTransactionModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/create");
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -28111,7 +28759,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public TransactionModel deleteLines(String include, RemoveTransactionLineModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/transactions/lines/delete");
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -28149,7 +28797,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<TransactionModel> deleteLinesAsync(String include, RemoveTransactionLineModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/transactions/lines/delete");
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -28169,7 +28817,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public VarianceResponseModel getAllVarianceReportByCompanyCode(String companyCode) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyCode}/AllVariance");
         path.applyField("companyCode", companyCode);
-        return ((RestCall<VarianceResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<VarianceResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<VarianceResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<VarianceResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -28189,7 +28837,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<VarianceResponseModel> getAllVarianceReportByCompanyCodeAsync(String companyCode) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyCode}/AllVariance");
         path.applyField("companyCode", companyCode);
-        return this.threadPool.submit((RestCall<VarianceResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<VarianceResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<VarianceResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<VarianceResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -28241,7 +28889,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -28293,7 +28941,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -28327,7 +28975,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.applyField("documentType", documentType);
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -28361,7 +29009,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.applyField("documentType", documentType);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -28399,7 +29047,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/{id}");
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -28437,7 +29085,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/transactions/{id}");
         path.applyField("id", id);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -28459,7 +29107,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyCode}/transactions/{transactionId}/variance");
         path.applyField("companyCode", companyCode);
         path.applyField("transactionId", transactionId);
-        return ((RestCall<VarianceResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<VarianceResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<VarianceResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<VarianceResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -28481,7 +29129,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyCode}/transactions/{transactionId}/variance");
         path.applyField("companyCode", companyCode);
         path.applyField("transactionId", transactionId);
-        return this.threadPool.submit((RestCall<VarianceResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<VarianceResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<VarianceResponseModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<VarianceResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -28527,7 +29175,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * @param companyCode The company code of the company that recorded this transaction
      * @param dataSourceId Optionally filter transactions to those from a specific data source.
      * @param include Specifies objects to include in this fetch call
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* exchangeRateCurrencyCode, exchangeRateProvider, totalDiscount, lines, addresses, locationTypes, summary, taxDetailsByTaxType, parameters, userDefinedFields, messages, invoiceMessages, isFakeTransaction, deliveryTerms, apStatusCode, apStatus, vendorName, varianceAmount, customClearanceFees
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* exchangeRateCurrencyCode, exchangeRateProvider, totalDiscount, lines, addresses, locationTypes, summary, taxDetailsByTaxType, parameters, userDefinedFields, messages, invoiceMessages, isFakeTransaction, deliveryTerms, apStatusCode, apStatus, vendorName, varianceAmount, customClearanceFees, taxReconciliation
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -28542,7 +29190,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<TransactionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TransactionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<TransactionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TransactionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -28588,7 +29236,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * @param companyCode The company code of the company that recorded this transaction
      * @param dataSourceId Optionally filter transactions to those from a specific data source.
      * @param include Specifies objects to include in this fetch call
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* exchangeRateCurrencyCode, exchangeRateProvider, totalDiscount, lines, addresses, locationTypes, summary, taxDetailsByTaxType, parameters, userDefinedFields, messages, invoiceMessages, isFakeTransaction, deliveryTerms, apStatusCode, apStatus, vendorName, varianceAmount, customClearanceFees
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* exchangeRateCurrencyCode, exchangeRateProvider, totalDiscount, lines, addresses, locationTypes, summary, taxDetailsByTaxType, parameters, userDefinedFields, messages, invoiceMessages, isFakeTransaction, deliveryTerms, apStatusCode, apStatus, vendorName, varianceAmount, customClearanceFees, taxReconciliation
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -28603,7 +29251,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<TransactionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TransactionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<TransactionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<TransactionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -28642,7 +29290,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires the user role Compliance Root User.
      * * This API depends on the following active services:*Returns* (at least one of):  Mrs, MRSComplianceManager, AvaTaxCsp.*Firm Managed* (for accounts managed by a firm):  ARA, ARAManaged.
      * 
      * Swagger Name: AvaTaxClient
@@ -28659,7 +29307,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -28698,7 +29346,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires the user role Compliance Root User.
      * * This API depends on the following active services:*Returns* (at least one of):  Mrs, MRSComplianceManager, AvaTaxCsp.*Firm Managed* (for accounts managed by a firm):  ARA, ARAManaged.
      * 
      * Swagger Name: AvaTaxClient
@@ -28715,7 +29363,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -28764,7 +29412,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro, BasicReturns.
      * 
      * Swagger Name: AvaTaxClient
@@ -28783,7 +29431,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$include", include);
         path.addQuery("documentType", documentType);
         path.addQuery("useTaxDateOverride", useTaxDateOverride);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -28832,7 +29480,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro, BasicReturns.
      * 
      * Swagger Name: AvaTaxClient
@@ -28851,7 +29499,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$include", include);
         path.addQuery("documentType", documentType);
         path.addQuery("useTaxDateOverride", useTaxDateOverride);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -28905,7 +29553,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -28959,7 +29607,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -29007,7 +29655,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -29055,7 +29703,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -29100,7 +29748,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -29145,7 +29793,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, null, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -29155,7 +29803,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ProStoresOperator, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro, BasicReturns.
      * 
      * Swagger Name: AvaTaxClient
@@ -29166,7 +29814,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public VarianceResponseModel varianceReport(String companyCode, ArrayList<VarianceRequestModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyCode}/variance");
         path.applyField("companyCode", companyCode);
-        return ((RestCall<VarianceResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<VarianceResponseModel>(){},"26.10.1")).call();
+        return ((RestCall<VarianceResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<VarianceResponseModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -29176,7 +29824,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * 
      * ### Security Policies
      * 
-     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPAdmin, CSPTester, ProStoresOperator, ReturnsOnlyAccountAdmin, ReturnsOnlyAccountUser, ReturnsOnlyCompanyAdmin, ReturnsOnlyCompanyUser, SiteAdmin, SSTAdmin, SystemAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
+     * * This API requires one of the following user roles: AccountAdmin, AccountOperator, AccountUser, AvaTaxOnlyAccountAdmin, AvaTaxOnlyAccountUser, AvaTaxOnlyCompanyAdmin, AvaTaxOnlyCompanyUser, BatchServiceAdmin, CompanyAdmin, CompanyUser, CSPTester, FirmAdmin, ReturnsOnlyAccountAdmin, ReturnsOnlyCompanyAdmin, SSTAdmin, TechnicalSupportAdmin, TechnicalSupportUser.
      * * This API depends on the following active services:*Required* (all):  AvaTaxPro, BasicReturns.
      * 
      * Swagger Name: AvaTaxClient
@@ -29187,7 +29835,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<VarianceResponseModel> varianceReportAsync(String companyCode, ArrayList<VarianceRequestModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyCode}/variance");
         path.applyField("companyCode", companyCode);
-        return this.threadPool.submit((RestCall<VarianceResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<VarianceResponseModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<VarianceResponseModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<VarianceResponseModel>(){},"26.11.1"));
     }
 
     /**
@@ -29240,7 +29888,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -29293,7 +29941,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -29348,7 +29996,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1")).call();
+        return ((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -29403,7 +30051,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("transactionCode", transactionCode);
         path.addQuery("documentType", documentType);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<TransactionModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<TransactionModel>(){},"26.11.1"));
     }
 
     /**
@@ -29425,7 +30073,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<UPCModel> createUPCs(Integer companyId, ArrayList<UPCModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/upcs");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<UPCModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<UPCModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<UPCModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<UPCModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -29447,7 +30095,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<UPCModel>> createUPCsAsync(Integer companyId, ArrayList<UPCModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/upcs");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<UPCModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<UPCModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<UPCModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<UPCModel>>(){},"26.11.1"));
     }
 
     /**
@@ -29469,7 +30117,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/upcs/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -29491,7 +30139,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/upcs/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -29514,7 +30162,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/upcs/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<UPCModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<UPCModel>(){},"26.10.1")).call();
+        return ((RestCall<UPCModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<UPCModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -29537,7 +30185,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/upcs/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<UPCModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<UPCModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<UPCModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<UPCModel>(){},"26.11.1"));
     }
 
     /**
@@ -29571,7 +30219,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<UPCModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UPCModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<UPCModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UPCModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -29605,7 +30253,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<UPCModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UPCModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<UPCModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UPCModel>>(){},"26.11.1"));
     }
 
     /**
@@ -29637,7 +30285,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<UPCModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UPCModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<UPCModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UPCModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -29669,7 +30317,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<UPCModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UPCModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<UPCModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UPCModel>>(){},"26.11.1"));
     }
 
     /**
@@ -29695,7 +30343,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/upcs/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<UPCModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<UPCModel>(){},"26.10.1")).call();
+        return ((RestCall<UPCModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<UPCModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -29721,7 +30369,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/upcs/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<UPCModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<UPCModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<UPCModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<UPCModel>(){},"26.11.1"));
     }
 
     /**
@@ -29743,7 +30391,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/userdefinedfields/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -29765,7 +30413,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/userdefinedfields/{id}");
         path.applyField("companyId", companyId);
         path.applyField("id", id);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -29789,7 +30437,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.addQuery("udfType", udfType);
         path.addQuery("allowDefaults", allowDefaults);
-        return ((RestCall<FetchResult<CompanyUserDefinedFieldModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyUserDefinedFieldModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<CompanyUserDefinedFieldModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyUserDefinedFieldModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -29813,7 +30461,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.addQuery("udfType", udfType);
         path.addQuery("allowDefaults", allowDefaults);
-        return this.threadPool.submit((RestCall<FetchResult<CompanyUserDefinedFieldModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyUserDefinedFieldModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<CompanyUserDefinedFieldModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<CompanyUserDefinedFieldModel>>(){},"26.11.1"));
     }
 
     /**
@@ -29836,7 +30484,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/userdefinedfields");
         path.applyField("companyId", companyId);
         path.addQuery("id", id);
-        return ((RestCall<CompanyUserDefinedFieldModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CompanyUserDefinedFieldModel>(){},"26.10.1")).call();
+        return ((RestCall<CompanyUserDefinedFieldModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CompanyUserDefinedFieldModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -29859,7 +30507,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/userdefinedfields");
         path.applyField("companyId", companyId);
         path.addQuery("id", id);
-        return this.threadPool.submit((RestCall<CompanyUserDefinedFieldModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CompanyUserDefinedFieldModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<CompanyUserDefinedFieldModel>)restCallFactory.createRestCall("post", path, model, new TypeToken<CompanyUserDefinedFieldModel>(){},"26.11.1"));
     }
 
     /**
@@ -29883,7 +30531,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public String changePassword(PasswordChangeModel model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/passwords");
-        return ((RestCall<String>)restCallFactory.createRestCall("put", path, model, new TypeToken<String>(){},"26.10.1")).call();
+        return ((RestCall<String>)restCallFactory.createRestCall("put", path, model, new TypeToken<String>(){},"26.11.1")).call();
     }
 
     /**
@@ -29907,7 +30555,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<String> changePasswordAsync(PasswordChangeModel model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/passwords");
-        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("put", path, model, new TypeToken<String>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<String>)restCallFactory.createRestCall("put", path, model, new TypeToken<String>(){},"26.11.1"));
     }
 
     /**
@@ -29935,7 +30583,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<UserModel> createUsers(Integer accountId, ArrayList<UserModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/users");
         path.applyField("accountId", accountId);
-        return ((RestCall<ArrayList<UserModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<UserModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<UserModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<UserModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -29963,7 +30611,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<UserModel>> createUsersAsync(Integer accountId, ArrayList<UserModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/users");
         path.applyField("accountId", accountId);
-        return this.threadPool.submit((RestCall<ArrayList<UserModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<UserModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<UserModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<UserModel>>(){},"26.11.1"));
     }
 
     /**
@@ -29989,7 +30637,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/users/{id}");
         path.applyField("id", id);
         path.applyField("accountId", accountId);
-        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1")).call();
     }
 
     /**
@@ -30015,7 +30663,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/users/{id}");
         path.applyField("id", id);
         path.applyField("accountId", accountId);
-        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<ErrorDetail>>)restCallFactory.createRestCall("delete", path, null, new TypeToken<ArrayList<ErrorDetail>>(){},"26.11.1"));
     }
 
     /**
@@ -30043,7 +30691,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("id", id);
         path.applyField("accountId", accountId);
         path.addQuery("$include", include);
-        return ((RestCall<UserModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<UserModel>(){},"26.10.1")).call();
+        return ((RestCall<UserModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<UserModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -30071,7 +30719,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("id", id);
         path.applyField("accountId", accountId);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<UserModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<UserModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<UserModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<UserModel>(){},"26.11.1"));
     }
 
     /**
@@ -30106,7 +30754,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/users/{id}/entitlements");
         path.applyField("id", id);
         path.applyField("accountId", accountId);
-        return ((RestCall<UserEntitlementModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<UserEntitlementModel>(){},"26.10.1")).call();
+        return ((RestCall<UserEntitlementModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<UserEntitlementModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -30141,7 +30789,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/users/{id}/entitlements");
         path.applyField("id", id);
         path.applyField("accountId", accountId);
-        return this.threadPool.submit((RestCall<UserEntitlementModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<UserEntitlementModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<UserEntitlementModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<UserEntitlementModel>(){},"26.11.1"));
     }
 
     /**
@@ -30181,7 +30829,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<UserModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UserModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<UserModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UserModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -30221,7 +30869,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<UserModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UserModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<UserModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UserModel>>(){},"26.11.1"));
     }
 
     /**
@@ -30261,7 +30909,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<UserModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UserModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<UserModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UserModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -30301,7 +30949,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<UserModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UserModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<UserModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<UserModel>>(){},"26.11.1"));
     }
 
     /**
@@ -30326,7 +30974,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/users/{id}");
         path.applyField("id", id);
         path.applyField("accountId", accountId);
-        return ((RestCall<UserModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<UserModel>(){},"26.10.1")).call();
+        return ((RestCall<UserModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<UserModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -30351,7 +30999,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/accounts/{accountId}/users/{id}");
         path.applyField("id", id);
         path.applyField("accountId", accountId);
-        return this.threadPool.submit((RestCall<UserModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<UserModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<UserModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<UserModel>(){},"26.11.1"));
     }
 
     /**
@@ -30372,7 +31020,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public SubscriptionModel getMySubscription(String serviceTypeId) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/utilities/subscriptions/{serviceTypeId}");
         path.applyField("serviceTypeId", serviceTypeId);
-        return ((RestCall<SubscriptionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<SubscriptionModel>(){},"26.10.1")).call();
+        return ((RestCall<SubscriptionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<SubscriptionModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -30393,7 +31041,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<SubscriptionModel> getMySubscriptionAsync(String serviceTypeId) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/utilities/subscriptions/{serviceTypeId}");
         path.applyField("serviceTypeId", serviceTypeId);
-        return this.threadPool.submit((RestCall<SubscriptionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<SubscriptionModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<SubscriptionModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<SubscriptionModel>(){},"26.11.1"));
     }
 
     /**
@@ -30412,7 +31060,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public FetchResult<SubscriptionModel> listMySubscriptions() throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/utilities/subscriptions");
-        return ((RestCall<FetchResult<SubscriptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<SubscriptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -30431,7 +31079,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<FetchResult<SubscriptionModel>> listMySubscriptionsAsync() {
         AvaTaxPath path = new AvaTaxPath("/api/v2/utilities/subscriptions");
-        return this.threadPool.submit((RestCall<FetchResult<SubscriptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<SubscriptionModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<SubscriptionModel>>(){},"26.11.1"));
     }
 
     /**
@@ -30463,7 +31111,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public PingResultModel ping() throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/utilities/ping");
-        return ((RestCall<PingResultModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<PingResultModel>(){},"26.10.1")).call();
+        return ((RestCall<PingResultModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<PingResultModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -30495,7 +31143,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      */
     public Future<PingResultModel> pingAsync() {
         AvaTaxPath path = new AvaTaxPath("/api/v2/utilities/ping");
-        return this.threadPool.submit((RestCall<PingResultModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<PingResultModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<PingResultModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<PingResultModel>(){},"26.11.1"));
     }
 
     /**
@@ -30534,7 +31182,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Swagger Name: AvaTaxClient
      * @param companyId The ID number of the company to search
      * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of vendors linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* documentTypeId, documentTypeDescription, originalFilename, exemptionNumber, jurisdictions, ecmsId, ecmsStatus, pdf, pages
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* documentTypeId, documentTypeDescription, originalFilename, exemptionNumber, jurisdictions, productExemptionCategories, ecmsId, ecmsStatus, pdf, pages
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -30548,7 +31196,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<VendorCertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<VendorCertificateModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<VendorCertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<VendorCertificateModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -30587,7 +31235,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Swagger Name: AvaTaxClient
      * @param companyId The ID number of the company to search
      * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * customers - Retrieves the list of vendors linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* documentTypeId, documentTypeDescription, originalFilename, exemptionNumber, jurisdictions, ecmsId, ecmsStatus, pdf, pages
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* documentTypeId, documentTypeDescription, originalFilename, exemptionNumber, jurisdictions, productExemptionCategories, ecmsId, ecmsStatus, pdf, pages
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -30601,7 +31249,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<VendorCertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<VendorCertificateModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<VendorCertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<VendorCertificateModel>>(){},"26.11.1"));
     }
 
     /**
@@ -30636,7 +31284,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public ArrayList<VendorModel> createVendors(Integer companyId, ArrayList<VendorModel> model) throws Exception {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vendors");
         path.applyField("companyId", companyId);
-        return ((RestCall<ArrayList<VendorModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<VendorModel>>(){},"26.10.1")).call();
+        return ((RestCall<ArrayList<VendorModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<VendorModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -30671,7 +31319,7 @@ This endpoint is secured and requires appropriate subscription and permission le
     public Future<ArrayList<VendorModel>> createVendorsAsync(Integer companyId, ArrayList<VendorModel> model) {
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vendors");
         path.applyField("companyId", companyId);
-        return this.threadPool.submit((RestCall<ArrayList<VendorModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<VendorModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<ArrayList<VendorModel>>)restCallFactory.createRestCall("post", path, model, new TypeToken<ArrayList<VendorModel>>(){},"26.11.1"));
     }
 
     /**
@@ -30701,7 +31349,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vendors/{vendorCode}");
         path.applyField("companyId", companyId);
         path.applyField("vendorCode", vendorCode);
-        return ((RestCall<Void>)restCallFactory.createRestCall("delete", path, null, new TypeToken<Void>(){},"26.10.1")).call();
+        return ((RestCall<Void>)restCallFactory.createRestCall("delete", path, null, new TypeToken<Void>(){},"26.11.1")).call();
     }
 
     /**
@@ -30731,7 +31379,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vendors/{vendorCode}");
         path.applyField("companyId", companyId);
         path.applyField("vendorCode", vendorCode);
-        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("delete", path, null, new TypeToken<Void>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<Void>)restCallFactory.createRestCall("delete", path, null, new TypeToken<Void>(){},"26.11.1"));
     }
 
     /**
@@ -30779,7 +31427,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("vendorCode", vendorCode);
         path.addQuery("$include", include);
-        return ((RestCall<VendorModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<VendorModel>(){},"26.10.1")).call();
+        return ((RestCall<VendorModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<VendorModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -30827,7 +31475,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.applyField("companyId", companyId);
         path.applyField("vendorCode", vendorCode);
         path.addQuery("$include", include);
-        return this.threadPool.submit((RestCall<VendorModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<VendorModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<VendorModel>)restCallFactory.createRestCall("get", path, null, new TypeToken<VendorModel>(){},"26.11.1"));
     }
 
     /**
@@ -30858,7 +31506,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * @param companyId The unique ID number of the company that recorded this vendor
      * @param vendorCode The unique code representing this vendor
      * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * vendors - Retrieves the list of vendors linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* documentTypeId, documentTypeDescription, originalFilename, exemptionNumber, jurisdictions, ecmsId, ecmsStatus, pdf, pages
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* documentTypeId, documentTypeDescription, originalFilename, exemptionNumber, jurisdictions, productExemptionCategories, ecmsId, ecmsStatus, pdf, pages
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -30873,7 +31521,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<VendorCertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<VendorCertificateModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<VendorCertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<VendorCertificateModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -30904,7 +31552,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * @param companyId The unique ID number of the company that recorded this vendor
      * @param vendorCode The unique code representing this vendor
      * @param include OPTIONAL: A comma separated list of special fetch options. You can specify one or more of the following:      * vendors - Retrieves the list of vendors linked to the certificate.   * po_numbers - Retrieves all PO numbers tied to the certificate.   * attributes - Retrieves all attributes applied to the certificate.   * histories - Retrieves the certificate update history   * jobs - Retrieves the jobs for this certificate   * logs - Retrieves the certificate log   * invalid_reasons - Retrieves invalid reasons for this certificate if the certificate is invalid   * custom_fields - Retrieves custom fields set for this certificate
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* documentTypeId, documentTypeDescription, originalFilename, exemptionNumber, jurisdictions, ecmsId, ecmsStatus, pdf, pages
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* documentTypeId, documentTypeDescription, originalFilename, exemptionNumber, jurisdictions, productExemptionCategories, ecmsId, ecmsStatus, pdf, pages
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -30919,7 +31567,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<VendorCertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<VendorCertificateModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<VendorCertificateModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<VendorCertificateModel>>(){},"26.11.1"));
     }
 
     /**
@@ -30962,7 +31610,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Swagger Name: AvaTaxClient
      * @param companyId The unique ID number of the company that recorded this vendor
      * @param include OPTIONAL - You can specify any of the values in `certificates`, `attributes`, `active_certificates`, `histories`, `logs`, `jobs`, `billTos`, `shipTos`, `shipToStates`, and `custom_fields` to fetch additional information for this certificate.
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* VendorAdditionalInfo
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* VendorAdditionalInfo, isoCode
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -30976,7 +31624,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return ((RestCall<FetchResult<VendorModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<VendorModel>>(){},"26.10.1")).call();
+        return ((RestCall<FetchResult<VendorModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<VendorModel>>(){},"26.11.1")).call();
     }
 
     /**
@@ -31019,7 +31667,7 @@ This endpoint is secured and requires appropriate subscription and permission le
      * Swagger Name: AvaTaxClient
      * @param companyId The unique ID number of the company that recorded this vendor
      * @param include OPTIONAL - You can specify any of the values in `certificates`, `attributes`, `active_certificates`, `histories`, `logs`, `jobs`, `billTos`, `shipTos`, `shipToStates`, and `custom_fields` to fetch additional information for this certificate.
-     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* VendorAdditionalInfo
+     * @param filter A filter statement to identify specific records to retrieve. For more information on filtering, see [Filtering in REST](http://developer.avalara.com/avatax/filtering-in-rest/).<br />*Not filterable:* VendorAdditionalInfo, isoCode
      * @param top If nonzero, return no more than this number of results. Used with `$skip` to provide pagination for large datasets. Unless otherwise specified, the maximum number of records that can be returned from an API call is 1,000 records.
      * @param skip If nonzero, skip this number of results before returning data. Used with `$top` to provide pagination for large datasets.
      * @param orderBy A comma separated list of sort statements in the format `(fieldname) [ASC|DESC]`, for example `id ASC`.
@@ -31033,7 +31681,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         path.addQuery("$top", top);
         path.addQuery("$skip", skip);
         path.addQuery("$orderBy", orderBy);
-        return this.threadPool.submit((RestCall<FetchResult<VendorModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<VendorModel>>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<FetchResult<VendorModel>>)restCallFactory.createRestCall("get", path, null, new TypeToken<FetchResult<VendorModel>>(){},"26.11.1"));
     }
 
     /**
@@ -31066,7 +31714,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vendors/{vendorCode}");
         path.applyField("companyId", companyId);
         path.applyField("vendorCode", vendorCode);
-        return ((RestCall<VendorModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<VendorModel>(){},"26.10.1")).call();
+        return ((RestCall<VendorModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<VendorModel>(){},"26.11.1")).call();
     }
 
     /**
@@ -31099,7 +31747,7 @@ This endpoint is secured and requires appropriate subscription and permission le
         AvaTaxPath path = new AvaTaxPath("/api/v2/companies/{companyId}/vendors/{vendorCode}");
         path.applyField("companyId", companyId);
         path.applyField("vendorCode", vendorCode);
-        return this.threadPool.submit((RestCall<VendorModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<VendorModel>(){},"26.10.1"));
+        return this.threadPool.submit((RestCall<VendorModel>)restCallFactory.createRestCall("put", path, model, new TypeToken<VendorModel>(){},"26.11.1"));
     }
 
     /**

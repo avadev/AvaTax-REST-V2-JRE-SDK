@@ -90,6 +90,28 @@ public class ItemHSCodeVerificationInputModel {
         this.hsCode = value;
     }
 
+    private Boolean isExport;
+
+    /**
+     * Getter for isExport
+     *
+     * Verifies the HS code against the Schedule B / HTSB (export) code set instead of
+    * the default HTS (import) code set. Only country = 'US' is supported when isExport is true.
+     */
+    public Boolean getIsExport() {
+        return this.isExport;
+    }
+
+    /**
+     * Setter for isExport
+     *
+     * Verifies the HS code against the Schedule B / HTSB (export) code set instead of
+    * the default HTS (import) code set. Only country = 'US' is supported when isExport is true.
+     */
+    public void setIsExport(Boolean value) {
+        this.isExport = value;
+    }
+
     /**
      * Returns a JSON string representation of ItemHSCodeVerificationInputModel
      */

@@ -75,7 +75,7 @@ public class ItemAdditionalHSCodeDutyInputModel {
     /**
      * Getter for countryOfImport
      *
-     * The country of import.
+     * The country of import (ISO 3166-1 alpha-2).
      */
     public String getCountryOfImport() {
         return this.countryOfImport;
@@ -84,7 +84,7 @@ public class ItemAdditionalHSCodeDutyInputModel {
     /**
      * Setter for countryOfImport
      *
-     * The country of import.
+     * The country of import (ISO 3166-1 alpha-2).
      */
     public void setCountryOfImport(String value) {
         this.countryOfImport = value;
@@ -95,7 +95,7 @@ public class ItemAdditionalHSCodeDutyInputModel {
     /**
      * Getter for countryOfExport
      *
-     * The country of export.
+     * The country of export (ISO 3166-1 alpha-2).
      */
     public String getCountryOfExport() {
         return this.countryOfExport;
@@ -104,7 +104,7 @@ public class ItemAdditionalHSCodeDutyInputModel {
     /**
      * Setter for countryOfExport
      *
-     * The country of export.
+     * The country of export (ISO 3166-1 alpha-2).
      */
     public void setCountryOfExport(String value) {
         this.countryOfExport = value;
@@ -115,7 +115,7 @@ public class ItemAdditionalHSCodeDutyInputModel {
     /**
      * Getter for countryOfOrigin
      *
-     * The country of origin.
+     * The country of origin (ISO 3166-1 alpha-2).
      */
     public String getCountryOfOrigin() {
         return this.countryOfOrigin;
@@ -124,7 +124,7 @@ public class ItemAdditionalHSCodeDutyInputModel {
     /**
      * Setter for countryOfOrigin
      *
-     * The country of origin.
+     * The country of origin (ISO 3166-1 alpha-2).
      */
     public void setCountryOfOrigin(String value) {
         this.countryOfOrigin = value;
@@ -155,7 +155,7 @@ public class ItemAdditionalHSCodeDutyInputModel {
     /**
      * Getter for hscode
      *
-     * The country of import.
+     * The Harmonized System (HS) code, 6 to 12 characters.
      */
     public String getHscode() {
         return this.hscode;
@@ -164,7 +164,7 @@ public class ItemAdditionalHSCodeDutyInputModel {
     /**
      * Setter for hscode
      *
-     * The country of import.
+     * The Harmonized System (HS) code, 6 to 12 characters.
      */
     public void setHscode(String value) {
         this.hscode = value;
@@ -175,7 +175,7 @@ public class ItemAdditionalHSCodeDutyInputModel {
     /**
      * Getter for isAdditionalDuty
      *
-     * The country of import.
+     * Whether this is an additional (as opposed to primary) duty for the item.
      */
     public Boolean getIsAdditionalDuty() {
         return this.isAdditionalDuty;
@@ -184,7 +184,7 @@ public class ItemAdditionalHSCodeDutyInputModel {
     /**
      * Setter for isAdditionalDuty
      *
-     * The country of import.
+     * Whether this is an additional (as opposed to primary) duty for the item.
      */
     public void setIsAdditionalDuty(Boolean value) {
         this.isAdditionalDuty = value;

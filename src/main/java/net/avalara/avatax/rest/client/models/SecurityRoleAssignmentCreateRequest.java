@@ -57,8 +57,11 @@ public class SecurityRoleAssignmentCreateRequest {
     /**
      * Getter for securityRoleId
      *
-     * Security Role Id - must be a CustomSecurityRole id (GUID) belonging to this account.
-    * System SecurityRole ids are not supported here as of now.
+     * Security Role Id - either a CustomSecurityRole id (GUID) belonging to this account, or a system
+    * SecurityRole given by name (for example `AccountAdmin`, not case sensitive) or by number, as
+    * `securityRoleId` is given on the user APIs. The response reports a system role by name. A custom
+    * role parks the user on the CustomRole system role; a system role is written to the user and clears any
+    * custom role they still hold.
      */
     public String getSecurityRoleId() {
         return this.securityRoleId;
@@ -67,8 +70,11 @@ public class SecurityRoleAssignmentCreateRequest {
     /**
      * Setter for securityRoleId
      *
-     * Security Role Id - must be a CustomSecurityRole id (GUID) belonging to this account.
-    * System SecurityRole ids are not supported here as of now.
+     * Security Role Id - either a CustomSecurityRole id (GUID) belonging to this account, or a system
+    * SecurityRole given by name (for example `AccountAdmin`, not case sensitive) or by number, as
+    * `securityRoleId` is given on the user APIs. The response reports a system role by name. A custom
+    * role parks the user on the CustomRole system role; a system role is written to the user and clears any
+    * custom role they still hold.
      */
     public void setSecurityRoleId(String value) {
         this.securityRoleId = value;

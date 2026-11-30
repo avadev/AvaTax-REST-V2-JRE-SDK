@@ -261,7 +261,8 @@ public class TransactionModel {
     /**
      * Getter for exchangeRateProvider
      *
-     * The name of the exchange rate provider that supplied the rate used to convert this transaction’s tax values into the
+     * DEPRECATED - Date: 10/15/2026, Version: 26.10, Message: A single document-level provider cannot represent a multi-currency document, where each detail can resolve a different provider. Use the detail-level exchangeRateProvider on TransactionLineDetailModel instead.
+    * The name of the exchange rate provider that supplied the rate used to convert this transaction’s tax values into the
     * reporting currency (`exchangeRateCurrencyCode`) — for example `ECB` (European Central Bank), `BOC` (Bank of Canada), or `OpenExchange` (Open Exchange Rates).
     * This is populated when AvaTax sourced the exchange rate from its internal Exchange Rate Service; it is blank when the caller supplied the `exchangeRate`.
      */
@@ -272,7 +273,8 @@ public class TransactionModel {
     /**
      * Setter for exchangeRateProvider
      *
-     * The name of the exchange rate provider that supplied the rate used to convert this transaction’s tax values into the
+     * DEPRECATED - Date: 10/15/2026, Version: 26.10, Message: A single document-level provider cannot represent a multi-currency document, where each detail can resolve a different provider. Use the detail-level exchangeRateProvider on TransactionLineDetailModel instead.
+    * The name of the exchange rate provider that supplied the rate used to convert this transaction’s tax values into the
     * reporting currency (`exchangeRateCurrencyCode`) — for example `ECB` (European Central Bank), `BOC` (Bank of Canada), or `OpenExchange` (Open Exchange Rates).
     * This is populated when AvaTax sourced the exchange rate from its internal Exchange Rate Service; it is blank when the caller supplied the `exchangeRate`.
      */
@@ -1608,6 +1610,26 @@ public class TransactionModel {
      */
     public void setCustomClearanceFees(ArrayList<CustomClearanceFeeModel> value) {
         this.customClearanceFees = value;
+    }
+
+    private TaxReconciliationOutputModel taxReconciliation;
+
+    /**
+     * Getter for taxReconciliation
+     *
+     * 
+     */
+    public TaxReconciliationOutputModel getTaxReconciliation() {
+        return this.taxReconciliation;
+    }
+
+    /**
+     * Setter for taxReconciliation
+     *
+     * 
+     */
+    public void setTaxReconciliation(TaxReconciliationOutputModel value) {
+        this.taxReconciliation = value;
     }
 
     /**

@@ -446,6 +446,28 @@ public class CustomerModel {
         this.region = value;
     }
 
+    private String isoCode;
+
+    /**
+     * Getter for isoCode
+     *
+     * ISO 3166 code of the region, as recorded by CertCapture for the region in the `region` field.
+    * This value is set automatically and cannot be specified when creating or updating a customer.
+     */
+    public String getIsoCode() {
+        return this.isoCode;
+    }
+
+    /**
+     * Setter for isoCode
+     *
+     * ISO 3166 code of the region, as recorded by CertCapture for the region in the `region` field.
+    * This value is set automatically and cannot be specified when creating or updating a customer.
+     */
+    public void setIsoCode(String value) {
+        this.isoCode = value;
+    }
+
     private Boolean isBill;
 
     /**

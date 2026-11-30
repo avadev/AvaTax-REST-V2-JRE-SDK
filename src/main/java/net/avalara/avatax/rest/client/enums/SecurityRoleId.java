@@ -203,7 +203,12 @@ public enum SecurityRoleId {
     /** 
      * AvaTaxOnlyUserAdmin
      */
-    AvaTaxOnlyUserAdmin(36);
+    AvaTaxOnlyUserAdmin(36),
+
+    /** 
+     * CustomRole
+     */
+    CustomRole(38);
 
     private int value;
 	private static HashMap map = new HashMap<>();

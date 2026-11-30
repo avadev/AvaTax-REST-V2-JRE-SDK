@@ -383,7 +383,8 @@ public class FilingReturnModelBasic {
     /**
      * Getter for formCode
      *
-     * The unique code of the form.
+     * DEPRECATED - Date: 10/22/2026, Version: 26.11.0, Message: Please use `taxFormCode` instead.
+    * The unique code of the form.
      */
     public String getFormCode() {
         return this.formCode;
@@ -392,7 +393,8 @@ public class FilingReturnModelBasic {
     /**
      * Setter for formCode
      *
-     * The unique code of the form.
+     * DEPRECATED - Date: 10/22/2026, Version: 26.11.0, Message: Please use `taxFormCode` instead.
+    * The unique code of the form.
      */
     public void setFormCode(String value) {
         this.formCode = value;

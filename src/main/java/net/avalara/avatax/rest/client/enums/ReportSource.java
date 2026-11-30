@@ -63,7 +63,12 @@ public enum ReportSource {
     /** 
      * document
      */
-    DOCUMENT(8);
+    DOCUMENT(8),
+
+    /** 
+     * committed document lines exported to the SVR (VAT) platform
+     */
+    SVREXPORT(9);
 
     private int value;
 	private static HashMap map = new HashMap<>();

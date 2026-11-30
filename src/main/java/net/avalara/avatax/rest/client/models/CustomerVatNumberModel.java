@@ -155,7 +155,7 @@ public class CustomerVatNumberModel {
     /**
      * Getter for registeredBusinessName
      *
-     * Registered business name from the validation service (VIES for EU/NI, ABR for Australia)
+     * Registered business name from the validation service (VIES for EU/NI, ABR for Australia, GSTIN for India, Israel Tax Authority for Israel)
      */
     public String getRegisteredBusinessName() {
         return this.registeredBusinessName;
@@ -164,7 +164,7 @@ public class CustomerVatNumberModel {
     /**
      * Setter for registeredBusinessName
      *
-     * Registered business name from the validation service (VIES for EU/NI, ABR for Australia)
+     * Registered business name from the validation service (VIES for EU/NI, ABR for Australia, GSTIN for India, Israel Tax Authority for Israel)
      */
     public void setRegisteredBusinessName(String value) {
         this.registeredBusinessName = value;
@@ -215,7 +215,7 @@ public class CustomerVatNumberModel {
     /**
      * Getter for validationSource
      *
-     * Validation scheme: 'VIES' for EU/NI VAT, 'ABN' for Australia.
+     * Validation scheme: 'VIES' for EU/NI VAT, 'ABN' for Australia, 'GSTIN' for India, 'ITA' for Israel.
      */
     public String getValidationSource() {
         return this.validationSource;
@@ -224,7 +224,7 @@ public class CustomerVatNumberModel {
     /**
      * Setter for validationSource
      *
-     * Validation scheme: 'VIES' for EU/NI VAT, 'ABN' for Australia.
+     * Validation scheme: 'VIES' for EU/NI VAT, 'ABN' for Australia, 'GSTIN' for India, 'ITA' for Israel.
      */
     public void setValidationSource(String value) {
         this.validationSource = value;

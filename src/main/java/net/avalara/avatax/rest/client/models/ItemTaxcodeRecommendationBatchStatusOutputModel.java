@@ -56,7 +56,8 @@ public class ItemTaxcodeRecommendationBatchStatusOutputModel {
      * Getter for batchStatus
      *
      * The current processing status of the batch.
-    * Possible values: "Pending", "Processing", "Completed", "Failed", "Deleted"
+    * Possible values: "Pending", "InProgress", "Completed", "Failed".
+    * New values may be added, so clients must handle values they do not recognize.
      */
     public String getBatchStatus() {
         return this.batchStatus;
@@ -66,7 +67,8 @@ public class ItemTaxcodeRecommendationBatchStatusOutputModel {
      * Setter for batchStatus
      *
      * The current processing status of the batch.
-    * Possible values: "Pending", "Processing", "Completed", "Failed", "Deleted"
+    * Possible values: "Pending", "InProgress", "Completed", "Failed".
+    * New values may be added, so clients must handle values they do not recognize.
      */
     public void setBatchStatus(String value) {
         this.batchStatus = value;

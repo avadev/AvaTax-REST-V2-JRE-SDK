@@ -2188,6 +2188,11 @@ public enum ErrorCodeId {
     CustomRolePermissionRequired(4040),
 
     /** 
+     * Permission cannot be granted to a custom security role because the caller does not hold it
+     */
+    CannotGrantCustomRolePermission(4041),
+
+    /** 
      * Error string from the service unknown
      */
     UnexpectedError(-1);

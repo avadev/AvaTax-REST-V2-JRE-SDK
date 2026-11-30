@@ -666,6 +666,84 @@ public class ReportParametersModel {
         this.isLineLevelTaxbreakdown = value;
     }
 
+    private Boolean isDocParameterBag;
+
+    /**
+     * Getter for isDocParameterBag
+     *
+     * If true, shows document level parameter bag fields.
+    * If false, hides document level parameter bag fields.
+    * Only honored for DocumentLineDetailAllTaxes reports.
+    * Defaults to false if not specified.
+     */
+    public Boolean getIsDocParameterBag() {
+        return this.isDocParameterBag;
+    }
+
+    /**
+     * Setter for isDocParameterBag
+     *
+     * If true, shows document level parameter bag fields.
+    * If false, hides document level parameter bag fields.
+    * Only honored for DocumentLineDetailAllTaxes reports.
+    * Defaults to false if not specified.
+     */
+    public void setIsDocParameterBag(Boolean value) {
+        this.isDocParameterBag = value;
+    }
+
+    private Boolean isDLParameterBag;
+
+    /**
+     * Getter for isDLParameterBag
+     *
+     * If true, shows document line level parameter bag fields.
+    * If false, hides document line level parameter bag fields.
+    * Only honored for DocumentLineDetailAllTaxes reports.
+    * Defaults to false if not specified.
+     */
+    public Boolean getIsDLParameterBag() {
+        return this.isDLParameterBag;
+    }
+
+    /**
+     * Setter for isDLParameterBag
+     *
+     * If true, shows document line level parameter bag fields.
+    * If false, hides document line level parameter bag fields.
+    * Only honored for DocumentLineDetailAllTaxes reports.
+    * Defaults to false if not specified.
+     */
+    public void setIsDLParameterBag(Boolean value) {
+        this.isDLParameterBag = value;
+    }
+
+    private Boolean excludeExpandedDataFields;
+
+    /**
+     * Getter for excludeExpandedDataFields
+     *
+     * If true, excludes expanded data fields from the report.
+    * If false, includes expanded data fields in the report.
+    * Only honored for DocumentLineDetailAllTaxes reports.
+    * Defaults to false if not specified.
+     */
+    public Boolean getExcludeExpandedDataFields() {
+        return this.excludeExpandedDataFields;
+    }
+
+    /**
+     * Setter for excludeExpandedDataFields
+     *
+     * If true, excludes expanded data fields from the report.
+    * If false, includes expanded data fields in the report.
+    * Only honored for DocumentLineDetailAllTaxes reports.
+    * Defaults to false if not specified.
+     */
+    public void setExcludeExpandedDataFields(Boolean value) {
+        this.excludeExpandedDataFields = value;
+    }
+
     private String importId;
 
     /**
@@ -800,6 +878,28 @@ public class ReportParametersModel {
      */
     public void setCompanyIds(ArrayList<Integer> value) {
         this.companyIds = value;
+    }
+
+    private Boolean isOverwrite;
+
+    /**
+     * Getter for isOverwrite
+     *
+     * Only set for the SVR export (reportSource = SVREXPORT).
+    * If true, the requested window was re-exported even if it had already been exported.
+     */
+    public Boolean getIsOverwrite() {
+        return this.isOverwrite;
+    }
+
+    /**
+     * Setter for isOverwrite
+     *
+     * Only set for the SVR export (reportSource = SVREXPORT).
+    * If true, the requested window was re-exported even if it had already been exported.
+     */
+    public void setIsOverwrite(Boolean value) {
+        this.isOverwrite = value;
     }
 
     /**

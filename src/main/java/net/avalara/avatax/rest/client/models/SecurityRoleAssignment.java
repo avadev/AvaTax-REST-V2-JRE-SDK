@@ -35,7 +35,9 @@ public class SecurityRoleAssignment {
     /**
      * Getter for userRoleMatrixId
      *
-     * Assignment identifier (dbo.UserRoleMatrix.UserRoleMatrixId).
+     * Assignment identifier (dbo.UserRoleMatrix.UserRoleMatrixId). Null when a system role was
+    * assigned: a system role is written to the user record and creates no assignment row, so there
+    * is nothing for the retrieve, update and delete routes to address.
      */
     public String getUserRoleMatrixId() {
         return this.userRoleMatrixId;
@@ -44,7 +46,9 @@ public class SecurityRoleAssignment {
     /**
      * Setter for userRoleMatrixId
      *
-     * Assignment identifier (dbo.UserRoleMatrix.UserRoleMatrixId).
+     * Assignment identifier (dbo.UserRoleMatrix.UserRoleMatrixId). Null when a system role was
+    * assigned: a system role is written to the user record and creates no assignment row, so there
+    * is nothing for the retrieve, update and delete routes to address.
      */
     public void setUserRoleMatrixId(String value) {
         this.userRoleMatrixId = value;
@@ -75,8 +79,8 @@ public class SecurityRoleAssignment {
     /**
      * Getter for securityRoleId
      *
-     * Security Role Id - a CustomSecurityRole id (GUID) belonging to this account.
-    * System SecurityRole ids are not supported here as of now.
+     * Security Role Id - a CustomSecurityRole id (GUID) belonging to this account, or the name of
+    * the system SecurityRole (for example `AccountAdmin`) when a system role was assigned.
      */
     public String getSecurityRoleId() {
         return this.securityRoleId;
@@ -85,8 +89,8 @@ public class SecurityRoleAssignment {
     /**
      * Setter for securityRoleId
      *
-     * Security Role Id - a CustomSecurityRole id (GUID) belonging to this account.
-    * System SecurityRole ids are not supported here as of now.
+     * Security Role Id - a CustomSecurityRole id (GUID) belonging to this account, or the name of
+    * the system SecurityRole (for example `AccountAdmin`) when a system role was assigned.
      */
     public void setSecurityRoleId(String value) {
         this.securityRoleId = value;

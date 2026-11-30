@@ -35,7 +35,8 @@ public class SecurityRoleAssignmentUpdate {
     /**
      * Getter for userId
      *
-     * User Id.
+     * User Id. Must be the user the assignment already belongs to: an assignment cannot be moved to
+    * another user.
      */
     public String getUserId() {
         return this.userId;
@@ -44,7 +45,8 @@ public class SecurityRoleAssignmentUpdate {
     /**
      * Setter for userId
      *
-     * User Id.
+     * User Id. Must be the user the assignment already belongs to: an assignment cannot be moved to
+    * another user.
      */
     public void setUserId(String value) {
         this.userId = value;

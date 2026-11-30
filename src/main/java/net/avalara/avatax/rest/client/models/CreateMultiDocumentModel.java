@@ -539,6 +539,26 @@ public class CreateMultiDocumentModel {
         this.taxOverride = value;
     }
 
+    private TaxReconciliationModel taxReconciliation;
+
+    /**
+     * Getter for taxReconciliation
+     *
+     * 
+     */
+    public TaxReconciliationModel getTaxReconciliation() {
+        return this.taxReconciliation;
+    }
+
+    /**
+     * Setter for taxReconciliation
+     *
+     * 
+     */
+    public void setTaxReconciliation(TaxReconciliationModel value) {
+        this.taxReconciliation = value;
+    }
+
     private String currencyCode;
 
     /**
