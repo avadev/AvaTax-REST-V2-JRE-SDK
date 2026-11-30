@@ -131,6 +131,26 @@ public class CustomSecurityRoleDetailedResponseDto {
         this.permissions = value;
     }
 
+    private Integer permissionsCount;
+
+    /**
+     * Getter for permissionsCount
+     *
+     * Total number of permissions matching `$filter`, before `$top` and `$skip` are applied
+     */
+    public Integer getPermissionsCount() {
+        return this.permissionsCount;
+    }
+
+    /**
+     * Setter for permissionsCount
+     *
+     * Total number of permissions matching `$filter`, before `$top` and `$skip` are applied
+     */
+    public void setPermissionsCount(Integer value) {
+        this.permissionsCount = value;
+    }
+
     /**
      * Returns a JSON string representation of CustomSecurityRoleDetailedResponseDto
      */

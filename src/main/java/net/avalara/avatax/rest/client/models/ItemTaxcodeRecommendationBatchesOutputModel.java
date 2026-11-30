@@ -35,8 +35,7 @@ public class ItemTaxcodeRecommendationBatchesOutputModel {
     /**
      * Getter for itemId
      *
-     * The unique ID of the item this recommendation correlates to. Echoed back from the
-    * request when supplied; correlation was previously purely positional.
+     * The itemId supplied on the request item, echoed back; null when not supplied.
      */
     public Long getItemId() {
         return this.itemId;
@@ -45,8 +44,7 @@ public class ItemTaxcodeRecommendationBatchesOutputModel {
     /**
      * Setter for itemId
      *
-     * The unique ID of the item this recommendation correlates to. Echoed back from the
-    * request when supplied; correlation was previously purely positional.
+     * The itemId supplied on the request item, echoed back; null when not supplied.
      */
     public void setItemId(Long value) {
         this.itemId = value;
@@ -157,7 +155,9 @@ public class ItemTaxcodeRecommendationBatchesOutputModel {
     /**
      * Getter for dqLabel
      *
-     * The overall data quality label for the item (for example: "GOOD", "FAIR"). Populated for all callers.
+     * The data quality label for the input supplied for this item (for example: "FAIR").
+    * The value is determined by the classification service; new values may be added at any time, so clients must handle values they do not recognize.
+    * Returned for every client and thinking mode whenever data-quality information is available for the item.
      */
     public String getDqLabel() {
         return this.dqLabel;
@@ -166,7 +166,9 @@ public class ItemTaxcodeRecommendationBatchesOutputModel {
     /**
      * Setter for dqLabel
      *
-     * The overall data quality label for the item (for example: "GOOD", "FAIR"). Populated for all callers.
+     * The data quality label for the input supplied for this item (for example: "FAIR").
+    * The value is determined by the classification service; new values may be added at any time, so clients must handle values they do not recognize.
+    * Returned for every client and thinking mode whenever data-quality information is available for the item.
      */
     public void setDqLabel(String value) {
         this.dqLabel = value;
@@ -177,7 +179,8 @@ public class ItemTaxcodeRecommendationBatchesOutputModel {
     /**
      * Getter for dqIssues
      *
-     * The list of data quality issues detected for the item. Populated for all callers.
+     * The data quality issues for the input supplied for this item.
+    * Returned for every client and thinking mode whenever data-quality information is available for the item.
      */
     public ArrayList<DataQualityIssueModel> getDqIssues() {
         return this.dqIssues;
@@ -186,7 +189,8 @@ public class ItemTaxcodeRecommendationBatchesOutputModel {
     /**
      * Setter for dqIssues
      *
-     * The list of data quality issues detected for the item. Populated for all callers.
+     * The data quality issues for the input supplied for this item.
+    * Returned for every client and thinking mode whenever data-quality information is available for the item.
      */
     public void setDqIssues(ArrayList<DataQualityIssueModel> value) {
         this.dqIssues = value;
@@ -197,7 +201,7 @@ public class ItemTaxcodeRecommendationBatchesOutputModel {
     /**
      * Getter for modifiedDate
      *
-     * The timestamp when this recommendation response was generated. Populated for all callers.
+     * The timestamp when this recommendation response was generated.
      */
     public Date getModifiedDate() {
         return this.modifiedDate;
@@ -206,7 +210,7 @@ public class ItemTaxcodeRecommendationBatchesOutputModel {
     /**
      * Setter for modifiedDate
      *
-     * The timestamp when this recommendation response was generated. Populated for all callers.
+     * The timestamp when this recommendation response was generated.
      */
     public void setModifiedDate(Date value) {
         this.modifiedDate = value;

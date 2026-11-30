@@ -55,7 +55,7 @@ public class ItemTaxcodeRecommendationBaseBatchOutputModel {
     /**
      * Getter for level
      *
-     * Recommended TaxCode Level
+     * Confidence level of the recommendation (H/M/L)
      */
     public String getLevel() {
         return this.level;
@@ -64,7 +64,7 @@ public class ItemTaxcodeRecommendationBaseBatchOutputModel {
     /**
      * Setter for level
      *
-     * Recommended TaxCode Level
+     * Confidence level of the recommendation (H/M/L)
      */
     public void setLevel(String value) {
         this.level = value;
@@ -88,6 +88,68 @@ public class ItemTaxcodeRecommendationBaseBatchOutputModel {
      */
     public void setTaxCodeDescription(String value) {
         this.taxCodeDescription = value;
+    }
+
+    private String dqLabel;
+
+    /**
+     * Getter for dqLabel
+     *
+     * Data quality label. Returned only to certain clients, with the same value as the item-level dqLabel.
+     */
+    public String getDqLabel() {
+        return this.dqLabel;
+    }
+
+    /**
+     * Setter for dqLabel
+     *
+     * Data quality label. Returned only to certain clients, with the same value as the item-level dqLabel.
+     */
+    public void setDqLabel(String value) {
+        this.dqLabel = value;
+    }
+
+    private ArrayList<DataQualityIssueModel> dqIssues;
+
+    /**
+     * Getter for dqIssues
+     *
+     * Data quality issues. Returned only to certain clients, with the same values as the item-level dqIssues.
+     */
+    public ArrayList<DataQualityIssueModel> getDqIssues() {
+        return this.dqIssues;
+    }
+
+    /**
+     * Setter for dqIssues
+     *
+     * Data quality issues. Returned only to certain clients, with the same values as the item-level dqIssues.
+     */
+    public void setDqIssues(ArrayList<DataQualityIssueModel> value) {
+        this.dqIssues = value;
+    }
+
+    private Date modifiedDate;
+
+    /**
+     * Getter for modifiedDate
+     *
+     * When this recommendation response was generated.
+    * Returned only to certain clients, with the same value as the item-level modifiedDate.
+     */
+    public Date getModifiedDate() {
+        return this.modifiedDate;
+    }
+
+    /**
+     * Setter for modifiedDate
+     *
+     * When this recommendation response was generated.
+    * Returned only to certain clients, with the same value as the item-level modifiedDate.
+     */
+    public void setModifiedDate(Date value) {
+        this.modifiedDate = value;
     }
 
     /**

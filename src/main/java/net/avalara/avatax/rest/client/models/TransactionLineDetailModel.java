@@ -1230,6 +1230,150 @@ public class TransactionLineDetailModel {
         this.vatCode = value;
     }
 
+    private BigDecimal reportingLineAmount;
+
+    /**
+     * Getter for reportingLineAmount
+     *
+     * The gross sales (line) amount for this detail in the reporting currency.
+     */
+    public BigDecimal getReportingLineAmount() {
+        return this.reportingLineAmount;
+    }
+
+    /**
+     * Setter for reportingLineAmount
+     *
+     * The gross sales (line) amount for this detail in the reporting currency.
+     */
+    public void setReportingLineAmount(BigDecimal value) {
+        this.reportingLineAmount = value;
+    }
+
+    private BigDecimal reportingRecoverableAmount;
+
+    /**
+     * Getter for reportingRecoverableAmount
+     *
+     * The recoverable VAT amount for this detail in the reporting currency.
+     */
+    public BigDecimal getReportingRecoverableAmount() {
+        return this.reportingRecoverableAmount;
+    }
+
+    /**
+     * Setter for reportingRecoverableAmount
+     *
+     * The recoverable VAT amount for this detail in the reporting currency.
+     */
+    public void setReportingRecoverableAmount(BigDecimal value) {
+        this.reportingRecoverableAmount = value;
+    }
+
+    private BigDecimal reportingNonrecoverableAmount;
+
+    /**
+     * Getter for reportingNonrecoverableAmount
+     *
+     * The non-recoverable VAT amount for this detail in the reporting currency.
+     */
+    public BigDecimal getReportingNonrecoverableAmount() {
+        return this.reportingNonrecoverableAmount;
+    }
+
+    /**
+     * Setter for reportingNonrecoverableAmount
+     *
+     * The non-recoverable VAT amount for this detail in the reporting currency.
+     */
+    public void setReportingNonrecoverableAmount(BigDecimal value) {
+        this.reportingNonrecoverableAmount = value;
+    }
+
+    private BigDecimal exchangeRateUsed;
+
+    /**
+     * Getter for exchangeRateUsed
+     *
+     * The exchange rate used to convert this detail to the reporting currency, as distinct
+    * from the transaction-level exchangeRate, which only reflects customer input.
+     */
+    public BigDecimal getExchangeRateUsed() {
+        return this.exchangeRateUsed;
+    }
+
+    /**
+     * Setter for exchangeRateUsed
+     *
+     * The exchange rate used to convert this detail to the reporting currency, as distinct
+    * from the transaction-level exchangeRate, which only reflects customer input.
+     */
+    public void setExchangeRateUsed(BigDecimal value) {
+        this.exchangeRateUsed = value;
+    }
+
+    private Date exchangeRateEffDateUsed;
+
+    /**
+     * Getter for exchangeRateEffDateUsed
+     *
+     * The effective date of the exchange rate used for this detail.
+     */
+    public Date getExchangeRateEffDateUsed() {
+        return this.exchangeRateEffDateUsed;
+    }
+
+    /**
+     * Setter for exchangeRateEffDateUsed
+     *
+     * The effective date of the exchange rate used for this detail.
+     */
+    public void setExchangeRateEffDateUsed(Date value) {
+        this.exchangeRateEffDateUsed = value;
+    }
+
+    private String exchangeRateCurrencyCodeUsed;
+
+    /**
+     * Getter for exchangeRateCurrencyCodeUsed
+     *
+     * The currency code of the exchange rate used for this detail.
+     */
+    public String getExchangeRateCurrencyCodeUsed() {
+        return this.exchangeRateCurrencyCodeUsed;
+    }
+
+    /**
+     * Setter for exchangeRateCurrencyCodeUsed
+     *
+     * The currency code of the exchange rate used for this detail.
+     */
+    public void setExchangeRateCurrencyCodeUsed(String value) {
+        this.exchangeRateCurrencyCodeUsed = value;
+    }
+
+    private String exchangeRateProvider;
+
+    /**
+     * Getter for exchangeRateProvider
+     *
+     * The provider of the exchange rate used for this detail (an ERS provider code, or
+    * "Custom" when the customer supplied the rate).
+     */
+    public String getExchangeRateProvider() {
+        return this.exchangeRateProvider;
+    }
+
+    /**
+     * Setter for exchangeRateProvider
+     *
+     * The provider of the exchange rate used for this detail (an ERS provider code, or
+    * "Custom" when the customer supplied the rate).
+     */
+    public void setExchangeRateProvider(String value) {
+        this.exchangeRateProvider = value;
+    }
+
     private ArrayList<TransactionLineDetailUserDefinedFieldModel> userDefinedFields;
 
     /**
@@ -1250,27 +1394,27 @@ public class TransactionLineDetailModel {
         this.userDefinedFields = value;
     }
 
-    private ArrayList<HashMap<String, String>> granularDutyDetails;
+    private ArrayList<GranularDutyDetailModel> granularDutyDetails;
 
     /**
      * Getter for granularDutyDetails
      *
-     * Contains granular duty details as a list of key-value pairs.
-    * This field provides additional detailed information about duty calculations
-    * specific to TCS (Tax Calculation Service) operations.
+     * Granular duty detail breakup containing dynamic string key-value pairs from TCS landed-cost quoting.
+    * Each dictionary may include any keys returned by Global Compliance (for example
+    * `description`, `rate`, `value`) and may gain new keys without an API version change.
      */
-    public ArrayList<HashMap<String, String>> getGranularDutyDetails() {
+    public ArrayList<GranularDutyDetailModel> getGranularDutyDetails() {
         return this.granularDutyDetails;
     }
 
     /**
      * Setter for granularDutyDetails
      *
-     * Contains granular duty details as a list of key-value pairs.
-    * This field provides additional detailed information about duty calculations
-    * specific to TCS (Tax Calculation Service) operations.
+     * Granular duty detail breakup containing dynamic string key-value pairs from TCS landed-cost quoting.
+    * Each dictionary may include any keys returned by Global Compliance (for example
+    * `description`, `rate`, `value`) and may gain new keys without an API version change.
      */
-    public void setGranularDutyDetails(ArrayList<HashMap<String, String>> value) {
+    public void setGranularDutyDetails(ArrayList<GranularDutyDetailModel> value) {
         this.granularDutyDetails = value;
     }
 

@@ -708,6 +708,84 @@ public class ExportDocumentLineModel {
         this.isLineLevelTaxbreakdown = value;
     }
 
+    private Boolean isDocParameterBag;
+
+    /**
+     * Getter for isDocParameterBag
+     *
+     * If true, shows document level parameter bag fields.
+    * If false, hides document level parameter bag fields.
+    * Only honored for DocumentLineDetailAllTaxes reports.
+    * Defaults to false if not specified.
+     */
+    public Boolean getIsDocParameterBag() {
+        return this.isDocParameterBag;
+    }
+
+    /**
+     * Setter for isDocParameterBag
+     *
+     * If true, shows document level parameter bag fields.
+    * If false, hides document level parameter bag fields.
+    * Only honored for DocumentLineDetailAllTaxes reports.
+    * Defaults to false if not specified.
+     */
+    public void setIsDocParameterBag(Boolean value) {
+        this.isDocParameterBag = value;
+    }
+
+    private Boolean isDLParameterBag;
+
+    /**
+     * Getter for isDLParameterBag
+     *
+     * If true, shows document line level parameter bag fields.
+    * If false, hides document line level parameter bag fields.
+    * Only honored for DocumentLineDetailAllTaxes reports.
+    * Defaults to false if not specified.
+     */
+    public Boolean getIsDLParameterBag() {
+        return this.isDLParameterBag;
+    }
+
+    /**
+     * Setter for isDLParameterBag
+     *
+     * If true, shows document line level parameter bag fields.
+    * If false, hides document line level parameter bag fields.
+    * Only honored for DocumentLineDetailAllTaxes reports.
+    * Defaults to false if not specified.
+     */
+    public void setIsDLParameterBag(Boolean value) {
+        this.isDLParameterBag = value;
+    }
+
+    private Boolean excludeExpandedDataFields;
+
+    /**
+     * Getter for excludeExpandedDataFields
+     *
+     * If true, excludes expanded data fields from the report.
+    * If false, includes expanded data fields in the report.
+    * Only honored for DocumentLineDetailAllTaxes reports.
+    * Defaults to false if not specified.
+     */
+    public Boolean getExcludeExpandedDataFields() {
+        return this.excludeExpandedDataFields;
+    }
+
+    /**
+     * Setter for excludeExpandedDataFields
+     *
+     * If true, excludes expanded data fields from the report.
+    * If false, includes expanded data fields in the report.
+    * Only honored for DocumentLineDetailAllTaxes reports.
+    * Defaults to false if not specified.
+     */
+    public void setExcludeExpandedDataFields(Boolean value) {
+        this.excludeExpandedDataFields = value;
+    }
+
     private String importId;
 
     /**
@@ -832,8 +910,8 @@ public class ExportDocumentLineModel {
      * List of company IDs to include in the report.
     * Only supported for the Document Line and Document Line Detail reports
     * (reportSource = SNOWFLAKE with includeMultiTaxLineDetails = false) and the
-    * Document Line Detail All Taxes report (reportSource = DOCUMENTLINEDETAILALLTAXES
-    * with includeAdditionalAttributes = true).
+    * Document Line Detail All Taxes report (reportSource = DOCUMENTLINEDETAILALLTAXES)
+    * and the SVR export (reportSource = SVREXPORT).
     * If not specified, only the current company is included.
      */
     public ArrayList<Integer> getCompanyIds() {
@@ -846,12 +924,38 @@ public class ExportDocumentLineModel {
      * List of company IDs to include in the report.
     * Only supported for the Document Line and Document Line Detail reports
     * (reportSource = SNOWFLAKE with includeMultiTaxLineDetails = false) and the
-    * Document Line Detail All Taxes report (reportSource = DOCUMENTLINEDETAILALLTAXES
-    * with includeAdditionalAttributes = true).
+    * Document Line Detail All Taxes report (reportSource = DOCUMENTLINEDETAILALLTAXES)
+    * and the SVR export (reportSource = SVREXPORT).
     * If not specified, only the current company is included.
      */
     public void setCompanyIds(ArrayList<Integer> value) {
         this.companyIds = value;
+    }
+
+    private Boolean isOverwrite;
+
+    /**
+     * Getter for isOverwrite
+     *
+     * Only supported for the SVR export (reportSource = SVREXPORT).
+    * If true, re-exports the requested window even if it was already exported.
+    * If false, a window that was already exported is skipped.
+    * Defaults to false if not specified.
+     */
+    public Boolean getIsOverwrite() {
+        return this.isOverwrite;
+    }
+
+    /**
+     * Setter for isOverwrite
+     *
+     * Only supported for the SVR export (reportSource = SVREXPORT).
+    * If true, re-exports the requested window even if it was already exported.
+    * If false, a window that was already exported is skipped.
+    * Defaults to false if not specified.
+     */
+    public void setIsOverwrite(Boolean value) {
+        this.isOverwrite = value;
     }
 
     /**
