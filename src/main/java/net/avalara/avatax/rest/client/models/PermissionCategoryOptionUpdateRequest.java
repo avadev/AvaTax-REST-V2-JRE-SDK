@@ -70,24 +70,44 @@ public class PermissionCategoryOptionUpdateRequest {
         this.permissionOption = value;
     }
 
-    private HashMap<String, String> metaData;
+    private HashMap<String, String> metadata;
 
     /**
-     * Getter for metaData
+     * Getter for metadata
      *
      * Arbitrary structured metadata for this option
      */
-    public HashMap<String, String> getMetaData() {
-        return this.metaData;
+    public HashMap<String, String> getMetadata() {
+        return this.metadata;
     }
 
     /**
-     * Setter for metaData
+     * Setter for metadata
      *
      * Arbitrary structured metadata for this option
      */
-    public void setMetaData(HashMap<String, String> value) {
-        this.metaData = value;
+    public void setMetadata(HashMap<String, String> value) {
+        this.metadata = value;
+    }
+
+    private String description;
+
+    /**
+     * Getter for description
+     *
+     * The display text that describes what this option grants. Omitted leaves it unchanged.
+     */
+    public String getDescription() {
+        return this.description;
+    }
+
+    /**
+     * Setter for description
+     *
+     * The display text that describes what this option grants. Omitted leaves it unchanged.
+     */
+    public void setDescription(String value) {
+        this.description = value;
     }
 
     private ArrayList<PermissionCategoryOptionPermissionDto> permissions;

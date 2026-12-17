@@ -90,12 +90,36 @@ public class CustomSecurityRoleCreateRequestModel {
         this.description = value;
     }
 
+    private ArrayList<String> permissionCategoryOptionIds;
+
+    /**
+     * Getter for permissionCategoryOptionIds
+     *
+     * IDs of the permission category options this custom security role uses. The role's permissions are the
+    * permissions of these options, as they are now and as they change.
+     */
+    public ArrayList<String> getPermissionCategoryOptionIds() {
+        return this.permissionCategoryOptionIds;
+    }
+
+    /**
+     * Setter for permissionCategoryOptionIds
+     *
+     * IDs of the permission category options this custom security role uses. The role's permissions are the
+    * permissions of these options, as they are now and as they change.
+     */
+    public void setPermissionCategoryOptionIds(ArrayList<String> value) {
+        this.permissionCategoryOptionIds = value;
+    }
+
     private ArrayList<CustomSecurityRolePermissionModel> permissions;
 
     /**
      * Getter for permissions
      *
-     * List of permissions for this custom security role
+     * No longer supported: send Avalara.AvaTax.AccountServices.Models.v2.CustomSecurityRoleCreateRequestModel.PermissionCategoryOptionIds instead. A request that has this
+    * field is rejected. It is only here so the request can be told what to send instead of the field being
+    * ignored without a word.
      */
     public ArrayList<CustomSecurityRolePermissionModel> getPermissions() {
         return this.permissions;
@@ -104,7 +128,9 @@ public class CustomSecurityRoleCreateRequestModel {
     /**
      * Setter for permissions
      *
-     * List of permissions for this custom security role
+     * No longer supported: send Avalara.AvaTax.AccountServices.Models.v2.CustomSecurityRoleCreateRequestModel.PermissionCategoryOptionIds instead. A request that has this
+    * field is rejected. It is only here so the request can be told what to send instead of the field being
+    * ignored without a word.
      */
     public void setPermissions(ArrayList<CustomSecurityRolePermissionModel> value) {
         this.permissions = value;

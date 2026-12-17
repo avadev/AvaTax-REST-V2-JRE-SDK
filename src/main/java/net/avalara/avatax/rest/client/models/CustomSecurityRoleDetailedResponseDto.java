@@ -111,12 +111,33 @@ public class CustomSecurityRoleDetailedResponseDto {
         this.accountId = value;
     }
 
+    private ArrayList<String> permissionCategoryOptionIds;
+
+    /**
+     * Getter for permissionCategoryOptionIds
+     *
+     * IDs of the permission category options this custom security role uses
+     */
+    public ArrayList<String> getPermissionCategoryOptionIds() {
+        return this.permissionCategoryOptionIds;
+    }
+
+    /**
+     * Setter for permissionCategoryOptionIds
+     *
+     * IDs of the permission category options this custom security role uses
+     */
+    public void setPermissionCategoryOptionIds(ArrayList<String> value) {
+        this.permissionCategoryOptionIds = value;
+    }
+
     private ArrayList<CustomSecurityRolePermissionDto> permissions;
 
     /**
      * Getter for permissions
      *
-     * List of permissions (permissionId, name, description)
+     * Permissions of this custom security role, read-only: the permissions of its options as they are now
+    * (permissionId, name, description)
      */
     public ArrayList<CustomSecurityRolePermissionDto> getPermissions() {
         return this.permissions;
@@ -125,7 +146,8 @@ public class CustomSecurityRoleDetailedResponseDto {
     /**
      * Setter for permissions
      *
-     * List of permissions (permissionId, name, description)
+     * Permissions of this custom security role, read-only: the permissions of its options as they are now
+    * (permissionId, name, description)
      */
     public void setPermissions(ArrayList<CustomSecurityRolePermissionDto> value) {
         this.permissions = value;

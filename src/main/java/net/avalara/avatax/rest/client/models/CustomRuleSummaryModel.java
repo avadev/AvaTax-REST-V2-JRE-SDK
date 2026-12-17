@@ -399,7 +399,7 @@ public class CustomRuleSummaryModel {
      *
      * The index order of the rule's execution relative to other rules. Advanced Rules are
     * numbered first (in their AvaTax-defined execution order), followed by Custom Rules
-    * (ordered by priority, then effective date, then name). Not applicable to Tax Rules.
+    * (ordered by rule group, then effective date, then name). Not applicable to Tax Rules.
      */
     public Integer getOrder() {
         return this.order;
@@ -410,10 +410,32 @@ public class CustomRuleSummaryModel {
      *
      * The index order of the rule's execution relative to other rules. Advanced Rules are
     * numbered first (in their AvaTax-defined execution order), followed by Custom Rules
-    * (ordered by priority, then effective date, then name). Not applicable to Tax Rules.
+    * (ordered by rule group, then effective date, then name). Not applicable to Tax Rules.
      */
     public void setOrder(Integer value) {
         this.order = value;
+    }
+
+    private Integer ruleGroupId;
+
+    /**
+     * Getter for ruleGroupId
+     *
+     * The ID of the rule group a Custom Rule runs in, or 0 for the default group. A rule whose group
+    * was deleted runs in the default group and reports 0. Null for other rule types and for Custom Taxes.
+     */
+    public Integer getRuleGroupId() {
+        return this.ruleGroupId;
+    }
+
+    /**
+     * Setter for ruleGroupId
+     *
+     * The ID of the rule group a Custom Rule runs in, or 0 for the default group. A rule whose group
+    * was deleted runs in the default group and reports 0. Null for other rule types and for Custom Taxes.
+     */
+    public void setRuleGroupId(Integer value) {
+        this.ruleGroupId = value;
     }
 
     private String executionPosition;

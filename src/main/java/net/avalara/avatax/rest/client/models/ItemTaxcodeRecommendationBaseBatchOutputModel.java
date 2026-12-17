@@ -110,14 +110,14 @@ public class ItemTaxcodeRecommendationBaseBatchOutputModel {
         this.dqLabel = value;
     }
 
-    private ArrayList<DataQualityIssueModel> dqIssues;
+    private ArrayList<DqIssueOutputModel> dqIssues;
 
     /**
      * Getter for dqIssues
      *
      * Data quality issues. Returned only to certain clients, with the same values as the item-level dqIssues.
      */
-    public ArrayList<DataQualityIssueModel> getDqIssues() {
+    public ArrayList<DqIssueOutputModel> getDqIssues() {
         return this.dqIssues;
     }
 
@@ -126,7 +126,7 @@ public class ItemTaxcodeRecommendationBaseBatchOutputModel {
      *
      * Data quality issues. Returned only to certain clients, with the same values as the item-level dqIssues.
      */
-    public void setDqIssues(ArrayList<DataQualityIssueModel> value) {
+    public void setDqIssues(ArrayList<DqIssueOutputModel> value) {
         this.dqIssues = value;
     }
 

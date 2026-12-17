@@ -36,7 +36,7 @@ public class PermissionCategoryOptionResponseDto {
     /**
      * Getter for permissionCategoryOptionId
      *
-     * The unique identifier for the permission category option (as string for OpenAPI spec)
+     * The fixed key of the permission category option, such as "transaction_read"
      */
     public String getPermissionCategoryOptionId() {
         return this.permissionCategoryOptionId;
@@ -45,7 +45,7 @@ public class PermissionCategoryOptionResponseDto {
     /**
      * Setter for permissionCategoryOptionId
      *
-     * The unique identifier for the permission category option (as string for OpenAPI spec)
+     * The fixed key of the permission category option, such as "transaction_read"
      */
     public void setPermissionCategoryOptionId(String value) {
         this.permissionCategoryOptionId = value;
@@ -91,24 +91,44 @@ public class PermissionCategoryOptionResponseDto {
         this.permissionOption = value;
     }
 
-    private HashMap<String, String> metaData;
+    private HashMap<String, String> metadata;
 
     /**
-     * Getter for metaData
+     * Getter for metadata
      *
      * Arbitrary structured metadata for this option.
      */
-    public HashMap<String, String> getMetaData() {
-        return this.metaData;
+    public HashMap<String, String> getMetadata() {
+        return this.metadata;
     }
 
     /**
-     * Setter for metaData
+     * Setter for metadata
      *
      * Arbitrary structured metadata for this option.
      */
-    public void setMetaData(HashMap<String, String> value) {
-        this.metaData = value;
+    public void setMetadata(HashMap<String, String> value) {
+        this.metadata = value;
+    }
+
+    private String description;
+
+    /**
+     * Getter for description
+     *
+     * The display text that describes what this option grants.
+     */
+    public String getDescription() {
+        return this.description;
+    }
+
+    /**
+     * Setter for description
+     *
+     * The display text that describes what this option grants.
+     */
+    public void setDescription(String value) {
+        this.description = value;
     }
 
     private ArrayList<PermissionCategoryOptionPermissionDto> permissions;

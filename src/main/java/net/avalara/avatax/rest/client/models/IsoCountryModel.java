@@ -94,6 +94,46 @@ public class IsoCountryModel {
         this.name = value;
     }
 
+    private String currencyCode;
+
+    /**
+     * Getter for currencyCode
+     *
+     * The country's current ISO 4217 reporting currency code.
+     */
+    public String getCurrencyCode() {
+        return this.currencyCode;
+    }
+
+    /**
+     * Setter for currencyCode
+     *
+     * The country's current ISO 4217 reporting currency code.
+     */
+    public void setCurrencyCode(String value) {
+        this.currencyCode = value;
+    }
+
+    private CountryExchangeRateProviderModel exchangeRateProvider;
+
+    /**
+     * Getter for exchangeRateProvider
+     *
+     * 
+     */
+    public CountryExchangeRateProviderModel getExchangeRateProvider() {
+        return this.exchangeRateProvider;
+    }
+
+    /**
+     * Setter for exchangeRateProvider
+     *
+     * 
+     */
+    public void setExchangeRateProvider(CountryExchangeRateProviderModel value) {
+        this.exchangeRateProvider = value;
+    }
+
     private Boolean isEuropeanUnion;
 
     /**

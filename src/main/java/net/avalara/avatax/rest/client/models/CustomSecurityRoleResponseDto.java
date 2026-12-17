@@ -111,14 +111,34 @@ public class CustomSecurityRoleResponseDto {
         this.description = value;
     }
 
+    private ArrayList<String> permissionCategoryOptionIds;
+
+    /**
+     * Getter for permissionCategoryOptionIds
+     *
+     * IDs of the permission category options this custom security role uses
+     */
+    public ArrayList<String> getPermissionCategoryOptionIds() {
+        return this.permissionCategoryOptionIds;
+    }
+
+    /**
+     * Setter for permissionCategoryOptionIds
+     *
+     * IDs of the permission category options this custom security role uses
+     */
+    public void setPermissionCategoryOptionIds(ArrayList<String> value) {
+        this.permissionCategoryOptionIds = value;
+    }
+
     private ArrayList<CustomSecurityRolePermissionDto> permissions;
 
     /**
      * Getter for permissions
      *
-     * List of permissions associated with this custom security role
+     * Permissions of this custom security role, read-only: the permissions of its options as they are now
     * NOTE: This property does NOT exist in the database entity (EntityCustomSecurityRole)
-    * It is populated by joining with the PermissionCustomRoleMatrix table
+    * It is worked out from the role's options in the PermissionCategoryOptionMatrix table
      */
     public ArrayList<CustomSecurityRolePermissionDto> getPermissions() {
         return this.permissions;
@@ -127,9 +147,9 @@ public class CustomSecurityRoleResponseDto {
     /**
      * Setter for permissions
      *
-     * List of permissions associated with this custom security role
+     * Permissions of this custom security role, read-only: the permissions of its options as they are now
     * NOTE: This property does NOT exist in the database entity (EntityCustomSecurityRole)
-    * It is populated by joining with the PermissionCustomRoleMatrix table
+    * It is worked out from the role's options in the PermissionCategoryOptionMatrix table
      */
     public void setPermissions(ArrayList<CustomSecurityRolePermissionDto> value) {
         this.permissions = value;

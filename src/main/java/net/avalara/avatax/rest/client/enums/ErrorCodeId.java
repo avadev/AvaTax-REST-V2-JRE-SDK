@@ -1037,6 +1037,11 @@ public enum ErrorCodeId {
     RefundPercentageMissing(709),
 
     /** 
+     * 
+     */
+    RefundExceedsOriginalAmount(710),
+
+    /** 
      * Free API error codes
      */
     MustUseCreateTransaction(800),
@@ -1933,6 +1938,16 @@ public enum ErrorCodeId {
     DuplicateFilingRequest(2819),
 
     /** 
+     * A Base Override tax rule on a multi-tax type is only supported where the unit of basis is PerCurrencyUnit
+     */
+    BaseOverrideRequiresPerCurrencyUnit(2820),
+
+    /** 
+     * The isAllJuris field must be false for a Base Override tax rule on a multi-tax type
+     */
+    BaseOverrideAllJurisNotSupported(2821),
+
+    /** 
      * Occurs when a Header value is incorrect or invalid in some way
      */
     InvalidHTTPHeader(3000),
@@ -2183,14 +2198,29 @@ public enum ErrorCodeId {
     OperationNotAllowed(4039),
 
     /** 
-     * Permission not granted by the user's security role or custom roles
-     */
-    CustomRolePermissionRequired(4040),
-
-    /** 
      * Permission cannot be granted to a custom security role because the caller does not hold it
      */
     CannotGrantCustomRolePermission(4041),
+
+    /** 
+     * Permission category option cannot be deleted because custom security roles use it
+     */
+    PermissionCategoryOptionInUse(4042),
+
+    /** 
+     * Permission category option must grant at least one permission
+     */
+    PermissionCategoryOptionRequiresPermission(4043),
+
+    /** 
+     * Custom security role cannot be deleted because users are assigned to it
+     */
+    CustomRoleInUse(4044),
+
+    /** 
+     * A custom security role with this name already exists in the account
+     */
+    DuplicateCustomRoleName(4045),
 
     /** 
      * Error string from the service unknown

@@ -228,6 +228,32 @@ public class CustomRuleInputModel {
         this.isDraft = value;
     }
 
+    private Integer ruleGroupId;
+
+    /**
+     * Getter for ruleGroupId
+     *
+     * The ID of the rule group this rule runs in. Rule groups order how rules execute.
+    * On create, `null` or `0` places the rule in the default group. On update, `null` keeps the rule's current group
+    * and `0` moves it to the default group. Custom taxes always run in the default group.
+    * Any other value must be an existing group of the company, otherwise the request is rejected.
+     */
+    public Integer getRuleGroupId() {
+        return this.ruleGroupId;
+    }
+
+    /**
+     * Setter for ruleGroupId
+     *
+     * The ID of the rule group this rule runs in. Rule groups order how rules execute.
+    * On create, `null` or `0` places the rule in the default group. On update, `null` keeps the rule's current group
+    * and `0` moves it to the default group. Custom taxes always run in the default group.
+    * Any other value must be an existing group of the company, otherwise the request is rejected.
+     */
+    public void setRuleGroupId(Integer value) {
+        this.ruleGroupId = value;
+    }
+
     /**
      * Returns a JSON string representation of CustomRuleInputModel
      */
