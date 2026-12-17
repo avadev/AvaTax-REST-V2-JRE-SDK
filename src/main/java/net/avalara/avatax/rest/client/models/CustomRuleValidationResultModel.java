@@ -26,7 +26,7 @@ import java.util.HashMap;
 
 /**
  * Represents the complete validation result for a custom rule, including a summary,
-* individual messages, an execution plan, and affected tax rules.
+* individual messages, an execution plan, node scheduling options, and affected tax rules.
  */
 public class CustomRuleValidationResultModel {
 
@@ -91,6 +91,28 @@ public class CustomRuleValidationResultModel {
      */
     public void setExecutionPlan(ArrayList<CustomRuleValidationPlanStepModel> value) {
         this.executionPlan = value;
+    }
+
+    private ArrayList<CustomRuleValidationNodeModel> nodes;
+
+    /**
+     * Getter for nodes
+     *
+     * The scheduling options of each condition or action node in the rule, which describe
+    * the steps a node may be scheduled in to guide selection of its `run` policy.
+     */
+    public ArrayList<CustomRuleValidationNodeModel> getNodes() {
+        return this.nodes;
+    }
+
+    /**
+     * Setter for nodes
+     *
+     * The scheduling options of each condition or action node in the rule, which describe
+    * the steps a node may be scheduled in to guide selection of its `run` policy.
+     */
+    public void setNodes(ArrayList<CustomRuleValidationNodeModel> value) {
+        this.nodes = value;
     }
 
     private ArrayList<CustomRuleGeneratedTaxRuleModel> taxRules;

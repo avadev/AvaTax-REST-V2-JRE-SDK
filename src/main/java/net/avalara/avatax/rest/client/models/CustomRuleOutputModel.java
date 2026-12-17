@@ -248,6 +248,30 @@ public class CustomRuleOutputModel {
         this.isDraft = value;
     }
 
+    private Integer ruleGroupId;
+
+    /**
+     * Getter for ruleGroupId
+     *
+     * The ID of the rule group this rule runs in. Rule groups order how rules execute.
+    * If `null` or `0`, the rule runs in the default group.
+    * If the group is later deleted, the rule runs in the default group.
+     */
+    public Integer getRuleGroupId() {
+        return this.ruleGroupId;
+    }
+
+    /**
+     * Setter for ruleGroupId
+     *
+     * The ID of the rule group this rule runs in. Rule groups order how rules execute.
+    * If `null` or `0`, the rule runs in the default group.
+    * If the group is later deleted, the rule runs in the default group.
+     */
+    public void setRuleGroupId(Integer value) {
+        this.ruleGroupId = value;
+    }
+
     private Integer version;
 
     /**

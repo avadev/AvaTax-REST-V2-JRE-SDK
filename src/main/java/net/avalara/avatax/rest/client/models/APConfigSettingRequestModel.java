@@ -36,6 +36,7 @@ public class APConfigSettingRequestModel {
      * Getter for amount
      *
      * The Amount Threshold To Ignore Transaction
+    * Stored, but ignored for non-US rules.
      */
     public BigDecimal getAmount() {
         return this.amount;
@@ -45,6 +46,7 @@ public class APConfigSettingRequestModel {
      * Setter for amount
      *
      * The Amount Threshold To Ignore Transaction
+    * Stored, but ignored for non-US rules.
      */
     public void setAmount(BigDecimal value) {
         this.amount = value;
@@ -56,6 +58,7 @@ public class APConfigSettingRequestModel {
      * Getter for amountToMarkForReview
      *
      * The Amount Threshold To Mark Transaction For Manual Review
+    * Stored, but ignored for non-US rules.
      */
     public BigDecimal getAmountToMarkForReview() {
         return this.amountToMarkForReview;
@@ -65,6 +68,7 @@ public class APConfigSettingRequestModel {
      * Setter for amountToMarkForReview
      *
      * The Amount Threshold To Mark Transaction For Manual Review
+    * Stored, but ignored for non-US rules.
      */
     public void setAmountToMarkForReview(BigDecimal value) {
         this.amountToMarkForReview = value;
@@ -76,6 +80,7 @@ public class APConfigSettingRequestModel {
      * Getter for ignoreThresholdWhenVCTZero
      *
      * Ignore threshold when Vendor Charged Tax is zero
+    * Stored, but ignored for non-US rules.
      */
     public Boolean getIgnoreThresholdWhenVCTZero() {
         return this.ignoreThresholdWhenVCTZero;
@@ -85,6 +90,7 @@ public class APConfigSettingRequestModel {
      * Setter for ignoreThresholdWhenVCTZero
      *
      * Ignore threshold when Vendor Charged Tax is zero
+    * Stored, but ignored for non-US rules.
      */
     public void setIgnoreThresholdWhenVCTZero(Boolean value) {
         this.ignoreThresholdWhenVCTZero = value;
@@ -136,6 +142,7 @@ public class APConfigSettingRequestModel {
      * Getter for variancePercent
      *
      * The Variance Percent
+    * Stored, but ignored for non-US rules.
      */
     public BigDecimal getVariancePercent() {
         return this.variancePercent;
@@ -145,6 +152,7 @@ public class APConfigSettingRequestModel {
      * Setter for variancePercent
      *
      * The Variance Percent
+    * Stored, but ignored for non-US rules.
      */
     public void setVariancePercent(BigDecimal value) {
         this.variancePercent = value;
@@ -172,6 +180,34 @@ public class APConfigSettingRequestModel {
         this.apConfigToleranceType = value;
     }
 
+    private TaxVarianceThresholdType taxVarianceThresholdType;
+
+    /**
+     * Getter for taxVarianceThresholdType
+     *
+     * How the variance is compared with the thresholds: Amount (default), Percentage,
+    * AmountAndPercentage (a step applies when the variance is within both its amount and percentage limits)
+    * or AmountOrPercentage (a step applies when the variance is within either limit). The percentage is the
+    * variance as a percentage of the calculated tax. For the last two types, each step that is set needs both its
+    * amount and its percentage.
+     */
+    public TaxVarianceThresholdType getTaxVarianceThresholdType() {
+        return this.taxVarianceThresholdType;
+    }
+
+    /**
+     * Setter for taxVarianceThresholdType
+     *
+     * How the variance is compared with the thresholds: Amount (default), Percentage,
+    * AmountAndPercentage (a step applies when the variance is within both its amount and percentage limits)
+    * or AmountOrPercentage (a step applies when the variance is within either limit). The percentage is the
+    * variance as a percentage of the calculated tax. For the last two types, each step that is set needs both its
+    * amount and its percentage.
+     */
+    public void setTaxVarianceThresholdType(TaxVarianceThresholdType value) {
+        this.taxVarianceThresholdType = value;
+    }
+
     private BigDecimal payAsBilledNoAccrual;
 
     /**
@@ -190,6 +226,26 @@ public class APConfigSettingRequestModel {
      */
     public void setPayAsBilledNoAccrual(BigDecimal value) {
         this.payAsBilledNoAccrual = value;
+    }
+
+    private BigDecimal payAsBilledNoAccrualPercent;
+
+    /**
+     * Getter for payAsBilledNoAccrualPercent
+     *
+     * Pay Billed Do Not Accrue Percent
+     */
+    public BigDecimal getPayAsBilledNoAccrualPercent() {
+        return this.payAsBilledNoAccrualPercent;
+    }
+
+    /**
+     * Setter for payAsBilledNoAccrualPercent
+     *
+     * Pay Billed Do Not Accrue Percent
+     */
+    public void setPayAsBilledNoAccrualPercent(BigDecimal value) {
+        this.payAsBilledNoAccrualPercent = value;
     }
 
     private BigDecimal payAsBilledAccrueUndercharge;
@@ -212,6 +268,26 @@ public class APConfigSettingRequestModel {
         this.payAsBilledAccrueUndercharge = value;
     }
 
+    private BigDecimal payAsBilledAccrueUnderchargePercent;
+
+    /**
+     * Getter for payAsBilledAccrueUnderchargePercent
+     *
+     * Pay Billed Accrue Percent
+     */
+    public BigDecimal getPayAsBilledAccrueUnderchargePercent() {
+        return this.payAsBilledAccrueUnderchargePercent;
+    }
+
+    /**
+     * Setter for payAsBilledAccrueUnderchargePercent
+     *
+     * Pay Billed Accrue Percent
+     */
+    public void setPayAsBilledAccrueUnderchargePercent(BigDecimal value) {
+        this.payAsBilledAccrueUnderchargePercent = value;
+    }
+
     private BigDecimal shortPayItemsAccrueUndercharge;
 
     /**
@@ -230,6 +306,26 @@ public class APConfigSettingRequestModel {
      */
     public void setShortPayItemsAccrueUndercharge(BigDecimal value) {
         this.shortPayItemsAccrueUndercharge = value;
+    }
+
+    private BigDecimal shortPayItemsAccrueUnderchargePercent;
+
+    /**
+     * Getter for shortPayItemsAccrueUnderchargePercent
+     *
+     * ShortPay Items UnderCharge Percent
+     */
+    public BigDecimal getShortPayItemsAccrueUnderchargePercent() {
+        return this.shortPayItemsAccrueUnderchargePercent;
+    }
+
+    /**
+     * Setter for shortPayItemsAccrueUnderchargePercent
+     *
+     * ShortPay Items UnderCharge Percent
+     */
+    public void setShortPayItemsAccrueUnderchargePercent(BigDecimal value) {
+        this.shortPayItemsAccrueUnderchargePercent = value;
     }
 
     private BigDecimal markForReviewUndercharge;
@@ -252,6 +348,26 @@ public class APConfigSettingRequestModel {
         this.markForReviewUndercharge = value;
     }
 
+    private BigDecimal markForReviewUnderchargePercent;
+
+    /**
+     * Getter for markForReviewUnderchargePercent
+     *
+     * Review UnderCharge Percent
+     */
+    public BigDecimal getMarkForReviewUnderchargePercent() {
+        return this.markForReviewUnderchargePercent;
+    }
+
+    /**
+     * Setter for markForReviewUnderchargePercent
+     *
+     * Review UnderCharge Percent
+     */
+    public void setMarkForReviewUnderchargePercent(BigDecimal value) {
+        this.markForReviewUnderchargePercent = value;
+    }
+
     private BigDecimal rejectUndercharge;
 
     /**
@@ -270,6 +386,26 @@ public class APConfigSettingRequestModel {
      */
     public void setRejectUndercharge(BigDecimal value) {
         this.rejectUndercharge = value;
+    }
+
+    private BigDecimal rejectUnderchargePercent;
+
+    /**
+     * Getter for rejectUnderchargePercent
+     *
+     * Reject UnderCharge Percent
+     */
+    public BigDecimal getRejectUnderchargePercent() {
+        return this.rejectUnderchargePercent;
+    }
+
+    /**
+     * Setter for rejectUnderchargePercent
+     *
+     * Reject UnderCharge Percent
+     */
+    public void setRejectUnderchargePercent(BigDecimal value) {
+        this.rejectUnderchargePercent = value;
     }
 
     private BigDecimal payAsBilledOvercharge;
@@ -292,6 +428,26 @@ public class APConfigSettingRequestModel {
         this.payAsBilledOvercharge = value;
     }
 
+    private BigDecimal payAsBilledOverchargePercent;
+
+    /**
+     * Getter for payAsBilledOverchargePercent
+     *
+     * Pay As BilledOvercharge Percent
+     */
+    public BigDecimal getPayAsBilledOverchargePercent() {
+        return this.payAsBilledOverchargePercent;
+    }
+
+    /**
+     * Setter for payAsBilledOverchargePercent
+     *
+     * Pay As BilledOvercharge Percent
+     */
+    public void setPayAsBilledOverchargePercent(BigDecimal value) {
+        this.payAsBilledOverchargePercent = value;
+    }
+
     private BigDecimal shortPayAvalaraCalculated;
 
     /**
@@ -310,6 +466,26 @@ public class APConfigSettingRequestModel {
      */
     public void setShortPayAvalaraCalculated(BigDecimal value) {
         this.shortPayAvalaraCalculated = value;
+    }
+
+    private BigDecimal shortPayAvalaraCalculatedPercent;
+
+    /**
+     * Getter for shortPayAvalaraCalculatedPercent
+     *
+     * Short Pay Avalara CalculatedTax Percent
+     */
+    public BigDecimal getShortPayAvalaraCalculatedPercent() {
+        return this.shortPayAvalaraCalculatedPercent;
+    }
+
+    /**
+     * Setter for shortPayAvalaraCalculatedPercent
+     *
+     * Short Pay Avalara CalculatedTax Percent
+     */
+    public void setShortPayAvalaraCalculatedPercent(BigDecimal value) {
+        this.shortPayAvalaraCalculatedPercent = value;
     }
 
     private BigDecimal shortPayItemsAccrueOvercharge;
@@ -332,6 +508,26 @@ public class APConfigSettingRequestModel {
         this.shortPayItemsAccrueOvercharge = value;
     }
 
+    private BigDecimal shortPayItemsAccrueOverchargePercent;
+
+    /**
+     * Getter for shortPayItemsAccrueOverchargePercent
+     *
+     * Short Pay Items Percent
+     */
+    public BigDecimal getShortPayItemsAccrueOverchargePercent() {
+        return this.shortPayItemsAccrueOverchargePercent;
+    }
+
+    /**
+     * Setter for shortPayItemsAccrueOverchargePercent
+     *
+     * Short Pay Items Percent
+     */
+    public void setShortPayItemsAccrueOverchargePercent(BigDecimal value) {
+        this.shortPayItemsAccrueOverchargePercent = value;
+    }
+
     private BigDecimal markForReviewOvercharge;
 
     /**
@@ -350,6 +546,26 @@ public class APConfigSettingRequestModel {
      */
     public void setMarkForReviewOvercharge(BigDecimal value) {
         this.markForReviewOvercharge = value;
+    }
+
+    private BigDecimal markForReviewOverchargePercent;
+
+    /**
+     * Getter for markForReviewOverchargePercent
+     *
+     * Review OverCharge Percent
+     */
+    public BigDecimal getMarkForReviewOverchargePercent() {
+        return this.markForReviewOverchargePercent;
+    }
+
+    /**
+     * Setter for markForReviewOverchargePercent
+     *
+     * Review OverCharge Percent
+     */
+    public void setMarkForReviewOverchargePercent(BigDecimal value) {
+        this.markForReviewOverchargePercent = value;
     }
 
     private BigDecimal rejectOvercharge;
@@ -372,6 +588,26 @@ public class APConfigSettingRequestModel {
         this.rejectOvercharge = value;
     }
 
+    private BigDecimal rejectOverchargePercent;
+
+    /**
+     * Getter for rejectOverchargePercent
+     *
+     * Reject OverCharge Percent
+     */
+    public BigDecimal getRejectOverchargePercent() {
+        return this.rejectOverchargePercent;
+    }
+
+    /**
+     * Setter for rejectOverchargePercent
+     *
+     * Reject OverCharge Percent
+     */
+    public void setRejectOverchargePercent(BigDecimal value) {
+        this.rejectOverchargePercent = value;
+    }
+
     private Boolean isActive;
 
     /**
@@ -390,6 +626,52 @@ public class APConfigSettingRequestModel {
      */
     public void setIsActive(Boolean value) {
         this.isActive = value;
+    }
+
+    private String country;
+
+    /**
+     * Getter for country
+     *
+     * Country the rule applies to: an ISO 3166-1 alpha-2 code, or * for the default rule of countries without
+    * their own rule (the default rule never applies to US, CA or IN). Defaults to US when not sent. CA is not allowed.
+     */
+    public String getCountry() {
+        return this.country;
+    }
+
+    /**
+     * Setter for country
+     *
+     * Country the rule applies to: an ISO 3166-1 alpha-2 code, or * for the default rule of countries without
+    * their own rule (the default rule never applies to US, CA or IN). Defaults to US when not sent. CA is not allowed.
+     */
+    public void setCountry(String value) {
+        this.country = value;
+    }
+
+    private String currencyCode;
+
+    /**
+     * Getter for currencyCode
+     *
+     * Currency of the amount thresholds (ISO 4217). Optional; a rule without a currency is treated as USD.
+    * For every rule, US included, amount thresholds are converted to the document currency at the document date;
+    * percentage thresholds are never converted.
+     */
+    public String getCurrencyCode() {
+        return this.currencyCode;
+    }
+
+    /**
+     * Setter for currencyCode
+     *
+     * Currency of the amount thresholds (ISO 4217). Optional; a rule without a currency is treated as USD.
+    * For every rule, US included, amount thresholds are converted to the document currency at the document date;
+    * percentage thresholds are never converted.
+     */
+    public void setCurrencyCode(String value) {
+        this.currencyCode = value;
     }
 
     /**

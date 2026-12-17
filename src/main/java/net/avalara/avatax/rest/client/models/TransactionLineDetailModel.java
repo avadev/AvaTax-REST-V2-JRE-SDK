@@ -230,6 +230,26 @@ public class TransactionLineDetailModel {
         this.exemptReasonId = value;
     }
 
+    private String exemptionReasonUsed;
+
+    /**
+     * Getter for exemptionReasonUsed
+     *
+     * The exemption reason that was used to exempt this tax detail.
+     */
+    public String getExemptionReasonUsed() {
+        return this.exemptionReasonUsed;
+    }
+
+    /**
+     * Setter for exemptionReasonUsed
+     *
+     * The exemption reason that was used to exempt this tax detail.
+     */
+    public void setExemptionReasonUsed(String value) {
+        this.exemptionReasonUsed = value;
+    }
+
     private Integer exemptRuleId;
 
     /**
@@ -1235,7 +1255,7 @@ public class TransactionLineDetailModel {
     /**
      * Getter for reportingLineAmount
      *
-     * The gross sales (line) amount for this detail in the reporting currency.
+     * The associated line's gross sales amount in the reporting currency.
      */
     public BigDecimal getReportingLineAmount() {
         return this.reportingLineAmount;
@@ -1244,10 +1264,30 @@ public class TransactionLineDetailModel {
     /**
      * Setter for reportingLineAmount
      *
-     * The gross sales (line) amount for this detail in the reporting currency.
+     * The associated line's gross sales amount in the reporting currency.
      */
     public void setReportingLineAmount(BigDecimal value) {
         this.reportingLineAmount = value;
+    }
+
+    private BigDecimal reportingLineDiscount;
+
+    /**
+     * Getter for reportingLineDiscount
+     *
+     * The associated line's discount amount in the reporting currency.
+     */
+    public BigDecimal getReportingLineDiscount() {
+        return this.reportingLineDiscount;
+    }
+
+    /**
+     * Setter for reportingLineDiscount
+     *
+     * The associated line's discount amount in the reporting currency.
+     */
+    public void setReportingLineDiscount(BigDecimal value) {
+        this.reportingLineDiscount = value;
     }
 
     private BigDecimal reportingRecoverableAmount;
@@ -1372,6 +1412,26 @@ public class TransactionLineDetailModel {
      */
     public void setExchangeRateProvider(String value) {
         this.exchangeRateProvider = value;
+    }
+
+    private Boolean isTaxHolidayApplied;
+
+    /**
+     * Getter for isTaxHolidayApplied
+     *
+     * True when a Sales Tax Holiday rule exempted this detail or set its rate. Omitted otherwise; never false.
+     */
+    public Boolean getIsTaxHolidayApplied() {
+        return this.isTaxHolidayApplied;
+    }
+
+    /**
+     * Setter for isTaxHolidayApplied
+     *
+     * True when a Sales Tax Holiday rule exempted this detail or set its rate. Omitted otherwise; never false.
+     */
+    public void setIsTaxHolidayApplied(Boolean value) {
+        this.isTaxHolidayApplied = value;
     }
 
     private ArrayList<TransactionLineDetailUserDefinedFieldModel> userDefinedFields;

@@ -174,7 +174,7 @@ public class ItemTaxcodeRecommendationBatchesOutputModel {
         this.dqLabel = value;
     }
 
-    private ArrayList<DataQualityIssueModel> dqIssues;
+    private ArrayList<DqIssueOutputModel> dqIssues;
 
     /**
      * Getter for dqIssues
@@ -182,7 +182,7 @@ public class ItemTaxcodeRecommendationBatchesOutputModel {
      * The data quality issues for the input supplied for this item.
     * Returned for every client and thinking mode whenever data-quality information is available for the item.
      */
-    public ArrayList<DataQualityIssueModel> getDqIssues() {
+    public ArrayList<DqIssueOutputModel> getDqIssues() {
         return this.dqIssues;
     }
 
@@ -192,7 +192,7 @@ public class ItemTaxcodeRecommendationBatchesOutputModel {
      * The data quality issues for the input supplied for this item.
     * Returned for every client and thinking mode whenever data-quality information is available for the item.
      */
-    public void setDqIssues(ArrayList<DataQualityIssueModel> value) {
+    public void setDqIssues(ArrayList<DqIssueOutputModel> value) {
         this.dqIssues = value;
     }
 

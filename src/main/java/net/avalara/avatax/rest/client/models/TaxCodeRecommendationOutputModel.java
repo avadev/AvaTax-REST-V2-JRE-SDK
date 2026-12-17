@@ -90,14 +90,14 @@ public class TaxCodeRecommendationOutputModel {
         this.dqLabel = value;
     }
 
-    private ArrayList<DataQualityIssueModel> dqIssues;
+    private ArrayList<DqIssueOutputModel> dqIssues;
 
     /**
      * Getter for dqIssues
      *
      * The list of data quality issues detected for the item.
      */
-    public ArrayList<DataQualityIssueModel> getDqIssues() {
+    public ArrayList<DqIssueOutputModel> getDqIssues() {
         return this.dqIssues;
     }
 
@@ -106,7 +106,7 @@ public class TaxCodeRecommendationOutputModel {
      *
      * The list of data quality issues detected for the item.
      */
-    public void setDqIssues(ArrayList<DataQualityIssueModel> value) {
+    public void setDqIssues(ArrayList<DqIssueOutputModel> value) {
         this.dqIssues = value;
     }
 
